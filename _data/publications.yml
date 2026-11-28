@@ -3,6 +3,8 @@
 - title: "SDR-Based Agile S-Band Radiometer for Active-Passive Spectrum Coexistence in Shared Bands"
   authors: "K. Al Mahmud, A. C. Gurbuz, M. Kurum"
   venue: "IEEE Vehicular Technology Conference (VTC2026-Fall), Boston, MA, 2026"
+  links:
+    - { label: "IEEE Xplore", url: "https://ieeexplore.ieee.org/abstract/document/11758259" }
   year: 2026
   type: conference
   selected: true

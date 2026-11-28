@@ -4,6 +4,7 @@
     <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
     <nav aria-label="Main">
       <ul>
+        <li><a href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a></li>
         {% assign items = "Research|/research/,Projects|/projects/,Publications|/publications/,Gallery|/gallery/,CV|/cv/" | split: "," %}
         {% for item in items %}
           {% assign parts = item | split: "|" %}

@@ -75,7 +75,7 @@ Copy a file in `_projects/`, rename it, and edit the fields at the top.
 ## Home page extras
 
 - Set `portrait:` in `_config.yml` to show a photo next to the headline.
-- Set `cv_pdf:` to show a download button on the CV page.
+- To update the CV preview and download, replace `assets/pdf/Kaies_Al_Mahmud_CV.pdf` and push the replacement to GitHub Pages.
 ## Preview on your own computer (optional)
 
 ```

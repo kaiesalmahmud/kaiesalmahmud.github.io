@@ -10,6 +10,8 @@
 - title: "Unlocking Forest Vital Signs: High Spatiotemporal VOD Mapping at Large Scales Fusing GNSS-T and LiDAR Data"
   authors: "A. Ghosh et al."
   venue: "IEEE International Geoscience and Remote Sensing Symposium (IGARSS), Washington, DC, 2026"
+  links:
+    - { label: "Conference", url: "https://www.2020.lagirs.org/view_paper.php?PaperNum=2805&SessionID=1730" }
   year: 2026
   type: conference
 
@@ -25,6 +27,8 @@
 - title: "Microwave Radiometry in the Unprotected S-Band: Development of an Adaptive Radiometer and Digital Twin Integration"
   authors: "K. Al Mahmud, M. Kurum, M. M. Farhad, A. M. Alam, A. C. Gurbuz"
   venue: "IEEE International Geoscience and Remote Sensing Symposium (IGARSS), Brisbane, Australia, 2025, pp. 2500-2504"
+  links:
+    - { label: "Conference", url: "https://2025.ieeeigarss.org/view_paper.php?PaperNum=5339&SessionID=1620" }
   year: 2025
   type: conference
   selected: true
@@ -32,6 +36,8 @@
 - title: "Adaptive Semi-Supervised Federated Learning with Selective Knowledge Distillation"
   authors: "S. F. Ahmed, K. Al Mahmud, M. S. Islam, L. Jamal"
   venue: "IEEE International Conference on Big Data (BigData), Macau, 2025, pp. 3345-3354"
+  links:
+    - { label: "DOI", url: "https://doi.org/10.1109/BigData66926.2025.11400749" }
   year: 2025
   type: conference
   selected: true
@@ -39,6 +45,8 @@
 - title: "SDR-Based S-Band Radiometer for UAS Platforms with Spectrum Monitoring and Dynamic Allocation"
   authors: "K. Al Mahmud, M. Kurum"
   venue: "USNC-URSI National Radio Science Meeting (NRSM), Boulder, CO, 2025"
+  links:
+    - { label: "PDF", url: "https://usncursi.org/archive/nrsm/2025/papers/1106.pdf" }
   year: 2025
   type: conference
 

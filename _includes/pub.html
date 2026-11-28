@@ -1,7 +1,8 @@
 <li class="pub">
-  <p class="pub-title">{{ include.p.title }}</p>
+  {% assign primary = include.p.links | first %}
+  <p class="pub-title">{% if primary %}<a href="{{ primary.url | escape }}">{{ include.p.title | escape }}</a>{% else %}<a href="https://scholar.google.com/scholar?q={{ include.p.title | url_encode }}" aria-label="Search Google Scholar for {{ include.p.title | escape }}">{{ include.p.title | escape }}</a> <small>(Scholar search)</small>{% endif %}</p>
   <p class="pub-authors">{{ include.p.authors | replace: "K. Al Mahmud", "<strong>K. Al Mahmud</strong>" }}</p>
   <p class="pub-venue">{{ include.p.venue }}{% if include.p.note %} ({{ include.p.note }}){% endif %}
-    {% for l in include.p.links %}<a class="tag-link" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
+    {% for l in include.p.links offset:1 %}<a class="tag-link" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
   </p>
 </li>

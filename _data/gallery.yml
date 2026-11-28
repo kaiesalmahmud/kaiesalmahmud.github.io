@@ -21,9 +21,27 @@
 #   youtube   the ID of a YouTube video, the part after "watch?v="
 #   playlist  the ID of a YouTube playlist, the part after "list="
 
-- title: Smart parking demo
-  caption: Parking slot occupancy and Bengali license plate reading on live camera feeds.
-  date: "2023"
+- title: Setting up the S-band radiometer V1 on a tripod
+  category: Lab
+  project: sband-radiometer
+  youtube: hn5QLt3ftXQ
+
+- title: Husky rover at Whitehall Forest, day 2
+  category: Field campaigns
+  project: forest-vital-signs
+  youtube: ZpvYhlmsSh0
+
+- title: Husky rover at Whitehall Forest, day 3
+  category: Field campaigns
+  project: forest-vital-signs
+  youtube: 5p8IhXp8O3w
+
+- title: License plate reading test
   category: Earlier work
   project: smart-parking
-  playlist: PL_z9CsGY5aWaGXuF_rLssy94Zh0DSZq4F
+  youtube: 5AM7WabtyKE
+
+- title: Parking space occupancy test
+  category: Earlier work
+  project: smart-parking
+  youtube: XbYh6Wb8F_w

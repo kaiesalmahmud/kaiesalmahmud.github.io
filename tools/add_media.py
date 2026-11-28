@@ -12,7 +12,7 @@ Examples
 
 Needs Pillow:  pip install pillow      (for iPhone .heic photos also: pip install pillow-heif)
 """
-import argparse, re, shutil, sys
+import argparse, json, re, shutil, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -36,7 +36,7 @@ def unique(folder, stem, ext):
 
 
 def q(text):
-    return '"' + str(text).replace('"', "'") + '"'
+    return json.dumps(str(text), ensure_ascii=False)
 
 
 def main():
@@ -48,8 +48,25 @@ def main():
     ap.add_argument("--title", help="title to use (default: made from the file name)")
     args = ap.parse_args()
 
+    if args.project:
+        keys = set()
+        for page in (ROOT / "_projects").glob("*.md"):
+            front = page.read_text(encoding="utf-8").split("---", 2)[1]
+            match = re.search(r"^key:\s*(\S+)\s*$", front, re.MULTILINE)
+            if match:
+                keys.add(match.group(1))
+        if args.project not in keys:
+            ap.error("Unknown project. Choose one of " + ", ".join(sorted(keys)))
+
+    files = []
+    for path in args.files:
+        if path.is_dir():
+            files.extend(sorted(item for item in path.iterdir()
+                                if item.is_file() and item.suffix.lower() in PHOTO_EXT | VIDEO_EXT))
+        else:
+            files.append(path)
     entries = []
-    for src in args.files:
+    for src in dict.fromkeys(files):
         ext = src.suffix.lower()
         if not src.is_file():
             print(f"skipped (not a file): {src}"); continue

@@ -18,13 +18,17 @@ is nothing to install.
 | A project page | one file per project in `_projects/` |
 | Colors and fonts | the top of `assets/css/main.css` |
 
-## Add photos
+## Add project photos and videos
 
+Import a folder of photos and short clips together. For example, in PowerShell:
+
+```powershell
+python -m pip install pillow
+python tools/add_media.py "C:\Pictures\AERPAW" --project aerpaw-campaigns --category "Field campaigns"
 ```
-pip install pillow
-python3 tools/add_media.py ~/Pictures/aerpaw/*.jpg \
-    --category "Field campaigns" --project aerpaw-campaigns --date "Oct 2026"
-```
+
+Only files directly inside the folder are imported. You can also pass individual file paths.
+For HEIC photos, install `pillow-heif` alongside Pillow.
 
 The script resizes each photo, makes a thumbnail, removes location and camera
 data, and adds an entry to `_data/gallery.yml`. Open that file and write the
@@ -72,12 +76,6 @@ Copy a file in `_projects/`, rename it, and edit the fields at the top.
 
 - Set `portrait:` in `_config.yml` to show a photo next to the headline.
 - Set `cv_pdf:` to show a download button on the CV page.
-- When the gallery has four or more items, the newest four appear on the
-  home page.
-- The spectrogram on the home page is an illustration drawn by
-  `assets/js/spectrogram.js`. To use a real one, replace the `<canvas>` in
-  `index.html` with an `<img>` and update the caption.
-
 ## Preview on your own computer (optional)
 
 ```

@@ -1,11 +1,13 @@
 ---
 layout: default
 ---
+{% assign media = site.data.gallery | where: "project", page.key %}
 <article class="wrap page">
   <header class="page-head">
     <p class="crumb"><a href="{{ '/projects/' | relative_url }}">Projects</a></p>
     <h1>{{ page.title }}</h1>
     <p class="lead">{{ page.summary }}</p>
+    {% if media.size > 0 %}<p><a href="#media">View project media ({{ media.size }})</a></p>{% endif %}
     <dl class="facts">
       {% if page.period %}<div><dt>When</dt><dd>{{ page.period }}</dd></div>{% endif %}
       {% if page.where %}<div><dt>Where</dt><dd>{{ page.where }}</dd></div>{% endif %}
@@ -25,9 +27,8 @@ layout: default
   <div class="prose">
 {{ content }}
   </div>
-  {% assign media = site.data.gallery | where: "project", page.key %}
   {% if media.size > 0 %}
-  <section class="project-media">
+  <section class="project-media" id="media">
     <h2>Photos and video</h2>
     <div class="tiles">
       {% for m in media %}{% include media-tile.html m=m %}{% endfor %}

@@ -8,7 +8,7 @@
     {% assign watch = "https://www.youtube.com/watch?v=" | append: m.youtube %}
   {% endif %}
   <figure class="tile tile-video" data-category="{{ m.category | slugify }}">
-    <a class="tile-open" href="{{ watch }}" data-kind="embed" data-src="{{ embed }}" data-caption="{{ m.title | escape }}{% if m.caption and m.caption != "" %}. {{ m.caption | escape }}{% endif %}">
+    <a class="tile-open" href="{{ watch }}" target="_blank" rel="noopener" data-kind="embed" data-src="{{ embed }}" data-caption="{{ m.title | escape }}{% if m.caption and m.caption != "" %}. {{ m.caption | escape }}{% endif %}">
       {% if m.youtube %}<img src="https://i.ytimg.com/vi/{{ m.youtube }}/hqdefault.jpg" alt="" loading="lazy">{% else %}<span class="tile-blank"></span>{% endif %}
       <span class="play" aria-hidden="true"></span>
       <span class="sr">Play video: {{ m.title }}</span>

@@ -155,7 +155,8 @@ ul{padding-left:1.2rem}
 /* Footer */
 .site-footer{margin-top:5rem;border-top:1px solid var(--line);background:var(--surface)}
 .foot{padding:2rem 0}
-.foot p{margin:0 0 .5rem;display:flex;flex-wrap:wrap;gap:.25rem 1.5rem}
+.foot p{margin:0 0 .5rem}
+.foot p:first-child{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem}
 .fine{color:var(--muted);font-size:.9375rem}
 
 @media (max-width:52rem){

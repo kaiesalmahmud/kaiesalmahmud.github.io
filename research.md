@@ -23,7 +23,7 @@ known, and a radiometer that can react to interference while it measures.
 *Toward RFI-Aware Microwave Radiometry in Unprotected Bands: Instrument,
 Ground-Truth Dataset, and Onboard Adaptation*
 
-I work in the IMPRESS Lab at the University of Georgia with
+I work in the <a href="{{ site.lab_url }}" target="_blank" rel="noopener">IMPRESS Lab</a> at the University of Georgia with
 Dr. Mehmet Kurum, in collaboration with Dr. Ali C. Gurbuz at NC State. The
 dissertation has four parts.
 

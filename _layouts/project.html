@@ -15,7 +15,7 @@ layout: default
       {% if page.tools %}<div><dt>Tools</dt><dd>{{ page.tools }}</dd></div>{% endif %}
     </dl>
     {% if page.links %}
-    <p class="actions">{% for l in page.links %}<a class="button" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>
+    <p class="actions">{% for l in page.links %}<a class="button" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a>{% endfor %}</p>
     {% endif %}
   </header>
   {% if page.image %}

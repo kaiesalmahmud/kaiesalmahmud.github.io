@@ -13,7 +13,7 @@
   authors: "A. Ghosh et al."
   venue: "IEEE International Geoscience and Remote Sensing Symposium (IGARSS), Washington, DC, 2026"
   links:
-    - { label: "Conference", url: "https://www.2020.lagirs.org/view_paper.php?PaperNum=2805&SessionID=1730" }
+    - { label: "IEEE Xplore", url: "https://ieeexplore.ieee.org/abstract/document/11730992" }
   year: 2026
   type: conference
 
@@ -30,7 +30,7 @@
   authors: "K. Al Mahmud, M. Kurum, M. M. Farhad, A. M. Alam, A. C. Gurbuz"
   venue: "IEEE International Geoscience and Remote Sensing Symposium (IGARSS), Brisbane, Australia, 2025, pp. 2500-2504"
   links:
-    - { label: "Conference", url: "https://2025.ieeeigarss.org/view_paper.php?PaperNum=5339&SessionID=1620" }
+    - { label: "IEEE Xplore", url: "https://ieeexplore.ieee.org/abstract/document/11243346" }
   year: 2025
   type: conference
   selected: true
@@ -48,7 +48,7 @@
   authors: "K. Al Mahmud, M. Kurum"
   venue: "USNC-URSI National Radio Science Meeting (NRSM), Boulder, CO, 2025"
   links:
-    - { label: "PDF", url: "https://usncursi.org/archive/nrsm/2025/papers/1106.pdf" }
+    - { label: "IEEE Xplore", url: "https://ieeexplore.ieee.org/abstract/document/10907107" }
   year: 2025
   type: conference
 

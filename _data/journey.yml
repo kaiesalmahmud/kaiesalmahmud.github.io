@@ -1,0 +1,101 @@
+# The Journey page reads this file, oldest stop first.
+#
+# Fields
+#   year     shown on the left rail (required)
+#   thread   one of: hardware, data, community. Sets the dot color.
+#   title    five to eight words (required)
+#   text     one or two short sentences: what you did, and what you carried forward
+#   photo    optional: a file in assets/media/full/ (add it with tools/add_media.py)
+#   youtube  optional: a YouTube video ID; shows its thumbnail instead of a photo
+#   alt      describe the photo for screen readers
+#   link     optional: a project page, for example /projects/sband-radiometer/
+#   current  optional: true marks the stop that is happening now
+
+- year: "2018"
+  thread: community
+  title: Robotics and mechatronics at the University of Dhaka
+  text: >-
+    One degree that mixed electrical, mechanical and computer engineering. I
+    also travelled across Bangladesh to help run regional math olympiads.
+
+- year: "2019"
+  thread: hardware
+  title: A phone-controlled firefighting rover
+  text: >-
+    A government-funded prototype built by a team of five. I built the
+    Raspberry Pi control, the frame and the packaging, and we triggered the
+    extinguisher remotely in a demo at the ICT Ministry.
+
+- year: "2020 to 2021"
+  thread: data
+  title: Turning to machine learning
+  text: >-
+    During the COVID lockdown I taught myself machine learning, then joined the
+    GIS and Remote Sensing Lab at Gazipur, where I first worked with satellite
+    data.
+
+- year: "2021 to 2023"
+  thread: data
+  title: Remote sensing research in the GIS lab
+  text: >-
+    I did the machine learning for a banana leaf disease model and mapped
+    cropping intensity across 544 sub-districts from 20 years of MODIS data.
+  link: /projects/cropping-intensity/
+
+- year: "2021 to 2023"
+  thread: data
+  title: Federated learning that resists poisoned nodes
+  text: >-
+    My undergraduate thesis: selective knowledge distillation that keeps
+    learning with 40% of nodes poisoned. Published at IEEE BigData 2025.
+  link: /projects/federated-learning/
+
+- year: "2023"
+  thread: data
+  title: Industry, from cameras to deployed models
+  text: >-
+    At Bondstein I built a smart-parking prototype from IP cameras to a YOLOv8
+    model to the company's server. At City Group I built a plain-language SQL
+    agent.
+  youtube: XbYh6Wb8F_w
+  alt: Parking occupancy test with detected cars outlined
+  link: /projects/smart-parking/
+
+- year: "2024"
+  thread: hardware
+  title: Back to hardware for the PhD
+  text: >-
+    I missed building the sensor and owning the whole pipeline. At UGA I built
+    an S-band radiometer on a software-defined radio.
+  youtube: hn5QLt3ftXQ
+  alt: Setting up the first version of the radiometer on a tripod
+  link: /projects/sband-radiometer/
+
+- year: "2025"
+  thread: hardware
+  title: First results and first field work
+  text: >-
+    Talk at USNC-URSI NRSM in Boulder, the GRSS Student Grand Challenge win,
+    a tie for third place as team lead in the AERPAW Data Mule Challenge, a
+    CyberPowder fellowship, and the first liquid-nitrogen calibration.
+  youtube: ZpvYhlmsSh0
+  alt: The Husky rover in Whitehall Forest
+  link: /projects/forest-vital-signs/
+
+- year: "2026"
+  thread: hardware
+  title: The instrument in the field
+  text: >-
+    A second calibration campaign (about 1 K agreement), two interference
+    campaigns at AERPAW, talks at IGARSS and VTC2026-Fall, hexacopter flight
+    tests, and my proposal defense in November.
+  link: /projects/aerpaw-campaigns/
+
+- year: "Next"
+  thread: hardware
+  current: true
+  title: An open dataset, flights and onboard adaptation
+  text: >-
+    Releasing the ground-truth dataset, flying the radiometer, and teaching it
+    to detect interference and retune while it measures. PhD expected
+    December 2027.

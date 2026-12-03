@@ -14,8 +14,8 @@ links:
   - { label: "Demo videos", url: "https://youtube.com/playlist?list=PL_z9CsGY5aWaGXuF_rLssy94Zh0DSZq4F" }
 ---
 
-I built this system from data collection to the running service. It was later
-deployed commercially.
+I built the prototype from data collection to the running service in the
+company garage. Bondstein later deployed a next version commercially.
 
 ## Occupancy
 

@@ -68,7 +68,8 @@ ul{padding-left:1.2rem}
 .news li{display:grid;grid-template-columns:5.5rem 1fr;gap:1rem;padding:.7rem 0;border-top:1px solid var(--line)}
 .when{color:var(--muted);font-size:.9375rem;font-variant-numeric:tabular-nums}
 .work li{padding:.9rem 0;border-top:1px solid var(--line)}
-.work a{font-family:var(--display);font-weight:600;font-size:1.3rem;line-height:1.15}
+.work li:has(.thumb){display:grid;grid-template-columns:11rem 1fr;gap:1.25rem;align-items:start}
+.work h3 a{font-family:var(--display);font-weight:600;font-size:1.3rem;line-height:1.15}
 .work p{margin:.3rem 0 0;color:var(--muted)}
 .news li:last-child,.work li:last-child{border-bottom:1px solid var(--line)}
 
@@ -99,6 +100,12 @@ ul{padding-left:1.2rem}
 .project-figure img{border-radius:4px;width:100%}
 .project-figure figcaption{font-size:.9375rem;color:var(--muted);margin-top:.5rem}
 
+/* Drawn diagrams */
+.diagram{margin:0 0 2.5rem;max-width:44rem}
+.prose .diagram{margin-block:2rem}
+.diagram img{width:100%;height:auto;border:1px solid var(--line);border-radius:4px}
+.diagram figcaption{font-size:.9375rem;color:var(--muted);margin-top:.5rem}
+
 /* Research parts: the chip shows the real status of each chapter */
 .part{border-left:3px solid var(--line);padding:.25rem 0 .25rem 1.25rem;margin:1.75rem 0}
 .part h3{margin-top:0;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .75rem}
@@ -111,8 +118,8 @@ ul{padding-left:1.2rem}
 /* Project list */
 .group + .group{margin-top:1rem}
 .project-list li{display:grid;grid-template-columns:1fr;gap:1.5rem;padding:1.4rem 0;border-top:1px solid var(--line)}
-.project-list li:has(.thumb){grid-template-columns:14rem 1fr}
-.project-list .thumb img{aspect-ratio:4/3;object-fit:cover;border-radius:4px;width:100%}
+.project-list li:has(.thumb){grid-template-columns:18rem 1fr;gap:2rem}
+.thumb img{aspect-ratio:16/9;object-fit:cover;border-radius:4px;width:100%;height:auto}
 .prose .project-list h3{margin-top:0;font-size:1.45rem;margin-bottom:.35rem}
 .project-list p{margin:0;max-width:var(--measure)}
 .project-list .meta{color:var(--muted);font-size:.9375rem;margin-top:.35rem}
@@ -159,12 +166,53 @@ ul{padding-left:1.2rem}
 .foot p:first-child{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem}
 .fine{color:var(--muted);font-size:.9375rem}
 
+/* Home status line */
+.actions + p{margin-top:1rem}
+.status{border-left:3px solid var(--hot);padding:.35rem 0 .35rem .9rem;font-weight:500}
+
+/* Journey: a vertical timeline, one stop per row */
+.journey{list-style:none;margin:0;padding:0;position:relative;max-width:62rem}
+.journey::before{content:"";position:absolute;left:6.5rem;top:.5rem;bottom:.5rem;width:2px;background:var(--line)}
+.stop{display:grid;grid-template-columns:5.5rem 1fr;gap:2rem;padding:0 0 2.5rem;position:relative}
+.stop::before{content:"";position:absolute;left:calc(6.5rem - 6px);top:.45rem;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--cold)}
+.stop.thread-data::before{border-color:var(--hot)}
+.stop.thread-community::before{border-color:var(--muted)}
+.stop.current::before{background:var(--hot);border-color:var(--hot)}
+.stop-year{margin:0;color:var(--muted);font-size:.9375rem;font-variant-numeric:tabular-nums;text-align:right;padding-right:.5rem}
+.stop-body{display:grid;grid-template-columns:19rem 1fr;gap:1.75rem;align-items:start;padding-left:1rem}
+.stop-body:not(:has(.stop-media)){grid-template-columns:1fr}
+.stop-media{display:block;position:relative;border-radius:4px;overflow:hidden;background:var(--ink)}
+.stop-media img,img.stop-media{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.stop-text h2{font-size:1.3rem;margin:0 0 .4rem}
+.stop-text p{margin:0 0 .4rem}
+.stop-link{font-size:.9375rem;display:flex;flex-wrap:wrap;gap:.25rem 1.25rem}
+.activities h2{margin-top:2rem}
+.activity-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));gap:1rem 3rem;margin-bottom:3rem}
+.prose .activity-grid h3{margin-top:1rem}
+.activity{max-width:52rem}
+.prose .activity li{margin:0}
+.journey-cta{max-width:46rem;margin-top:1rem;padding:1.25rem 1.5rem;border:1.5px solid var(--line);border-radius:6px}
+.journey-cta h2{margin:0 0 .5rem;font-size:1.4rem}
+.journey-cta p{margin:0}
+.journey-key{color:var(--muted);font-size:.875rem;margin:0 0 2rem}
+.key{display:inline-block;width:.8rem;height:.8rem;border-radius:50%;border:3px solid var(--cold);margin:0 .35rem 0 .9rem;vertical-align:-.1rem}
+.key:first-child{margin-left:0}
+.key.data{border-color:var(--hot)}
+.key.community{border-color:var(--muted)}
+@media (max-width:52rem){
+  .journey::before{left:.45rem}
+  .stop{grid-template-columns:1fr;gap:.25rem;padding-left:1.75rem}
+  .stop::before{left:0}
+  .stop-year{text-align:left;padding:0}
+  .stop-body{grid-template-columns:1fr;padding-left:0}
+}
+
 @media (max-width:52rem){
   .profile-layout{grid-template-columns:1fr;padding-top:2rem;gap:2.25rem}
   .profile{display:flex;align-items:flex-start;gap:1.25rem;padding-bottom:1.75rem;border-bottom:1px solid var(--line)}
   .profile .portrait{width:clamp(5.25rem,20vw,9rem);margin:0}
   .profile h1{font-size:1.8rem}
-  .project-list li:has(.thumb){grid-template-columns:1fr}
+  .project-list li:has(.thumb),.work li:has(.thumb){grid-template-columns:1fr;gap:1rem}
   .lb-nav{margin:0 .25rem;padding:.4rem .6rem}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

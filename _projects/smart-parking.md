@@ -1,6 +1,10 @@
 ---
 title: Smart parking with camera-based occupancy and plate reading
 key: smart-parking
+diagram: smart-parking.svg
+diagram_alt: >-
+  Two pipelines. The first goes from two cameras to car detection, a slot check and an API update. The second goes from one camera to plate detection, character reading, a format check and the server.
+diagram_caption: The two pipelines. Both run on live camera streams.
 summary: An end-to-end system that tracks which parking slots are occupied and reads Bengali license plates from live CCTV streams.
 period: "Jan to May 2023"
 where: Bondstein Technologies, Dhaka
@@ -14,8 +18,8 @@ links:
   - { label: "Demo videos", url: "https://youtube.com/playlist?list=PL_z9CsGY5aWaGXuF_rLssy94Zh0DSZq4F" }
 ---
 
-I built this system from data collection to the running service. It was later
-deployed commercially.
+I built the prototype from data collection to the running service in the
+company garage. Bondstein later deployed a next version commercially.
 
 ## Occupancy
 

@@ -11,6 +11,10 @@ is nothing to install.
 | Name, email, profile links, CV PDF, portrait | `_config.yml` |
 | Home page text | `index.html` |
 | News on the home page | `_data/news.yml` |
+| "PhD expected ... open to ..." line | `status:` in `_config.yml` (empty hides it) |
+| Journey timeline | `_data/journey.yml` |
+| Talks, training, awards, service | `_data/activities.yml` |
+| Diagrams and drawn covers | `assets/img/drawings/` |
 | Publications | `_data/publications.yml` |
 | Photos and video | `_data/gallery.yml` and `assets/media/` |
 | Research page | `research.md` |
@@ -40,7 +44,8 @@ Categories: `Field campaigns`, `Lab`, `Training and conferences`,
 `--project` is optional. It takes the `key` of a project page
 (`sband-radiometer`, `aerpaw-campaigns`, `hexacopter`, `forest-vital-signs`,
 `data-mule-challenge`, `smart-parking`, `federated-learning`,
-`cropping-intensity`, `text-to-sql`) and makes the photo also appear at the
+`cropping-intensity`, `text-to-sql`, `banana-leaf-disease`,
+`firefighting-rover`) and makes the photo also appear at the
 bottom of that page.
 
 ## Add video
@@ -57,6 +62,11 @@ python3 tools/add_media.py clip.mp4 --category Lab
 GitHub rejects files over 100 MB and asks that a site stay under 1 GB.
 
 ## Give a project a cover image
+
+A project card shows the first of these that exists: `image:`, a gallery photo
+tagged with the project, a still from its first video, or the drawing in
+`cover:`. So a real photo replaces the drawing as soon as you add one.
+`diagram:` is the explanatory drawing on the project's own page.
 
 Put an image in `assets/img/` and add this to the top of the project file:
 

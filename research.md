@@ -27,6 +27,11 @@ I work in the <a href="{{ site.lab_url }}" target="_blank" rel="noopener">IMPRES
 Dr. Mehmet Kurum, in collaboration with Dr. Ali C. Gurbuz at NC State. The
 dissertation has four parts.
 
+<figure class="diagram">
+  <img src="{{ '/assets/img/drawings/dissertation-map.svg' | relative_url }}" alt="The instrument, completed, leads to controlled experiments, ongoing, and then to onboard adaptation, proposed. A proposed digital twin uses the instrument models and real recordings and gives simulated data to onboard adaptation.">
+  <figcaption>How the four parts connect.</figcaption>
+</figure>
+
 <div class="part" markdown="1">
 
 ### The instrument <span class="chip done">Completed</span>

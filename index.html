@@ -25,7 +25,9 @@ title: Kaies Al Mahmud
     <section>
       <h2>About me</h2>
       <p>I build microwave instruments and study how they can share radio spectrum with 5G networks. At the University of Georgia, I designed and built an S-band radiometer on a software-defined radio. I use it at the AERPAW testbed to measure how nearby transmissions affect its readings.</p>
-      <a href="{{ '/research/' | relative_url }}">More about my research</a>
+      {% if site.status and site.status != "" %}<p class="status">{{ site.status }}</p>{% endif %}
+      <p class="actions"><a class="button primary" href="{{ '/cv/' | relative_url }}">CV</a><a class="button" href="mailto:{{ site.email }}">Email me</a><a class="button" href="{{ '/journey/' | relative_url }}">My journey</a></p>
+      <p><a href="{{ '/research/' | relative_url }}">More about my research</a></p>
     </section>
     <section>
       <div class="section-heading"><h2>Selected projects</h2><a href="{{ '/projects/' | relative_url }}">All projects</a></div>
@@ -35,7 +37,8 @@ title: Kaies Al Mahmud
         {% for group in groups %}
           {% assign projects = featured | where: "group", group %}
           {% for p in projects %}
-          <li><h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3><p>{{ p.summary }}</p></li>
+          {% include cover.html p=p %}
+          <li>{% if cover %}<a class="thumb" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ cover }}" alt="" loading="lazy"></a>{% endif %}<div><h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3><p>{{ p.summary }}</p></div></li>
           {% endfor %}
         {% endfor %}
       </ul>

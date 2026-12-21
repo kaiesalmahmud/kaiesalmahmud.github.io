@@ -1,6 +1,10 @@
 ---
 title: Unlocking Forest Vital Signs
 key: forest-vital-signs
+diagram: forest-gnss.svg
+diagram_alt: >-
+  Satellite signals reach a receiver under open sky and a second receiver on a rover under the trees, while an aircraft scans the canopy with LiDAR.
+diagram_caption: How the measurement works. Not to scale.
 summary: Mapping vegetation optical depth by combining GNSS signals measured under the canopy with airborne LiDAR.
 period: 2025 to present
 where: IMPRESS Lab, University of Georgia

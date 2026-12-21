@@ -1,0 +1,130 @@
+# The Journey page reads this file, oldest stop first.
+#
+# Fields
+#   year     shown on the left rail (required)
+#   thread   one of: hardware, data, community. Sets the dot color.
+#   title    five to eight words (required)
+#   text     one or two short sentences: what you did, and what you carried forward
+#   photo    optional: a file in assets/media/full/ (add it with tools/add_media.py); wins over a drawing or video
+#   youtube  optional: a YouTube video ID; shows its thumbnail instead of a photo
+#   alt      describe the photo for screen readers
+#   drawing  optional: a file in assets/img/drawings/, used until there is a photo
+#   links    optional: project pages, as a list of { label, url }
+#   current  optional: true marks the stop that is happening now
+
+- year: "2018"
+  thread: community
+  title: Robotics and mechatronics at the University of Dhaka
+  text: >-
+    One degree that mixed electrical, mechanical and computer engineering. I
+    also travelled across Bangladesh to help run regional math olympiads.
+  drawing: cover-campus.svg
+  alt: Drawing of a gear and a circuit symbol
+
+- year: "2019"
+  thread: hardware
+  title: A phone-controlled firefighting rover
+  text: >-
+    A government-funded prototype built by a team of five. I built the
+    Raspberry Pi control, the frame and the packaging, and we triggered the
+    extinguisher remotely in a demo at the ICT Ministry.
+  drawing: cover-rover.svg
+  alt: Drawing of a rover putting out a fire
+  links:
+    - { label: "The rover", url: /projects/firefighting-rover/ }
+
+- year: "2020 to 2021"
+  thread: data
+  title: Turning to machine learning
+  text: >-
+    During the COVID lockdown I taught myself machine learning, then joined the
+    GIS and Remote Sensing Lab at Gazipur, where I first worked with satellite
+    data.
+  drawing: cover-ml.svg
+  alt: Drawing of a small neural network
+
+- year: "2021 to 2023"
+  thread: data
+  title: Remote sensing research in the GIS lab
+  text: >-
+    I did the machine learning for a banana leaf disease model and mapped
+    cropping intensity across 544 sub-districts from 20 years of MODIS data.
+  drawing: cover-banana.svg
+  alt: Drawing of a banana leaf with disease spots
+  links:
+    - { label: "Banana leaf diseases", url: /projects/banana-leaf-disease/ }
+    - { label: "Cropping intensity", url: /projects/cropping-intensity/ }
+
+- year: "2021 to 2023"
+  thread: data
+  title: Federated learning that resists poisoned nodes
+  text: >-
+    My undergraduate thesis: selective knowledge distillation that keeps
+    learning with 40% of nodes poisoned. Published at IEEE BigData 2025.
+  drawing: cover-federated.svg
+  alt: Drawing of five clients, two of them kept out of the shared result
+  links:
+    - { label: "Federated learning", url: /projects/federated-learning/ }
+
+- year: "2023"
+  thread: data
+  title: Industry, from cameras to deployed models
+  text: >-
+    At Bondstein I built a smart-parking prototype from IP cameras to a YOLOv8
+    model to the company's server. At City Group I built a plain-language SQL
+    agent.
+  youtube: XbYh6Wb8F_w
+  alt: Parking occupancy test with detected cars outlined
+  links:
+    - { label: "Smart parking", url: /projects/smart-parking/ }
+    - { label: "Questions to SQL", url: /projects/text-to-sql/ }
+
+- year: "2024"
+  thread: hardware
+  title: Back to hardware for the PhD
+  text: >-
+    I missed building the sensor and owning the whole pipeline. At UGA I built
+    an S-band radiometer on a software-defined radio.
+  youtube: hn5QLt3ftXQ
+  alt: Setting up the first version of the radiometer on a tripod
+  links:
+    - { label: "The radiometer", url: /projects/sband-radiometer/ }
+
+- year: "2025"
+  thread: hardware
+  title: First results and first field work
+  text: >-
+    Talk at USNC-URSI NRSM in Boulder, the GRSS Student Grand Challenge win,
+    a tie for third place as team lead in the AERPAW Data Mule Challenge, a
+    CyberPowder fellowship, and the first liquid-nitrogen calibration.
+  photo: aerpaw-workshop-poster.jpg
+  alt: Kaies Al Mahmud next to a research poster
+  links:
+    - { label: "Forest Vital Signs", url: /projects/forest-vital-signs/ }
+    - { label: "Data Mule Challenge", url: /projects/data-mule-challenge/ }
+
+- year: "2026"
+  thread: hardware
+  title: The instrument in the field
+  text: >-
+    A second calibration campaign (about 1 K agreement), two interference
+    campaigns at AERPAW, talks at IGARSS and VTC2026-Fall, hexacopter flight
+    tests, and my proposal defense in November.
+  photo: aerpaw-first-campaign.jpg
+  alt: The radiometer on a tripod near a base station tower
+  links:
+    - { label: "AERPAW campaigns", url: /projects/aerpaw-campaigns/ }
+    - { label: "Hexacopter", url: /projects/hexacopter/ }
+
+- year: "Next"
+  thread: hardware
+  current: true
+  title: An open dataset, flights and onboard adaptation
+  text: >-
+    Releasing the ground-truth dataset, flying the radiometer, and teaching it
+    to detect interference and retune while it measures. PhD expected
+    December 2027.
+  photo: hexacopter-dummy-payload.jpg
+  alt: The hexacopter with a dummy payload on a landing pad
+  links:
+    - { label: "Research plan", url: /research/ }

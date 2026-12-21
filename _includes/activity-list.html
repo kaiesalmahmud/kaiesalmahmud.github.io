@@ -1,0 +1,5 @@
+<ul class="news activity">
+  {% for a in include.items %}
+  <li><span class="when">{{ a.when }}</span><span>{% if a.link %}<a href="{{ a.link | relative_url }}">{{ a.text }}</a>{% else %}{{ a.text }}{% endif %}</span></li>
+  {% endfor %}
+</ul>

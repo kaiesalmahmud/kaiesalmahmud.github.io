@@ -17,7 +17,6 @@ title: Kaies Al Mahmud
         <a href="{{ site.orcid }}" target="_blank" rel="noopener">ORCID</a>
         <a href="{{ site.github }}" target="_blank" rel="noopener">GitHub</a>
         <a href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="{{ '/cv/' | relative_url }}">CV</a>
       </div>
     </div>
   </aside>
@@ -26,8 +25,8 @@ title: Kaies Al Mahmud
       <h2>About me</h2>
       <p>I build microwave instruments and study how they can share radio spectrum with 5G networks. At the University of Georgia, I designed and built an S-band radiometer on a software-defined radio. I use it at the AERPAW testbed to measure how nearby transmissions affect its readings.</p>
       {% if site.status and site.status != "" %}<p class="status">{{ site.status }}</p>{% endif %}
-      <p class="actions"><a class="button primary" href="{{ '/cv/' | relative_url }}">CV</a><a class="button" href="mailto:{{ site.email }}">Email me</a><a class="button" href="{{ '/journey/' | relative_url }}">My journey</a></p>
-      <p><a href="{{ '/research/' | relative_url }}">More about my research</a></p>
+      <p class="actions"><a class="button primary" href="{{ '/cv/' | relative_url }}">CV</a><a class="button" href="mailto:{{ site.email }}">Email me</a></p>
+      <p>Read more about <a href="{{ '/research/' | relative_url }}">my research</a> or <a href="{{ '/journey/' | relative_url }}">how I got here</a>.</p>
     </section>
     <section>
       <div class="section-heading"><h2>Selected projects</h2><a href="{{ '/projects/' | relative_url }}">All projects</a></div>
@@ -44,9 +43,13 @@ title: Kaies Al Mahmud
       </ul>
     </section>
     <section>
+      <h2>Side projects</h2>
+      {% include side-projects.html %}
+    </section>
+    <section>
       <h2>Recent news</h2>
       <ul class="news">
-        {% for n in site.data.news limit: 5 %}
+        {% for n in site.data.news limit: 4 %}
         <li><span class="when">{{ n.when }}</span><span>{{ n.text }}</span></li>
         {% endfor %}
       </ul>

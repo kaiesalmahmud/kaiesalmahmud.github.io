@@ -14,7 +14,8 @@ is nothing to install.
 | "PhD expected ... open to ..." line | `status:` in `_config.yml` (empty hides it) |
 | Journey timeline | `_data/journey.yml` |
 | Talks, training, awards, service | `_data/activities.yml` |
-| Diagrams and drawn covers | `assets/img/drawings/` |
+| Figures on project pages | `assets/img/figures/`, placed with `{% include figure.html %}` |
+| Side projects | `_data/side_projects.yml` |
 | Publications | `_data/publications.yml` |
 | Photos and video | `_data/gallery.yml` and `assets/media/` |
 | Research page | `research.md` |
@@ -64,9 +65,8 @@ GitHub rejects files over 100 MB and asks that a site stay under 1 GB.
 ## Give a project a cover image
 
 A project card shows the first of these that exists: `image:`, a gallery photo
-tagged with the project, a still from its first video, or the drawing in
-`cover:`. So a real photo replaces the drawing as soon as you add one.
-`diagram:` is the explanatory drawing on the project's own page.
+tagged with the project, or a still from its first video. Without any of them
+the card is text only.
 
 Put an image in `assets/img/` and add this to the top of the project file:
 

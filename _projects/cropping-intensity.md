@@ -1,11 +1,6 @@
 ---
 title: National cropping intensity mapping for Bangladesh
 key: cropping-intensity
-cover: cover-cropping.svg
-diagram: cropping-peaks.svg
-diagram_alt: >-
-  Three vegetation curves over two years with one, two and three peaks per year.
-diagram_caption: Each harvest cycle leaves a peak in the vegetation index, so counting peaks gives the number of crops. The curves are drawn to explain the idea and are not data.
 summary: Mapping how many crops are grown per year across 544 sub-districts from two decades of satellite data.
 period: 2022 to 2023
 where: GIS and Remote Sensing Lab, Gazipur Agricultural University

@@ -1,11 +1,6 @@
 ---
 title: A phone-controlled firefighting rover
 key: firefighting-rover
-cover: cover-rover.svg
-diagram: rover-control.svg
-diagram_alt: >-
-  A phone connects over Wi-Fi to a Raspberry Pi, which drives the motors and the extinguisher trigger and reads a smoke sensor.
-diagram_caption: How the rover is controlled.
 summary: A prototype rover that goes where it is unsafe for firefighters and triggers an extinguisher remotely.
 period: "2019"
 where: University of Dhaka

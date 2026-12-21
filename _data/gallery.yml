@@ -38,14 +38,6 @@
   photo: radiometer-field-oct-2026.jpg
   alt: "A white instrument box with a blue horn antenna on a tripod in a field, with a person standing beside it"
 
-- title: "Radiometer and base station"
-  caption: "The round mesh screen sits at the base of the horn antenna."
-  date: "Apr 2026"
-  category: Field campaigns
-  project: aerpaw-campaigns
-  photo: radiometer-and-tower.jpg
-  alt: "The radiometer on a tripod with a round mesh screen behind its horn and a tower in the background"
-
 - title: "The hexacopter with a dummy payload"
   caption: "The payload hangs from the carbon-fiber mount under the frame."
   date: "Oct 2026"
@@ -61,12 +53,10 @@
   photo: hexacopter-preflight.jpg
   alt: "A person with a remote controller kneeling behind the hexacopter on its landing pad"
 
-- title: "The hexacopter at AERPAW"
-  date: "Oct 2026"
+- title: "Hexacopter flight"
   category: Field campaigns
   project: hexacopter
-  photo: hexacopter-at-aerpaw.jpg
-  alt: "The hexacopter on a landing pad with a base station tower behind it"
+  youtube: bBtUC6-DLH0
 
 - title: "Frame assembled, arms folded"
   date: "Dec 2024"
@@ -74,29 +64,6 @@
   project: hexacopter
   photo: hexacopter-assembly.jpg
   alt: "The hexacopter frame on a lab floor with its propellers folded"
-
-- title: "Takeoff during a test flight"
-  date: "Oct 2026"
-  category: Field campaigns
-  project: hexacopter
-  video: hexacopter-takeoff.mp4
-  poster: hexacopter-takeoff.jpg
-
-- title: "The low-noise amplifier on its plate"
-  caption: "The aluminum plate keeps the front end at a steady temperature. The radio board sits one layer above."
-  date: "2025"
-  category: Lab
-  project: sband-radiometer
-  photo: lna-on-plate.jpg
-  alt: "A metal amplifier module with coaxial connectors mounted on an aluminum plate"
-
-- title: "The RF switch"
-  caption: "The switch selects between the antenna and the reference sources."
-  date: "2025"
-  category: Lab
-  project: sband-radiometer
-  photo: rf-switch-close-up.jpg
-  alt: "A cylindrical RF switch with gold coaxial connectors on an aluminum plate"
 
 - title: "The full stack out of its box"
   caption: "The control and power layer is on top, with the battery beside it."
@@ -121,12 +88,6 @@
   photo: rover-and-receivers.jpg
   alt: "Two round antennas on a tripod and a yellow and black rover in a green forest"
 
-- title: "The Husky rover on the forest floor"
-  category: Field campaigns
-  project: forest-vital-signs
-  photo: husky-rover-forest.jpg
-  alt: "A four-wheeled yellow and black rover on fallen leaves in a forest"
-
 - title: "The rover with its full payload"
   caption: "The gimbal at the front carries the antenna."
   date: "2025"
@@ -135,6 +96,20 @@
   photo: husky-rover-payload.jpg
   alt: "A rover carrying antennas and sensors on a forest road, with its operator behind it"
 
+- title: "IEEE VTC2026-Fall in Boston"
+  caption: "With the student travel award from the IEEE Vehicular Technology Society and the National Science Foundation."
+  date: "Sep 2026"
+  category: Training and conferences
+  photo: vtc-2026.jpg
+  alt: "Kaies Al Mahmud holding an award certificate in front of an IEEE VTS backdrop"
+
+- title: "CyberPowder training"
+  caption: "The 2025 group at the University of Utah."
+  date: "2025"
+  category: Training and conferences
+  photo: cyberpowder-2025.jpg
+  alt: "A group of people on a rooftop with mountains behind them"
+
 - title: "Poster at the AERPAW Community Workshop"
   caption: "I presented the adaptive radiometer and its digital twin."
   date: "May 2025"
@@ -142,6 +117,12 @@
   project: sband-radiometer
   photo: aerpaw-workshop-poster.jpg
   alt: "Kaies Al Mahmud next to a research poster about microwave radiometry in the S-band"
+
+- title: "AERPAW Community Workshop"
+  date: "May 2025"
+  category: Training and conferences
+  photo: aerpaw-workshop-group.jpg
+  alt: "A large group of workshop participants in front of a radio tower"
 
 - title: "Third place in the Data Mule Challenge"
   caption: "Announcement graphic by AERPAW."
@@ -175,3 +156,17 @@
   category: Earlier work
   project: smart-parking
   youtube: XbYh6Wb8F_w
+
+- title: "Demonstrating the firefighting rover"
+  caption: "At the ICT Ministry of Bangladesh."
+  date: "2019"
+  category: Earlier work
+  project: firefighting-rover
+  photo: firefighting-rover-demo.jpg
+  alt: "A red tracked rover on a floor with a group of people standing around it"
+
+- title: "Math camp in Bangladesh"
+  date: "2018"
+  category: Earlier work
+  photo: math-camp.jpg
+  alt: "Two instructors standing at a board"

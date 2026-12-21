@@ -4,10 +4,6 @@ key: sband-radiometer
 image: /assets/img/radiometer-cover.jpg
 image_alt: The radiometer box with its horn antenna on a tripod in a field, with a person standing beside it
 image_caption: The instrument in the field at the AERPAW testbed, October 2026. The horn antenna is on top of the box.
-diagram: radiometer-chain.svg
-diagram_alt: >-
-  Block diagram. Two antenna ports, a hot source and an active cold source feed a four-way switch, then an isolator, a bandpass filter and a low-noise amplifier on a temperature-controlled plate, then a software-defined radio and a computer.
-diagram_caption: The signal chain. The two reference sources go through the same path as the antenna, so every pass calibrates the receiver.
 summary: I designed, built and calibrated a microwave radiometer that records raw I/Q, so interference can be studied in the same data as the measurement.
 period: 2024 to present
 where: IMPRESS Lab, University of Georgia
@@ -48,6 +44,10 @@ and integrated it with the radio and the control computers.
   runs on a mini-computer with Raspberry Pi nodes, and it can be mounted in a
   stationary box or on a UAS payload frame.
 
+{% include figure.html src="radiometer-schematic.png" alt="Block diagram of the radiometer. The antenna, an ambient load and an active cold source feed a four-way switch, then an isolator, a bandpass filter and an amplifier on a temperature-controlled plate, then a software-defined radio and the control computers." caption="The receiver and its digital backend. The reference sources share the signal path of the antenna." %}
+
+{% include figure.html src="radiometer-packaging.jpg" alt="Four labeled photos: the RF layer, the heating pads, the three-layer structure and the complete setup" caption="The RF layer, the heating pads under its plate, the three-layer stack and the complete setup." %}
+
 ## Software
 
 I wrote the Python software that drives the RF switch, logs temperatures and
@@ -61,6 +61,8 @@ The active cold source is the reference the whole calibration depends on, so
 I characterized it against a liquid nitrogen load at five frequencies and
 several plate temperatures. I repeated the measurement in a second campaign
 three months later. The two campaigns show approximately 1 K agreement.
+
+{% include figure.html src="calibration-setup.jpg" alt="The radiometer on a bench next to two insulated containers labeled dry ice and liquid nitrogen" caption="The calibration setup on the bench." %}
 
 ## Papers
 

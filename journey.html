@@ -4,16 +4,13 @@ permalink: /journey/
 wide: true
 lead: I build sensing systems end to end, from the sensor to real data to machine learning, and I take on hard new problems until they work.
 ---
-<p class="journey-key"><span class="key hardware"></span>Hardware and RF <span class="key data"></span>Data and machine learning <span class="key community"></span>Community</p>
 <ol class="journey">
   {% for s in site.data.journey %}
-  <li class="stop thread-{{ s.thread | default: 'hardware' }}{% if s.current %} current{% endif %}">
+  <li class="stop{% if s.current %} current{% endif %}">
     <p class="stop-year">{{ s.year }}</p>
     <div class="stop-body">
       {% if s.photo %}
       <img class="stop-media" src="{{ '/assets/media/thumb/' | append: s.photo | relative_url }}" alt="{{ s.alt | default: s.title | escape }}" loading="lazy">
-      {% elsif s.drawing %}
-      <img class="stop-media" src="{{ '/assets/img/drawings/' | append: s.drawing | relative_url }}" alt="{{ s.alt | default: s.title | escape }}" loading="lazy">
       {% elsif s.youtube %}
       <a class="stop-media stop-video" href="https://www.youtube.com/watch?v={{ s.youtube }}" target="_blank" rel="noopener">
         <img src="https://i.ytimg.com/vi/{{ s.youtube }}/hqdefault.jpg" alt="{{ s.alt | default: s.title | escape }}" loading="lazy">
@@ -34,12 +31,13 @@ lead: I build sensing systems end to end, from the sensor to real data to machin
 <section class="activities">
   <h2>Along the way</h2>
   <div class="activity-grid">
-    <div><h3>Talks</h3>{% include activity-list.html items=site.data.activities.talks %}</div>
     <div><h3>Training</h3>{% include activity-list.html items=site.data.activities.training %}</div>
     <div><h3>Awards</h3>{% include activity-list.html items=site.data.activities.awards %}</div>
     <div><h3>Service</h3>{% include activity-list.html items=site.data.activities.service %}</div>
   </div>
 </section>
+
+<p>More photos and videos are in the <a href="{{ '/gallery/' | relative_url }}">gallery</a>.</p>
 
 <section class="journey-cta">
   <h2>What I am looking for</h2>

@@ -1,11 +1,6 @@
 ---
 title: Detecting banana leaf diseases with a small neural network
 key: banana-leaf-disease
-cover: cover-banana.svg
-diagram: banana-leaf.svg
-diagram_alt: >-
-  A leaf photo goes through a compact neural network, which answers Pestalotiopsis, Sigatoka, Cordana or healthy.
-diagram_caption: The model takes one photo and picks one of four answers.
 summary: A lightweight image classifier that tells three common banana leaf diseases apart from a photo.
 period: 2021 to 2022
 where: GIS and Remote Sensing Lab, Gazipur Agricultural University

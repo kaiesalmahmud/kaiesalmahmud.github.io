@@ -7,7 +7,6 @@ layout: default
     <p class="crumb"><a href="{{ '/projects/' | relative_url }}">Projects</a></p>
     <h1>{{ page.title }}</h1>
     <p class="lead">{{ page.summary }}</p>
-    {% if media.size > 0 %}<p><a href="#media">View project media ({{ media.size }})</a></p>{% endif %}
     <dl class="facts">
       {% if page.period %}<div><dt>When</dt><dd>{{ page.period }}</dd></div>{% endif %}
       {% if page.where %}<div><dt>Where</dt><dd>{{ page.where }}</dd></div>{% endif %}
@@ -22,13 +21,6 @@ layout: default
   <figure class="project-figure">
     <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}">
     {% if page.image_caption %}<figcaption>{{ page.image_caption }}</figcaption>{% endif %}
-  </figure>
-  {% endif %}
-  {% if page.diagram %}
-  <figure class="diagram">
-    {% assign d = "/assets/img/drawings/" | append: page.diagram | relative_url %}
-    <a href="{{ d }}"><img src="{{ d }}" alt="{{ page.diagram_alt | escape }}"></a>
-    {% if page.diagram_caption %}<figcaption>{{ page.diagram_caption }}</figcaption>{% endif %}
   </figure>
   {% endif %}
   <div class="prose">

@@ -1,7 +1,6 @@
-{% comment %} Picks a project's picture into "cover": its own image, then a gallery photo, then a video still, then a drawing. {% endcomment %}
-{% assign cover = nil %}{% assign cover_kind = "photo" %}
+{% comment %} Picks a project's picture into "cover": its own image, then a gallery photo, then a video still. {% endcomment %}
+{% assign cover = nil %}
 {% if include.p.image %}{% assign cover = include.p.image | relative_url %}{% endif %}
 {% assign cover_media = site.data.gallery | where: "project", include.p.key %}
 {% unless cover %}{% for item in cover_media %}{% assign still = item.photo | default: item.poster %}{% if still %}{% assign cover = "/assets/media/thumb/" | append: still | relative_url %}{% break %}{% endif %}{% endfor %}{% endunless %}
 {% unless cover %}{% for item in cover_media %}{% if item.youtube %}{% assign cover = "https://i.ytimg.com/vi/" | append: item.youtube | append: "/hqdefault.jpg" %}{% break %}{% endif %}{% endfor %}{% endunless %}
-{% unless cover %}{% if include.p.cover %}{% assign cover = "/assets/img/drawings/" | append: include.p.cover | relative_url %}{% endif %}{% endunless %}

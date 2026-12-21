@@ -1,11 +1,6 @@
 ---
 title: AERPAW Autonomous Data Mule Challenge
 key: data-mule-challenge
-cover: cover-data-mule.svg
-diagram: data-mule.svg
-diagram_alt: >-
-  A drone between three base stations compares a weak and a strong link, picks a base station, then flies there or hovers to download, and repeats.
-diagram_caption: The decision the drone repeats during the mission. Not to scale.
 summary: A student competition where an autonomous drone has to download as much data as it can from several base stations in a fixed mission time.
 period: "2025"
 where: AERPAW, NC State University

@@ -1,11 +1,6 @@
 ---
 title: Semi-supervised federated learning that resists poisoned nodes
 key: federated-learning
-cover: cover-federated.svg
-diagram: federated-selection.svg
-diagram_alt: >-
-  Five clients. Three clean clients pass an accuracy threshold and two poisoned clients do not. The class scores of the clients that passed are averaged, and every client trains to match the result.
-diagram_caption: One training round. Poisoned clients are kept out of the average, but they still learn from it.
 summary: A federated learning method that uses selective knowledge distillation to keep learning when some participants send bad updates.
 period: 2021 to 2023
 where: University of Dhaka
@@ -30,6 +25,8 @@ it selects which knowledge to pass on.
   The threshold changes every round.
 - Each client labels part of its own data with its current model, so it needs
   fewer labeled examples.
+
+{% include figure.html src="skd-framework.png" alt="Two private models learn from public and private data, produce class scores, and learn from the averaged scores" caption="The framework, as shown in our paper." %}
 
 In our experiments it stayed robust with up to 40% of the nodes poisoned.
 

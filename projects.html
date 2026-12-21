@@ -1,18 +1,15 @@
 ---
 title: Projects
 permalink: /projects/
-lead: Instruments, field experiments and software from my PhD, and machine learning work from before it.
+lead: Instruments and field experiments from my PhD, things I build on the side, and machine learning work from before it.
 wide: true
 ---
 {% assign all = site.projects | sort: "order" %}
-{% assign groups = "phd,earlier" | split: "," %}
-{% for group in groups %}
 <section class="group">
-  <h2>{% if group == "phd" %}PhD research{% else %}Earlier work{% endif %}</h2>
+  <h2>PhD research</h2>
   <ul class="project-list">
-    {% assign projects = all | where: "group", group %}
+    {% assign projects = all | where: "group", "phd" %}
     {% for p in projects %}
-    {% assign media = site.data.gallery | where: "project", p.key %}
     {% include cover.html p=p %}
     <li>
       {% if cover %}<a class="thumb" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ cover }}" alt="" loading="lazy"></a>{% endif %}
@@ -20,11 +17,25 @@ wide: true
         <h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
         <p>{{ p.summary }}</p>
         {% if p.role %}<p class="meta">My role: {{ p.role }}</p>{% endif %}
-        <p class="meta">{{ p.where }}{% if p.where and p.period %}, {% endif %}{{ p.period }}</p>
-        {% if media.size > 0 %}<a href="{{ p.url | relative_url }}#media">View project media ({{ media.size }})</a>{% endif %}
       </div>
     </li>
     {% endfor %}
   </ul>
 </section>
-{% endfor %}
+<section class="group">
+  <h2>Side projects</h2>
+  {% include side-projects.html %}
+</section>
+<section class="group">
+  <h2>Earlier work</h2>
+  <ul class="project-list compact">
+    {% assign projects = all | where: "group", "earlier" %}
+    {% for p in projects %}
+    <li>
+      <h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
+      <p>{{ p.summary }}</p>
+      <p class="meta">{{ p.where }}{% if p.where and p.period %}, {% endif %}{{ p.period }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

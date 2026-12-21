@@ -1,10 +1,10 @@
-# Newest first. The home page shows the first five.
+# Newest first. The home page shows the first four.
 - when: Nov 2026
   text: Defended my dissertation proposal.
 - when: Oct 2026
   text: Led our second interference campaign at the AERPAW testbed, with 120 experiments at four receiver sites.
 - when: Sep 2026
-  text: Presented the S-band radiometer at IEEE VTC2026-Fall in Boston.
+  text: Presented the S-band radiometer at IEEE VTC2026-Fall in Boston, with a student travel award.
 - when: 2026
   text: Gave an oral talk on the radiometer at IGARSS 2026 in Washington, DC.
 - when: 2026

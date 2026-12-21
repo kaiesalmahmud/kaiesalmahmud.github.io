@@ -1,6 +1,10 @@
 ---
 title: An S-band radiometer built on a software-defined radio
 key: sband-radiometer
+diagram: radiometer-chain.svg
+diagram_alt: >-
+  Block diagram. Two antenna ports, a hot source and an active cold source feed a four-way switch, then an isolator, a bandpass filter and a low-noise amplifier on a temperature-controlled plate, then a software-defined radio and a computer.
+diagram_caption: The signal chain. The two reference sources go through the same path as the antenna, so every pass calibrates the receiver.
 summary: I designed, built and calibrated a microwave radiometer that records raw I/Q, so interference can be studied in the same data as the measurement.
 period: 2024 to present
 where: IMPRESS Lab, University of Georgia
@@ -16,7 +20,20 @@ report only the total power in a protected band. This one is built to work in
 a band that is shared with 5G, so it keeps the full raw signal and can be
 re-tuned.
 
+## Results so far
+
+- Two liquid nitrogen calibration campaigns, with approximately 1 K agreement
+  between them.
+- Two field campaigns at the [AERPAW testbed]({{ '/projects/aerpaw-campaigns/' | relative_url }}),
+  with about 1 TB of raw I/Q recorded in the second one.
+- Three papers, and talks at IEEE VTC2026-Fall, IGARSS 2026 and USNC-URSI
+  NRSM 2025.
+
 ## How it is built
+
+The design adapts earlier radiometers from our lab to a band that is shared
+with 5G. I selected the RF components, soldered and assembled the receiver,
+and integrated it with the radio and the control computers.
 
 - A four-way RF switch cycles between two antenna ports, a hot source and an
   active cold source. One full cycle takes about one second, so the receiver

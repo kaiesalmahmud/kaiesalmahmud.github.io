@@ -5,10 +5,11 @@
 #   thread   one of: hardware, data, community. Sets the dot color.
 #   title    five to eight words (required)
 #   text     one or two short sentences: what you did, and what you carried forward
-#   photo    optional: a file in assets/media/full/ (add it with tools/add_media.py)
+#   photo    optional: a file in assets/media/full/ (add it with tools/add_media.py); wins over a drawing or video
 #   youtube  optional: a YouTube video ID; shows its thumbnail instead of a photo
 #   alt      describe the photo for screen readers
-#   link     optional: a project page, for example /projects/sband-radiometer/
+#   drawing  optional: a file in assets/img/drawings/, used until there is a photo
+#   links    optional: project pages, as a list of { label, url }
 #   current  optional: true marks the stop that is happening now
 
 - year: "2018"
@@ -17,6 +18,8 @@
   text: >-
     One degree that mixed electrical, mechanical and computer engineering. I
     also travelled across Bangladesh to help run regional math olympiads.
+  drawing: cover-campus.svg
+  alt: Drawing of a gear and a circuit symbol
 
 - year: "2019"
   thread: hardware
@@ -25,6 +28,10 @@
     A government-funded prototype built by a team of five. I built the
     Raspberry Pi control, the frame and the packaging, and we triggered the
     extinguisher remotely in a demo at the ICT Ministry.
+  drawing: cover-rover.svg
+  alt: Drawing of a rover putting out a fire
+  links:
+    - { label: "The rover", url: /projects/firefighting-rover/ }
 
 - year: "2020 to 2021"
   thread: data
@@ -33,6 +40,8 @@
     During the COVID lockdown I taught myself machine learning, then joined the
     GIS and Remote Sensing Lab at Gazipur, where I first worked with satellite
     data.
+  drawing: cover-ml.svg
+  alt: Drawing of a small neural network
 
 - year: "2021 to 2023"
   thread: data
@@ -40,7 +49,11 @@
   text: >-
     I did the machine learning for a banana leaf disease model and mapped
     cropping intensity across 544 sub-districts from 20 years of MODIS data.
-  link: /projects/cropping-intensity/
+  drawing: cover-banana.svg
+  alt: Drawing of a banana leaf with disease spots
+  links:
+    - { label: "Banana leaf diseases", url: /projects/banana-leaf-disease/ }
+    - { label: "Cropping intensity", url: /projects/cropping-intensity/ }
 
 - year: "2021 to 2023"
   thread: data
@@ -48,7 +61,10 @@
   text: >-
     My undergraduate thesis: selective knowledge distillation that keeps
     learning with 40% of nodes poisoned. Published at IEEE BigData 2025.
-  link: /projects/federated-learning/
+  drawing: cover-federated.svg
+  alt: Drawing of five clients, two of them kept out of the shared result
+  links:
+    - { label: "Federated learning", url: /projects/federated-learning/ }
 
 - year: "2023"
   thread: data
@@ -59,7 +75,9 @@
     agent.
   youtube: XbYh6Wb8F_w
   alt: Parking occupancy test with detected cars outlined
-  link: /projects/smart-parking/
+  links:
+    - { label: "Smart parking", url: /projects/smart-parking/ }
+    - { label: "Questions to SQL", url: /projects/text-to-sql/ }
 
 - year: "2024"
   thread: hardware
@@ -69,7 +87,8 @@
     an S-band radiometer on a software-defined radio.
   youtube: hn5QLt3ftXQ
   alt: Setting up the first version of the radiometer on a tripod
-  link: /projects/sband-radiometer/
+  links:
+    - { label: "The radiometer", url: /projects/sband-radiometer/ }
 
 - year: "2025"
   thread: hardware
@@ -80,7 +99,9 @@
     CyberPowder fellowship, and the first liquid-nitrogen calibration.
   youtube: ZpvYhlmsSh0
   alt: The Husky rover in Whitehall Forest
-  link: /projects/forest-vital-signs/
+  links:
+    - { label: "Forest Vital Signs", url: /projects/forest-vital-signs/ }
+    - { label: "Data Mule Challenge", url: /projects/data-mule-challenge/ }
 
 - year: "2026"
   thread: hardware
@@ -89,7 +110,11 @@
     A second calibration campaign (about 1 K agreement), two interference
     campaigns at AERPAW, talks at IGARSS and VTC2026-Fall, hexacopter flight
     tests, and my proposal defense in November.
-  link: /projects/aerpaw-campaigns/
+  drawing: cover-aerpaw.svg
+  alt: Drawing of the radiometer on a tripod near two base stations
+  links:
+    - { label: "AERPAW campaigns", url: /projects/aerpaw-campaigns/ }
+    - { label: "Hexacopter", url: /projects/hexacopter/ }
 
 - year: "Next"
   thread: hardware
@@ -99,3 +124,7 @@
     Releasing the ground-truth dataset, flying the radiometer, and teaching it
     to detect interference and retune while it measures. PhD expected
     December 2027.
+  drawing: cover-next.svg
+  alt: Drawing of a drone measuring the ground near a base station
+  links:
+    - { label: "Research plan", url: /research/ }

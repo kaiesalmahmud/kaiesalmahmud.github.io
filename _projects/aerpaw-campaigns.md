@@ -1,6 +1,11 @@
 ---
 title: Controlled 5G interference experiments at AERPAW
 key: aerpaw-campaigns
+cover: cover-aerpaw.svg
+diagram: aerpaw-setup.svg
+diagram_alt: >-
+  Two base stations transmit a known waveform toward a radiometer on a tripod. The transmission log and the calibrated recording are combined into labeled data.
+diagram_caption: How one experiment works. The transmission log tells us which interference is in each recording. Not to scale.
 summary: Field campaigns where known 5G waveforms are transmitted near the radiometer, so every recording comes with ground truth.
 period: 2026 to present
 where: AERPAW testbed, NC State University, Raleigh, NC
@@ -36,9 +41,12 @@ experimental setup.
 Each recording holds the raw I/Q, the temperature logs, the calibration, and
 the ground truth for the transmission. I catalogued the recordings with
 standard naming and automated anomaly checks. We are preparing them as an
-open dataset for research on interference detection.
+open dataset for research on interference detection. If you would like to use
+it, [email me](mailto:{{ site.email }}).
 
 ## Thanks
 
-This work depends on Dr. Ozgur Ozdemir and the AERPAW team at NC State, and
-on Ahmed Manavi Alam for the 5G field experiments.
+I led both campaigns. Ahmed Manavi Alam at NC State designed the transmission
+settings, and we decided together in the field which experiments to run. Dr.
+Ozgur Ozdemir and the AERPAW team at NC State made the work on the testbed
+possible.

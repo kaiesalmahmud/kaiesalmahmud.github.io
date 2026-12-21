@@ -37,7 +37,8 @@ title: Kaies Al Mahmud
         {% for group in groups %}
           {% assign projects = featured | where: "group", group %}
           {% for p in projects %}
-          <li><h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3><p>{{ p.summary }}</p></li>
+          {% include cover.html p=p %}
+          <li>{% if cover %}<a class="thumb" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ cover }}" alt="" loading="lazy"></a>{% endif %}<div><h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3><p>{{ p.summary }}</p></div></li>
           {% endfor %}
         {% endfor %}
       </ul>

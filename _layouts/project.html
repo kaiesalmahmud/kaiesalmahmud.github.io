@@ -24,6 +24,13 @@ layout: default
     {% if page.image_caption %}<figcaption>{{ page.image_caption }}</figcaption>{% endif %}
   </figure>
   {% endif %}
+  {% if page.diagram %}
+  <figure class="diagram">
+    {% assign d = "/assets/img/drawings/" | append: page.diagram | relative_url %}
+    <a href="{{ d }}"><img src="{{ d }}" alt="{{ page.diagram_alt | escape }}"></a>
+    {% if page.diagram_caption %}<figcaption>{{ page.diagram_caption }}</figcaption>{% endif %}
+  </figure>
+  {% endif %}
   <div class="prose">
 {{ content }}
   </div>

@@ -1,0 +1,20 @@
+# Talks, training, awards and service. Newest first within each group.
+# "talks" also shows on the Publications page. "link" is optional.
+talks:
+  - { when: "2026", text: "Talk on the S-band radiometer, IEEE VTC2026-Fall, Boston" }
+  - { when: "2026", text: "Oral presentation on the S-band radiometer, IGARSS 2026, Washington, DC" }
+  - { when: "2025", text: "Talk and poster, AERPAW Community Workshop" }
+  - { when: "2025", text: "Paper presentation, USNC-URSI National Radio Science Meeting, Boulder" }
+training:
+  - { when: "2026", text: "IEEE GRSS Microwave Radiometry School" }
+  - { when: "2025", text: "CyberPowder Fellowship, training on the POWDER wireless testbed at the University of Utah" }
+  - { when: "", text: "FAA Part 107 Remote Pilot Certificate" }
+awards:
+  - { when: "2025", text: "Winner, IEEE GRSS Student Grand Challenge (team member)", link: /projects/forest-vital-signs/ }
+  - { when: "2025", text: "Third place (tie), AERPAW Autonomous Data Mule Challenge (team lead)", link: /projects/data-mule-challenge/ }
+service:
+  - { when: "2025 to present", text: "Founding member and Vice President, IEEE GRSS UGA Student Branch Chapter" }
+  - { when: "2022", text: "Country Team Lead, Indonesia International Mathematics Competition" }
+  - { when: "2021 to 2022", text: "Chair, IEEE Robotics and Automation Society Student Branch, University of Dhaka" }
+  - { when: "2020 to 2022", text: "Coordinator, Bangladesh Robot Olympiad" }
+  - { when: "2018 to 2022", text: "Academic team member, Bangladesh Mathematical Olympiad" }

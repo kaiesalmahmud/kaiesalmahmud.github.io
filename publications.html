@@ -10,3 +10,5 @@ wide: true
 <ul class="pubs">{% for p in journals %}{% include pub.html p=p %}{% endfor %}</ul>
 <h2>Conference papers</h2>
 <ul class="pubs">{% for p in confs %}{% include pub.html p=p %}{% endfor %}</ul>
+<h2>Talks</h2>
+{% include activity-list.html items=site.data.activities.talks %}

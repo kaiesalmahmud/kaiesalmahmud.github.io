@@ -17,9 +17,139 @@
 #   alt       description of the photo for screen readers (optional)
 # and exactly one of
 #   photo     file name in assets/media/full/ (a same-named thumbnail lives in assets/media/thumb/)
-#   video     file name in assets/media/video/ (keep clips short, under about 25 MB)
+#   video     file name in assets/media/video/ (keep clips short, under about 25 MB);
+#             poster: names its still image in assets/media/thumb/
 #   youtube   the ID of a YouTube video, the part after "watch?v="
 #   playlist  the ID of a YouTube playlist, the part after "list="
+
+- title: "First campaign at AERPAW"
+  caption: "The radiometer on its tripod, close to a base station tower."
+  date: "Apr 2026"
+  category: Field campaigns
+  project: aerpaw-campaigns
+  photo: aerpaw-first-campaign.jpg
+  alt: "The radiometer on a tripod in front of a trailer and a base station tower"
+
+- title: "The radiometer in the field"
+  caption: "The horn points up on top of the instrument box, during our second campaign at AERPAW."
+  date: "Oct 2026"
+  category: Field campaigns
+  project: aerpaw-campaigns
+  photo: radiometer-field-oct-2026.jpg
+  alt: "A white instrument box with a blue horn antenna on a tripod in a field, with a person standing beside it"
+
+- title: "Radiometer and base station"
+  caption: "The round mesh screen sits at the base of the horn antenna."
+  date: "Apr 2026"
+  category: Field campaigns
+  project: aerpaw-campaigns
+  photo: radiometer-and-tower.jpg
+  alt: "The radiometer on a tripod with a round mesh screen behind its horn and a tower in the background"
+
+- title: "The hexacopter with a dummy payload"
+  caption: "The payload hangs from the carbon-fiber mount under the frame."
+  date: "Oct 2026"
+  category: Field campaigns
+  project: hexacopter
+  photo: hexacopter-dummy-payload.jpg
+  alt: "A black six-rotor drone with a payload under its frame, standing on a round white pad"
+
+- title: "Before a test flight"
+  date: "Oct 2026"
+  category: Field campaigns
+  project: hexacopter
+  photo: hexacopter-preflight.jpg
+  alt: "A person with a remote controller kneeling behind the hexacopter on its landing pad"
+
+- title: "The hexacopter at AERPAW"
+  date: "Oct 2026"
+  category: Field campaigns
+  project: hexacopter
+  photo: hexacopter-at-aerpaw.jpg
+  alt: "The hexacopter on a landing pad with a base station tower behind it"
+
+- title: "Frame assembled, arms folded"
+  date: "Dec 2024"
+  category: Lab
+  project: hexacopter
+  photo: hexacopter-assembly.jpg
+  alt: "The hexacopter frame on a lab floor with its propellers folded"
+
+- title: "Takeoff during a test flight"
+  date: "Oct 2026"
+  category: Field campaigns
+  project: hexacopter
+  video: hexacopter-takeoff.mp4
+  poster: hexacopter-takeoff.jpg
+
+- title: "The low-noise amplifier on its plate"
+  caption: "The aluminum plate keeps the front end at a steady temperature. The radio board sits one layer above."
+  date: "2025"
+  category: Lab
+  project: sband-radiometer
+  photo: lna-on-plate.jpg
+  alt: "A metal amplifier module with coaxial connectors mounted on an aluminum plate"
+
+- title: "The RF switch"
+  caption: "The switch selects between the antenna and the reference sources."
+  date: "2025"
+  category: Lab
+  project: sband-radiometer
+  photo: rf-switch-close-up.jpg
+  alt: "A cylindrical RF switch with gold coaxial connectors on an aluminum plate"
+
+- title: "The full stack out of its box"
+  caption: "The control and power layer is on top, with the battery beside it."
+  date: "2026"
+  category: Lab
+  project: sband-radiometer
+  photo: radiometer-stack.jpg
+  alt: "A stack of black carbon-fiber layers covered with circuit boards and wiring, next to a battery"
+
+- title: "The parts on the bench"
+  caption: "An early bench setup, from the horn antenna at the bottom to the radio and computers at the top."
+  date: "Jan 2025"
+  category: Lab
+  project: sband-radiometer
+  photo: radiometer-parts-on-bench.jpg
+  alt: "A horn antenna, RF parts, power boards, a battery, a radio board and a small computer laid out and wired together on a workbench"
+
+- title: "The rover next to a fixed receiver"
+  caption: "Two antennas on a tripod stay in place while the rover moves under the canopy."
+  category: Field campaigns
+  project: forest-vital-signs
+  photo: rover-and-receivers.jpg
+  alt: "Two round antennas on a tripod and a yellow and black rover in a green forest"
+
+- title: "The Husky rover on the forest floor"
+  category: Field campaigns
+  project: forest-vital-signs
+  photo: husky-rover-forest.jpg
+  alt: "A four-wheeled yellow and black rover on fallen leaves in a forest"
+
+- title: "The rover with its full payload"
+  caption: "The gimbal at the front carries the antenna."
+  date: "2025"
+  category: Field campaigns
+  project: forest-vital-signs
+  photo: husky-rover-payload.jpg
+  alt: "A rover carrying antennas and sensors on a forest road, with its operator behind it"
+
+- title: "Poster at the AERPAW Community Workshop"
+  caption: "I presented the adaptive radiometer and its digital twin."
+  date: "May 2025"
+  category: Training and conferences
+  project: sband-radiometer
+  photo: aerpaw-workshop-poster.jpg
+  alt: "Kaies Al Mahmud next to a research poster about microwave radiometry in the S-band"
+
+- title: "Third place in the Data Mule Challenge"
+  caption: "Announcement graphic by AERPAW."
+  date: "2025"
+  category: Training and conferences
+  project: data-mule-challenge
+  photo: data-mule-third-place.jpg
+  alt: "AERPAW graphic that says third place winner, IMPRESS at UGA, University of Georgia"
 
 - title: Setting up the S-band radiometer V1 on a tripod
   category: Lab

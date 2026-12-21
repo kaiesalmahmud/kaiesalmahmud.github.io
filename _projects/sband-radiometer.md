@@ -1,6 +1,9 @@
 ---
 title: An S-band radiometer built on a software-defined radio
 key: sband-radiometer
+image: /assets/img/radiometer-cover.jpg
+image_alt: The radiometer box with its horn antenna on a tripod in a field, with a person standing beside it
+image_caption: The instrument in the field at the AERPAW testbed, October 2026. The horn antenna is on top of the box.
 diagram: radiometer-chain.svg
 diagram_alt: >-
   Block diagram. Two antenna ports, a hot source and an active cold source feed a four-way switch, then an isolator, a bandpass filter and a low-noise amplifier on a temperature-controlled plate, then a software-defined radio and a computer.

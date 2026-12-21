@@ -97,8 +97,8 @@
     Talk at USNC-URSI NRSM in Boulder, the GRSS Student Grand Challenge win,
     a tie for third place as team lead in the AERPAW Data Mule Challenge, a
     CyberPowder fellowship, and the first liquid-nitrogen calibration.
-  youtube: ZpvYhlmsSh0
-  alt: The Husky rover in Whitehall Forest
+  photo: aerpaw-workshop-poster.jpg
+  alt: Kaies Al Mahmud next to a research poster
   links:
     - { label: "Forest Vital Signs", url: /projects/forest-vital-signs/ }
     - { label: "Data Mule Challenge", url: /projects/data-mule-challenge/ }
@@ -110,8 +110,8 @@
     A second calibration campaign (about 1 K agreement), two interference
     campaigns at AERPAW, talks at IGARSS and VTC2026-Fall, hexacopter flight
     tests, and my proposal defense in November.
-  drawing: cover-aerpaw.svg
-  alt: Drawing of the radiometer on a tripod near two base stations
+  photo: aerpaw-first-campaign.jpg
+  alt: The radiometer on a tripod near a base station tower
   links:
     - { label: "AERPAW campaigns", url: /projects/aerpaw-campaigns/ }
     - { label: "Hexacopter", url: /projects/hexacopter/ }
@@ -124,7 +124,7 @@
     Releasing the ground-truth dataset, flying the radiometer, and teaching it
     to detect interference and retune while it measures. PhD expected
     December 2027.
-  drawing: cover-next.svg
-  alt: Drawing of a drone measuring the ground near a base station
+  photo: hexacopter-dummy-payload.jpg
+  alt: The hexacopter with a dummy payload on a landing pad
   links:
     - { label: "Research plan", url: /research/ }

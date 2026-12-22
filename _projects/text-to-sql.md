@@ -8,6 +8,8 @@ role: Machine learning engineer
 tools: Python, LangChain, OpenAI API, PostgreSQL, Streamlit
 group: earlier
 order: 4
+links:
+  - { label: "Code on GitHub", url: "https://github.com/kaiesalmahmud/DB-Connect" }
 ---
 
 Business users often need numbers from a database but do not write SQL. I

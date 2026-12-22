@@ -1,65 +1,72 @@
 ---
 layout: default
-title: Kaies Al Mahmud
 ---
-<div class="wrap profile-layout">
-  <aside class="profile" aria-label="Profile and contact">
-    {% if site.portrait != "" %}
-    <img class="portrait" src="{{ site.portrait | relative_url }}" alt="Kaies Al Mahmud" width="240" height="300">
-    {% endif %}
-    <div>
-      <h1>{{ site.title }}</h1>
-      <p>PhD candidate in Electrical and Computer Engineering</p>
-      <p class="affiliation"><a href="{{ site.lab_url }}" target="_blank" rel="noopener">IMPRESS Lab</a><br>University of Georgia<br>Athens, Georgia</p>
-      <div class="profile-links">
-        <a href="mailto:{{ site.email }}">Email</a>
-        <a href="{{ site.scholar }}" target="_blank" rel="noopener">Google Scholar</a>
-        <a href="{{ site.orcid }}" target="_blank" rel="noopener">ORCID</a>
-        <a href="{{ site.github }}" target="_blank" rel="noopener">GitHub</a>
-        <a href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
-    </div>
-  </aside>
-  <div class="profile-content">
-    <section>
-      <h2>About me</h2>
-      <p>I build microwave instruments and study how they can share radio spectrum with 5G networks. At the University of Georgia, I designed and built an S-band radiometer on a software-defined radio. I use it at the AERPAW testbed to measure how nearby transmissions affect its readings.</p>
-      {% if site.status and site.status != "" %}<p class="status">{{ site.status }}</p>{% endif %}
-      <p class="actions"><a class="button primary" href="{{ '/cv/' | relative_url }}">CV</a><a class="button" href="mailto:{{ site.email }}">Email me</a></p>
-      <p>Read more about <a href="{{ '/research/' | relative_url }}">my research</a> or <a href="{{ '/journey/' | relative_url }}">how I got here</a>.</p>
-    </section>
-    <section>
-      <div class="section-heading"><h2>Selected projects</h2><a href="{{ '/projects/' | relative_url }}">All projects</a></div>
-      <ul class="work">
-        {% assign featured = site.projects | where: "featured", true | sort: "order" %}
-        {% assign groups = "phd,earlier" | split: "," %}
-        {% for group in groups %}
-          {% assign projects = featured | where: "group", group %}
-          {% for p in projects %}
-          {% include cover.html p=p %}
-          <li>{% if cover %}<a class="thumb" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ cover }}" alt="" loading="lazy"></a>{% endif %}<div><h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3><p>{{ p.summary }}</p></div></li>
-          {% endfor %}
-        {% endfor %}
-      </ul>
-    </section>
-    <section>
-      <h2>Side projects</h2>
-      {% include side-projects.html %}
-    </section>
-    <section>
-      <h2>Recent news</h2>
-      <ul class="news">
-        {% for n in site.data.news limit: 4 %}
-        <li><span class="when">{{ n.when }}</span><span>{{ n.text }}</span></li>
-        {% endfor %}
-      </ul>
-    </section>
-    <section>
-      <div class="section-heading"><h2>Selected publications</h2><a href="{{ '/publications/' | relative_url }}">All publications</a></div>
-      <ul class="pubs">
-        {% assign selected = site.data.publications | where: "selected", true %}
-        {% for p in selected %}{% include pub.html p=p %}{% endfor %}
-      </ul>
-    </section>
+<section class="hero">
+  <div class="hero-text">
+    <h1>I build microwave radiometers and study how they can share spectrum with 5G.</h1>
+    <p>I’m Kaies Al Mahmud, a PhD candidate in Electrical and Computer Engineering at the University of Georgia.</p>
+    {% if site.status and site.status != "" %}<p class="status">{{ site.status }}</p>{% endif %}
+    <p class="actions"><a class="button primary" href="{{ '/cv/' | relative_url }}">View CV</a><a class="button" href="mailto:{{ site.email }}">Email me</a></p>
   </div>
-</div>
+  <figure class="hero-photo">
+    {% include img.html name="radiometer-hero" alt="Kaies Al Mahmud beside the radiometer, a white box with a blue horn antenna on a tripod, in a green field" sizes="(min-width: 60rem) 60vw, 100vw" eager=true %}
+    <figcaption>With the radiometer at the AERPAW testbed, October 2026</figcaption>
+  </figure>
+</section>
+
+<section class="wrap block">
+  <h2>Selected work</h2>
+  <div class="feature">
+    <a class="feature-photo" href="{{ '/projects/sband-radiometer/' | relative_url }}" tabindex="-1" aria-hidden="true">{% include img.html name="rf-front-end" alt="" sizes="(min-width: 60rem) 38rem, 92vw" %}</a>
+    <div>
+      <h3><a href="{{ '/projects/sband-radiometer/' | relative_url }}">An S-band radiometer built on a software-defined radio</a></h3>
+      <p>I designed, built and calibrated it. It keeps the full raw signal, so interference can be studied in the same data as the measurement.</p>
+      <dl class="specs">
+        <div><dt>Band</dt><dd>3.2 to 3.6 GHz, shared with other users</dd></div>
+        <div><dt>Data</dt><dd>Raw I/Q at 30 MS/s</dd></div>
+        <div><dt>Calibration</dt><dd>About 1 K agreement between two liquid nitrogen campaigns</dd></div>
+        <div><dt>Fieldwork</dt><dd>Two campaigns next to live base stations</dd></div>
+      </dl>
+    </div>
+  </div>
+  <div class="pair">
+    <article>
+      <a href="{{ '/projects/aerpaw-campaigns/' | relative_url }}" tabindex="-1" aria-hidden="true">{% include img.html name="radiometer-tower" alt="" sizes="(min-width: 60rem) 37rem, 92vw" %}</a>
+      <h3><a href="{{ '/projects/aerpaw-campaigns/' | relative_url }}">Controlled 5G interference experiments at AERPAW</a></h3>
+      <p>I led two field campaigns where we transmit known waveforms near the radiometer. The second ran 120 experiments and recorded about 1 TB.</p>
+    </article>
+    <article>
+      <a href="{{ '/projects/hexacopter/' | relative_url }}" tabindex="-1" aria-hidden="true">{% include img.html name="hexacopter-tower" alt="" sizes="(min-width: 60rem) 37rem, 92vw" class="low" %}</a>
+      <h3><a href="{{ '/projects/hexacopter/' | relative_url }}">A hexacopter platform for the radiometer</a></h3>
+      <p>I assembled the aircraft and designed its carbon-fiber mount. It has flown with a 10 lb dummy payload, and flights with the radiometer are next.</p>
+    </article>
+  </div>
+  <p class="more"><a href="{{ '/projects/' | relative_url }}">All projects</a></p>
+</section>
+
+<section class="wrap block split">
+  <div>
+    <h2>Selected publications</h2>
+    <ul class="pubs">
+      {% assign selected = site.data.publications | where: "selected", true %}
+      {% for p in selected %}{% include pub.html p=p %}{% endfor %}
+    </ul>
+    <p class="more"><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
+  </div>
+  <div>
+    <h2>News</h2>
+    {% include dated-list.html items=site.data.news limit=5 %}
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap">
+    {% include img.html name="portrait" alt="Portrait of Kaies Al Mahmud" sizes="14rem" %}
+    <div>
+      <h2>From robotics to radiometry</h2>
+      <p>I studied robotics and mechatronics in Dhaka, then worked on machine learning for satellite images and for camera systems in industry. I missed building the hardware, so I came to Georgia for a PhD that covers the whole path from sensor to data.</p>
+      <p>On the side I am building <a href="https://kaiesalmahmud.github.io/drone-builder/">Drone Builder</a> and <a href="https://kaiesalmahmud.github.io/radiometry-studio/">Radiometry Studio</a>, two free teaching tools that run in the browser.</p>
+      <p class="more"><a href="{{ '/journey/' | relative_url }}">How I got here</a></p>
+    </div>
+  </div>
+</section>

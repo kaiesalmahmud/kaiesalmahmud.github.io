@@ -2,90 +2,63 @@
 
 My personal site. It is a plain Jekyll site that GitHub Pages builds by
 itself: push to `master` and the live site updates in about a minute. There
-is nothing to install.
+is nothing to install for text changes.
 
 ## Where things are
 
 | To change | Edit |
 |---|---|
-| Name, email, profile links, CV PDF, portrait | `_config.yml` |
-| Home page text | `index.html` |
-| News on the home page | `_data/news.yml` |
-| "PhD expected ... open to ..." line | `status:` in `_config.yml` (empty hides it) |
-| Journey timeline | `_data/journey.yml` |
-| Talks, training, awards, service | `_data/activities.yml` |
-| Figures on project pages | `assets/img/figures/`, placed with `{% include figure.html %}` |
-| Side projects | `_data/side_projects.yml` |
-| Publications | `_data/publications.yml` |
-| Photos and video | `_data/gallery.yml` and `assets/media/` |
-| Research page | `research.md` |
-| CV page | `cv.md` |
+| Name, email, profile links, "PhD expected ... open to ..." line | `_config.yml` |
+| Home page | `index.html` |
+| News | `_data/news.yml` (the home page shows the first five) |
+| Research page | `research.html` |
 | A project page | one file per project in `_projects/` |
-| Colors and fonts | the top of `assets/css/main.css` |
+| Side projects | `_data/side_projects.yml` |
+| Publications | `_data/publications.yml` (`selected: true` also shows it on the home page) |
+| Talks, training, awards, service | `_data/activities.yml` |
+| Journey page | `_data/journey.yml` |
+| CV page | `_data/cv.yml` |
+| CV download | replace `assets/pdf/Kaies_Al_Mahmud_CV.pdf`, without a phone number |
+| Gallery | `_data/gallery.yml` |
+| Menu | `_data/nav.yml` |
+| Colors, type and layout | `assets/css/main.css` (colors are at the top) |
 
-## Add project photos and videos
+## Add or replace a photo
 
-Import a folder of photos and short clips together. For example, in PowerShell:
+1. Put the photo in `_images/` with a short name, for example
+   `_images/rf-front-end.jpg`. To replace a photo, keep its name.
+2. Run the script. It makes the sizes that phones and laptops need, and it
+   removes the location and camera data.
 
-```powershell
-python -m pip install pillow
-python tools/add_media.py "C:\Pictures\AERPAW" --project aerpaw-campaigns --category "Field campaigns"
-```
+   ```
+   python -m pip install pillow
+   python tools/images.py
+   ```
 
-Only files directly inside the folder are imported. You can also pass individual file paths.
-For HEIC photos, install `pillow-heif` alongside Pillow.
+3. Use the photo by its name, without `.jpg`:
+   - in the gallery: `photo: rf-front-end` in `_data/gallery.yml`. Add
+     `project:` with the `key` of a project to also show it on that page.
+   - as the main photo of a project: `image: rf-front-end` and `image_alt:` at
+     the top of the project file.
+   - inside a page:
+     `{% include figure.html name="rf-front-end" alt="What it shows" caption="A caption." %}`
+4. Commit everything, including `assets/images/` and `_data/images.json`.
 
-The script resizes each photo, makes a thumbnail, removes location and camera
-data, and adds an entry to `_data/gallery.yml`. Open that file and write the
-titles and captions. Then commit and push.
+`assets/share.jpg` is the picture that shows when someone shares a link to
+the site.
 
-Categories: `Field campaigns`, `Lab`, `Training and conferences`,
-`Earlier work`.
+## Add a video
 
-`--project` is optional. It takes the `key` of a project page
-(`sband-radiometer`, `aerpaw-campaigns`, `hexacopter`, `forest-vital-signs`,
-`data-mule-challenge`, `smart-parking`, `federated-learning`,
-`cropping-intensity`, `text-to-sql`, `banana-leaf-disease`,
-`firefighting-rover`) and makes the photo also appear at the
-bottom of that page.
-
-## Add video
-
-Long videos belong on YouTube. Add an entry to `_data/gallery.yml` with
-`youtube: VIDEO_ID` (the part after `watch?v=`) or `playlist: PLAYLIST_ID`.
-
-Short clips (under about 25 MB, `.mp4`) can live in the repository:
-
-```
-python3 tools/add_media.py clip.mp4 --category Lab
-```
-
-GitHub rejects files over 100 MB and asks that a site stay under 1 GB.
-
-## Give a project a cover image
-
-A project card shows the first of these that exists: `image:`, a gallery photo
-tagged with the project, or a still from its first video. Without any of them
-the card is text only.
-
-Put an image in `assets/img/` and add this to the top of the project file:
-
-```
-image: /assets/img/radiometer.jpg
-image_alt: The radiometer stack on the bench
-image_caption: The three-layer stack before it goes into the box.
-```
+Upload it to YouTube, then add an entry to `_data/gallery.yml` with
+`youtube: VIDEO_ID` (the part after `watch?v=`) and `photo:` set to a still
+from the video.
 
 ## Add a project
 
 Copy a file in `_projects/`, rename it, and edit the fields at the top.
-`group` is `phd` or `earlier`, `order` sets the position in the list, and
-`featured: true` shows it on the home page.
+`group` is `phd` or `earlier`, and `order` sets the position in the list.
+A `phd` project needs an `image`.
 
-## Home page extras
-
-- Set `portrait:` in `_config.yml` to show a photo next to the headline.
-- To update the CV preview and download, replace `assets/pdf/Kaies_Al_Mahmud_CV.pdf` and push the replacement to GitHub Pages.
 ## Preview on your own computer (optional)
 
 ```
@@ -95,4 +68,4 @@ bundle exec jekyll serve
 
 Then open http://localhost:4000.
 
-Fonts: IBM Plex Sans, SIL Open Font License (`assets/fonts/OFL-LICENSE.txt`).
+Font: Archivo, SIL Open Font License (`assets/fonts/OFL-LICENSE.txt`).

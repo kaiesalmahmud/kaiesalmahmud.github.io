@@ -8,9 +8,6 @@ role: Junior machine learning engineer
 tools: YOLOv8, OpenCV, Python
 group: earlier
 order: 1
-featured: true
-links:
-  - { label: "Demo videos", url: "https://youtube.com/playlist?list=PL_z9CsGY5aWaGXuF_rLssy94Zh0DSZq4F" }
 ---
 
 I built the prototype from data collection to the running service in the
@@ -24,7 +21,7 @@ detects cars, and a slot counts as occupied when the center of a car falls
 inside its region. The status of every slot is sent to the parking panel
 through an API every five seconds.
 
-{% include figure.html src="parking-portal.png" alt="A dashboard grid of parking slots marked occupied in red or vacant in green" caption="Slot status on the parking panel." %}
+{% include figure.html name="parking-occupancy" alt="A garage camera view with occupied slots outlined in red and vacant slots in green" caption="The occupancy test in the company garage. Red slots are occupied and green ones are vacant. License plates are blurred." %}
 
 The detector was first trained on a public parking dataset and then
 fine-tuned on images from each camera.

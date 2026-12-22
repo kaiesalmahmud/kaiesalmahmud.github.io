@@ -1,15 +1,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{% seo %}
-<link rel="preload" href="{{ '/assets/fonts/plex-sans-400.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{{ '/assets/fonts/plex-cond-600.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+{%- if page.url == "/" -%}{%- assign title = site.home_title -%}{%- else -%}{%- assign title = page.title | append: " | " | append: site.title -%}{%- endif -%}
+{%- assign description = page.description | default: page.summary | default: page.lead | default: site.description | strip_newlines -%}
+{%- assign canonical = page.url | replace: "index.html", "" | absolute_url %}
+<title>{{ title | escape }}</title>
+<meta name="description" content="{{ description | escape }}">
+<link rel="canonical" href="{{ canonical }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{{ title | escape }}">
+<meta property="og:description" content="{{ description | escape }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ '/assets/share.jpg' | absolute_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" href="{{ '/assets/fonts/archivo.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
-{% if page.url == "/" %}
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"{{ site.author }}","url":"{{ site.url }}","email":"mailto:{{ site.email }}","jobTitle":"PhD candidate, Electrical and Computer Engineering","affiliation":{"@type":"CollegeOrUniversity","name":"University of Georgia"},"sameAs":["{{ site.scholar }}","{{ site.orcid }}","{{ site.linkedin }}","{{ site.github }}","{{ site.researchgate }}"]}
-</script>
-{% endif %}
-{% if site.goatcounter and site.goatcounter != "" %}
-<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-{% endif %}
+{% if page.url == "/" %}<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"{{ site.author }}","url":"{{ site.url }}","email":"mailto:{{ site.email }}","image":"{{ '/assets/share.jpg' | absolute_url }}","jobTitle":"PhD candidate, Electrical and Computer Engineering","affiliation":{"@type":"CollegeOrUniversity","name":"University of Georgia"},"sameAs":["{{ site.scholar }}","{{ site.orcid }}","{{ site.linkedin }}","{{ site.github }}","{{ site.researchgate }}"]}
+</script>{% endif %}
+{% if site.goatcounter and site.goatcounter != "" %}<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>{% endif %}

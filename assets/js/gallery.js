@@ -1,68 +1,53 @@
-// Gallery: category filters and a simple viewer for photos and video.
-(function () {
-  var dialog = document.getElementById("lightbox");
-  if (!dialog) return;
-  var stage = document.getElementById("lb-stage");
-  var caption = document.getElementById("lb-caption");
-  var prev = dialog.querySelector('[data-lb="prev"]');
-  var next = dialog.querySelector('[data-lb="next"]');
-  var items = [], index = 0;
+// Opens photos and videos in a viewer, and filters the gallery.
+// Without JavaScript the links still open the photo or the YouTube page.
+(() => {
+  const dialog = document.querySelector(".lightbox");
+  if (!dialog || !dialog.showModal) return;
+  const stage = dialog.querySelector(".lb-stage");
+  const caption = dialog.querySelector(".lb-caption");
+  let links = [], index = 0;
 
-  function visibleLinks() {
-    return Array.prototype.filter.call(document.querySelectorAll(".tile-open"), function (a) {
-      return !a.closest(".tile").hidden;
-    });
-  }
   function show(i) {
-    index = (i + items.length) % items.length;
-    var a = items[index], kind = a.dataset.kind, src = a.dataset.src, el;
-    stage.textContent = "";
-    if (kind === "photo") {
-      el = document.createElement("img");
-      el.src = src; el.alt = a.querySelector("img") ? a.querySelector("img").alt : "";
-    } else if (kind === "video") {
-      el = document.createElement("video");
-      el.src = src; el.controls = true; el.autoplay = true; el.playsInline = true;
+    index = (i + links.length) % links.length;
+    const link = links[index];
+    const el = document.createElement(link.dataset.embed ? "iframe" : "img");
+    el.src = link.dataset.embed || link.href;
+    if (link.dataset.embed) {
+      el.title = link.dataset.caption;
+      el.allow = "encrypted-media; picture-in-picture; fullscreen";
+      el.referrerPolicy = "strict-origin-when-cross-origin";
     } else {
-      el = document.createElement("iframe");
-      el.src = src; el.title = a.dataset.caption || "Video";
-      el.allow = "accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen";
-      el.allowFullscreen = true;
+      el.alt = link.querySelector("img").alt;
     }
-    stage.appendChild(el);
-    caption.textContent = a.dataset.caption || "";
-    prev.hidden = next.hidden = items.length < 2;
+    stage.replaceChildren(el);
+    caption.textContent = link.dataset.caption;
+    dialog.querySelectorAll('[data-lb="prev"], [data-lb="next"]').forEach((b) => { b.hidden = links.length < 2; });
   }
-  function close() { stage.textContent = ""; if (dialog.open) dialog.close(); }
 
-  document.addEventListener("click", function (e) {
-    var a = e.target.closest(".tile-open");
-    if (a && typeof dialog.showModal === "function") {
+  document.addEventListener("click", (e) => {
+    const link = e.target.closest(".tile-open");
+    if (link && !e.ctrlKey && !e.metaKey && !e.shiftKey) {
       e.preventDefault();
-      items = visibleLinks();
+      links = [...document.querySelectorAll(".tile:not([hidden]) .tile-open")];
       dialog.showModal();
-      show(items.indexOf(a));
-      return;
+      show(links.indexOf(link));
     }
-    var f = e.target.closest(".filter");
-    if (f) {
-      var want = f.dataset.filter;
-      document.querySelectorAll(".filter").forEach(function (b) { b.setAttribute("aria-pressed", b === f ? "true" : "false"); });
-      document.querySelectorAll("#gallery .tile").forEach(function (t) {
-        t.hidden = !(want === "all" || t.dataset.category === want);
+    const filter = e.target.closest("[data-filter]");
+    if (filter) {
+      document.querySelectorAll("[data-filter]").forEach((b) => b.setAttribute("aria-pressed", b === filter));
+      document.querySelectorAll(".tile").forEach((t) => {
+        t.hidden = filter.dataset.filter !== "all" && t.dataset.category !== filter.dataset.filter;
       });
     }
   });
-  dialog.addEventListener("click", function (e) {
-    var b = e.target.closest("[data-lb]");
-    if (b) {
-      if (b.dataset.lb === "close") close();
-      if (b.dataset.lb === "prev") show(index - 1);
-      if (b.dataset.lb === "next") show(index + 1);
-    } else if (e.target === dialog) close();
+  dialog.addEventListener("click", (e) => {
+    const action = e.target.dataset.lb;
+    if (action === "prev") show(index - 1);
+    else if (action === "next") show(index + 1);
+    else if (action === "close" || e.target === dialog || e.target === stage) dialog.close();
   });
-  dialog.addEventListener("close", function () { stage.textContent = ""; });
-  dialog.addEventListener("keydown", function (e) {
+  dialog.addEventListener("close", () => stage.replaceChildren());
+  dialog.addEventListener("keydown", (e) => {
     if (e.key === "ArrowLeft") show(index - 1);
     if (e.key === "ArrowRight") show(index + 1);
   });

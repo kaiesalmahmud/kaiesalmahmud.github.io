@@ -1,0 +1,342 @@
+{
+ "aerpaw-first-campaign": {
+  "w": 2000,
+  "h": 1500,
+  "widths": [
+   480,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "aerpaw-workshop-group": {
+  "w": 2000,
+  "h": 874,
+  "widths": [
+   480,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "aerpaw-workshop-poster": {
+  "w": 1500,
+  "h": 2000,
+  "widths": [
+   480,
+   960,
+   1280,
+   1500
+  ]
+ },
+ "banana-workflow": {
+  "w": 1800,
+  "h": 905,
+  "widths": [
+   480,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "cyberpowder-2025": {
+  "w": 2000,
+  "h": 1500,
+  "widths": [
+   480,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "data-mule-third-place": {
+  "w": 1080,
+  "h": 1080,
+  "widths": [
+   480,
+   960,
+   1080
+  ]
+ },
+ "field-station": {
+  "w": 1536,
+  "h": 2048,
+  "widths": [
+   480,
+   960,
+   1280,
+   1536
+  ]
+ },
+ "firefighting-rover-demo": {
+  "w": 704,
+  "h": 470,
+  "widths": [
+   480,
+   704
+  ]
+ },
+ "hexacopter-assembly": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "hexacopter-dummy-payload": {
+  "w": 1500,
+  "h": 2000,
+  "widths": [
+   480,
+   960,
+   1280,
+   1500
+  ]
+ },
+ "hexacopter-preflight": {
+  "w": 1500,
+  "h": 2000,
+  "widths": [
+   480,
+   960,
+   1280,
+   1500
+  ]
+ },
+ "hexacopter-tower": {
+  "w": 1800,
+  "h": 2400,
+  "widths": [
+   480,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "husky-rover-payload": {
+  "w": 1500,
+  "h": 2000,
+  "widths": [
+   480,
+   960,
+   1280,
+   1500
+  ]
+ },
+ "linearity": {
+  "w": 780,
+  "h": 525,
+  "widths": [
+   480,
+   780
+  ]
+ },
+ "math-camp": {
+  "w": 640,
+  "h": 480,
+  "widths": [
+   480,
+   640
+  ]
+ },
+ "ndvi-map": {
+  "w": 384,
+  "h": 498,
+  "widths": [
+   384
+  ]
+ },
+ "ndvi-time-series": {
+  "w": 600,
+  "h": 471,
+  "widths": [
+   480,
+   600
+  ]
+ },
+ "parking-occupancy": {
+  "w": 960,
+  "h": 502,
+  "widths": [
+   480,
+   960
+  ]
+ },
+ "portrait": {
+  "w": 600,
+  "h": 750,
+  "widths": [
+   480,
+   600
+  ]
+ },
+ "radiometer-field": {
+  "w": 1800,
+  "h": 2400,
+  "widths": [
+   480,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "radiometer-hero": {
+  "w": 2400,
+  "h": 2400,
+  "widths": [
+   480,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "radiometer-parts-on-bench": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   960,
+   1200
+  ]
+ },
+ "radiometer-schematic": {
+  "w": 1800,
+  "h": 1151,
+  "widths": [
+   480,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "radiometer-side": {
+  "w": 1536,
+  "h": 2048,
+  "widths": [
+   480,
+   960,
+   1280,
+   1536
+  ]
+ },
+ "radiometer-stack": {
+  "w": 1024,
+  "h": 768,
+  "widths": [
+   480,
+   960,
+   1024
+  ]
+ },
+ "radiometer-tower": {
+  "w": 1536,
+  "h": 2048,
+  "widths": [
+   480,
+   960,
+   1280,
+   1536
+  ]
+ },
+ "rf-front-end": {
+  "w": 1536,
+  "h": 2048,
+  "widths": [
+   480,
+   960,
+   1280,
+   1536
+  ]
+ },
+ "rover-and-receivers": {
+  "w": 1500,
+  "h": 2000,
+  "widths": [
+   480,
+   960,
+   1280,
+   1500
+  ]
+ },
+ "skd-framework": {
+  "w": 782,
+  "h": 311,
+  "widths": [
+   480,
+   782
+  ]
+ },
+ "skd-results": {
+  "w": 1189,
+  "h": 390,
+  "widths": [
+   480,
+   960,
+   1189
+  ]
+ },
+ "thermal-stability": {
+  "w": 1079,
+  "h": 546,
+  "widths": [
+   480,
+   960,
+   1079
+  ]
+ },
+ "uas-payload": {
+  "w": 832,
+  "h": 1006,
+  "widths": [
+   480,
+   832
+  ]
+ },
+ "video-hexacopter-flight": {
+  "w": 401,
+  "h": 418,
+  "widths": [
+   401
+  ]
+ },
+ "video-husky-day-2": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ]
+ },
+ "video-husky-day-3": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ]
+ },
+ "video-tripod-setup": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ]
+ },
+ "vtc-2026": {
+  "w": 1500,
+  "h": 2000,
+  "widths": [
+   480,
+   960,
+   1280,
+   1500
+  ]
+ }
+}

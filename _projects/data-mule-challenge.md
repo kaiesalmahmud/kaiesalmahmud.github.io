@@ -1,6 +1,9 @@
 ---
 title: AERPAW Autonomous Data Mule Challenge
 key: data-mule-challenge
+image: aerpaw-workshop-group
+image_alt: "Workshop participants in front of a radio tower"
+image_caption: "The AERPAW Community Workshop, May 2025."
 summary: A student competition where an autonomous drone has to download as much data as it can from several base stations in a fixed mission time.
 period: "2025"
 where: AERPAW, NC State University

@@ -58,7 +58,7 @@ figcaption{font-size:.9375rem;line-height:1.45;margin-top:.65rem}
 .hero-text .status{color:var(--muted);font-size:1.0625rem;margin-bottom:1.75rem}
 .hero-photo{grid-column:4/-1;position:relative}
 .hero-photo img,.cover img{background:var(--tint)}
-.hero-photo img{width:100%;height:clamp(28rem,calc(100svh - 7rem),46rem);object-fit:cover;object-position:50% 30%}
+.hero-photo img{width:100%;height:clamp(28rem,calc(100svh - 7rem),46rem);object-fit:cover;object-position:50% 18%}
 
 .feature{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,4rem);align-items:center}
 .feature-photo img{width:100%;aspect-ratio:5/4;object-fit:cover}
@@ -91,6 +91,7 @@ figcaption{font-size:.9375rem;line-height:1.45;margin-top:.65rem}
 .project-list li{display:grid;grid-template-columns:minmax(0,26rem) 1fr;gap:clamp(1.25rem,3vw,2.75rem);align-items:center;padding:1.5rem 0;border-top:1px solid var(--line)}
 .project-list img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 62%}
 img.low{object-position:50% 85%!important}
+img.mid{object-position:50% 52%!important}
 img.high{object-position:50% 38%!important}
 .project-list h3{font-size:1.45rem;margin-bottom:.5rem}
 .project-list p{margin:0 0 .4rem;max-width:36rem}
@@ -100,6 +101,8 @@ img.high{object-position:50% 38%!important}
 .page-head{max-width:56rem;margin-bottom:clamp(2rem,4vw,3rem)}
 .lead{margin:1rem 0 0;font-size:1.25rem;line-height:1.5;color:var(--muted);max-width:44rem;text-wrap:pretty}
 .cover img{width:100%;max-height:38rem;aspect-ratio:16/9;object-fit:cover;object-position:50% 66%}
+.cover.small{max-width:50rem}
+.cover.small img{aspect-ratio:4/3}
 .prose{max-width:42rem}
 .prose h2{margin:3rem 0 1rem;font-size:1.6rem}
 .prose>h2:first-child{margin-top:0}
@@ -176,7 +179,7 @@ img.high{object-position:50% 38%!important}
 @media (max-width:60rem){
   .hero{display:block}
   .hero-text{width:min(100% - 2*var(--gutter),var(--page));margin-inline:auto;padding-block:1.25rem 2rem}
-  .hero-photo img{height:auto;aspect-ratio:5/4;max-height:34rem}
+  .hero-photo img{height:auto;aspect-ratio:1;max-height:40rem}
   .hero-photo figcaption{padding-inline:var(--gutter)}
   .feature,.pair,.split,.with-aside,.split-text,.rows li{grid-template-columns:minmax(0,1fr)}
   .with-aside aside{order:2}

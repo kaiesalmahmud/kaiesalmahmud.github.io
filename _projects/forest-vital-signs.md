@@ -1,10 +1,9 @@
 ---
 title: Unlocking Forest Vital Signs
 key: forest-vital-signs
-image: rover-and-receivers
-image_alt: "Two round antennas on a tripod and a yellow and black rover in a green forest"
-image_caption: "The Husky rover next to a fixed pair of antennas under the canopy."
-focus: low
+image: husky-operator
+image_alt: "An operator with a remote controller standing beside a yellow and black rover among tall pine trees"
+image_caption: "The Husky rover with its receivers and gimbal payload."
 summary: Mapping vegetation optical depth by combining GNSS signals measured under the canopy with airborne LiDAR.
 period: 2025 to present
 where: IMPRESS Lab, University of Georgia

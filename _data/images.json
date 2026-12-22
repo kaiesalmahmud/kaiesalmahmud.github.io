@@ -76,6 +76,16 @@
    704
   ]
  },
+ "forest-receivers": {
+  "w": 1536,
+  "h": 2048,
+  "widths": [
+   480,
+   960,
+   1280,
+   1536
+  ]
+ },
  "hexacopter-assembly": {
   "w": 1600,
   "h": 1200,
@@ -96,14 +106,34 @@
    1500
   ]
  },
- "hexacopter-preflight": {
-  "w": 1500,
-  "h": 2000,
+ "hexacopter-portrait": {
+  "w": 1536,
+  "h": 2048,
   "widths": [
    480,
    960,
    1280,
-   1500
+   1536
+  ]
+ },
+ "hexacopter-preflight": {
+  "w": 1800,
+  "h": 2400,
+  "widths": [
+   480,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "hexacopter-table": {
+  "w": 1536,
+  "h": 2048,
+  "widths": [
+   480,
+   960,
+   1280,
+   1536
   ]
  },
  "hexacopter-tower": {
@@ -116,6 +146,16 @@
    1600
   ]
  },
+ "husky-operator": {
+  "w": 1536,
+  "h": 2048,
+  "widths": [
+   480,
+   960,
+   1280,
+   1536
+  ]
+ },
  "husky-rover-payload": {
   "w": 1500,
   "h": 2000,
@@ -124,6 +164,16 @@
    960,
    1280,
    1500
+  ]
+ },
+ "husky-under-canopy": {
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   480,
+   960,
+   1280,
+   1600
   ]
  },
  "linearity": {
@@ -171,6 +221,16 @@
   "widths": [
    480,
    600
+  ]
+ },
+ "radiometer-at-aerpaw": {
+  "w": 1800,
+  "h": 2400,
+  "widths": [
+   480,
+   960,
+   1280,
+   1600
   ]
  },
  "radiometer-field": {
@@ -241,6 +301,26 @@
    1536
   ]
  },
+ "receiver-site-cornfield": {
+  "w": 1536,
+  "h": 2048,
+  "widths": [
+   480,
+   960,
+   1280,
+   1536
+  ]
+ },
+ "recording-under-tent": {
+  "w": 1536,
+  "h": 2048,
+  "widths": [
+   480,
+   960,
+   1280,
+   1536
+  ]
+ },
  "rf-front-end": {
   "w": 1536,
   "h": 2048,
@@ -249,6 +329,14 @@
    960,
    1280,
    1536
+  ]
+ },
+ "rf-layer": {
+  "w": 806,
+  "h": 605,
+  "widths": [
+   480,
+   806
   ]
  },
  "rover-and-receivers": {
@@ -318,6 +406,15 @@
    480,
    960,
    1280
+  ]
+ },
+ "video-plate-reading": {
+  "w": 1080,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1080
   ]
  },
  "video-tripod-setup": {

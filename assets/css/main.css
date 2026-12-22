@@ -87,8 +87,8 @@ figcaption{font-size:.9375rem;line-height:1.45;margin-top:.65rem}
 /* Lists */
 .pub{padding:1.1rem 0;border-top:1px solid var(--line);max-width:52rem}
 .pub p{margin:0;font-size:1rem}
+.pub .links{margin-top:.15rem;font-size:.9375rem}
 .pub .pub-title{font-size:1.0625rem;font-weight:600;line-height:1.4;margin-bottom:.25rem}
-.extra{margin-left:.5rem}
 .dated{width:100%}
 .dated li{display:grid;grid-template-columns:8rem 1fr;gap:1rem;padding:.8rem 0;border-top:1px solid var(--line)}
 .when{color:var(--muted)}
@@ -97,6 +97,8 @@ figcaption{font-size:.9375rem;line-height:1.45;margin-top:.65rem}
 .links{display:flex;flex-wrap:wrap;gap:.15rem 1.25rem;margin:0}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3rem clamp(1.5rem,3vw,2.5rem)}
 .cards img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 62%;background:var(--tint)}
+.cards.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cards.two img{border:1px solid var(--line);object-position:0 0}
 .cards li{display:flex;flex-direction:column}
 .cards .links{margin-top:auto}
 .cards h3{margin:1rem 0 .4rem}
@@ -184,7 +186,7 @@ img.high{object-position:50% 38%!important}
   .site-footer .wrap{grid-template-columns:1fr}
 }
 @media (max-width:42rem){
-  .cards{grid-template-columns:minmax(0,1fr);gap:2.25rem}
+  .cards,.cards.two{grid-template-columns:minmax(0,1fr);gap:2.25rem}
   body{font-size:1rem}
   /* The menu row stays at the top while the name scrolls away. */
   .site-header{position:sticky;top:-2.9rem;z-index:2;background:#fff;border-bottom:1px solid var(--line)}

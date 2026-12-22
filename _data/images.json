@@ -48,6 +48,16 @@
    1080
   ]
  },
+ "drone-builder": {
+  "w": 1800,
+  "h": 1200,
+  "widths": [
+   480,
+   960,
+   1280,
+   1600
+  ]
+ },
  "firefighting-rover-demo": {
   "w": 704,
   "h": 470,
@@ -233,6 +243,16 @@
    960,
    1280,
    1536
+  ]
+ },
+ "radiometry-studio": {
+  "w": 1800,
+  "h": 1200,
+  "widths": [
+   480,
+   960,
+   1280,
+   1600
   ]
  },
  "receiver-site-cornfield": {

@@ -59,6 +59,10 @@ slug and add `_projects/<slug>.md` with a title, description and Markdown
 body. This publishes the page at `/projects/<slug>/`. Standalone teaching
 tools link directly to the first URL in their list.
 
+## CV preview
+
+The preview and both CV links use the same PDF. The CV page uses the legacy browser build from Mozilla's `pdfjs-dist` 6.5.438. To upgrade, copy `legacy/build/pdf.min.mjs`, `legacy/build/pdf.worker.min.mjs` and `LICENSE` from the same package version into `assets/js/pdfjs/`. Use the `.js` extension for both modules and check the preview after upgrading.
+
 ## Preview on your own computer (optional)
 
 ```

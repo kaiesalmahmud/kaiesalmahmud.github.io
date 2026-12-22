@@ -1,12 +1,19 @@
 // Render the same PDF as the download, including in browsers without a PDF viewer.
 const preview = document.querySelector(".cv-preview");
 const pdfUrl = document.querySelector(".cv-actions a[download]").href;
-const library = "https://cdn.jsdelivr.net/npm/pdfjs-dist@6.5.438/legacy/build/";
 
 async function renderCV() {
-  const pdfjs = await import(library + "pdf.min.mjs");
-  pdfjs.GlobalWorkerOptions.workerSrc = library + "pdf.worker.min.mjs";
-  const pdf = await pdfjs.getDocument(pdfUrl).promise;
+  const pdfjs = await import("./pdfjs/pdf.min.js");
+  pdfjs.GlobalWorkerOptions.workerSrc = new URL("./pdfjs/pdf.worker.min.js", import.meta.url).href;
+  const task = pdfjs.getDocument({ url: pdfUrl });
+  try {
+    await renderPages(await task.promise);
+  } finally {
+    await task.destroy();
+  }
+}
+
+async function renderPages(pdf) {
   for (let number = 1; number <= pdf.numPages; number++) {
     const page = await pdf.getPage(number);
     const width = page.getViewport({ scale: 1 }).width;
@@ -21,11 +28,12 @@ async function renderCV() {
     else preview.append(canvas);
     page.cleanup();
   }
-  await pdf.destroy();
 }
 
 preview.textContent = "Loading CV…";
-renderCV().catch(() => {
+renderCV().catch((error) => {
+  console.warn("Could not render the CV with PDF.js.", error);
+  if (preview.querySelector("canvas")) return;
   const viewer = document.createElement("object");
   viewer.data = pdfUrl;
   viewer.type = "application/pdf";

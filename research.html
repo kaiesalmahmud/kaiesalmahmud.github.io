@@ -27,8 +27,7 @@ photo_caption: Running a 5G interference experiment at AERPAW, October 2026.
   <h2>Calibration</h2>
   <div>
     <p class="prose">I tested the active cold reference against liquid nitrogen at five frequencies. The estimates from two independent campaigns agreed to within about <strong>1 K</strong>.</p>
-    {% capture calibration_caption %}At an internal temperature of 42 °C, the receiver’s response was nearly linear at all three frequencies shown. The red points mark the estimated temperature of the active cold source. From our <a href="https://ieeexplore.ieee.org/abstract/document/11758259" target="_blank" rel="noopener">VTC 2026 paper</a>, © 2026 IEEE.{% endcapture %}
-    {% include figure.html name="linearity" alt="Temperature versus received power at 3.3, 3.4 and 3.5 GHz. For each frequency, the liquid nitrogen, dry ice, active cold source and ambient reference measurements fall close to a straight line." caption=calibration_caption %}
+    {% include figure.html name="calibration-setup" alt="The radiometer electronics on a lab bench, with one blue cable running into a cup labeled dry ice and another into a cup labeled liquid nitrogen." caption="The calibration setup in the lab. The two blue cables connect the receiver to loads cooled with dry ice and liquid nitrogen." %}
   </div>
 </section>
 

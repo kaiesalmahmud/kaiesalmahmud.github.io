@@ -1,7 +1,10 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="site-name" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} home">{{ site.title }}</a>
+    <a class="site-name" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} home">
+      {{ site.title }}
+      {% unless page.url == "/" %}<span class="home-hint" aria-hidden="true">← Home</span>{% endunless %}
+    </a>
     <nav aria-label="Main">
       {%- for item in site.data.nav %}
       <a href="{{ item.url | relative_url }}"{% if page.url contains item.url %} aria-current="{% if page.url == item.url %}page{% else %}true{% endif %}"{% endif %}>{{ item.label }}</a>

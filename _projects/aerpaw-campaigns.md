@@ -22,7 +22,7 @@ against what the transmitters actually sent.
 
 ## Preparing the recordings
 
-The October campaign produced about 1 TB of raw I/Q data. I catalogued the
+The October campaign produced about 1 TB of raw I/Q data. I catalogued the
 recordings, paired them with temperature logs, calibration data and
 transmission settings, and automated checks for anomalies. We’re preparing
 the collection for release as an open dataset for interference detection.

@@ -1,10 +1,23 @@
 {%- assign m = include.m -%}
+{%- assign tile_sizes = include.sizes | default: "(max-width: 42rem) 46vw, (max-width: 56rem) 45vw, (min-width: 80rem) 24rem, 30vw" -%}
 {%- assign size = site.data.images[m.photo].widths | last -%}
 {%- capture full %}{{ '/assets/images/' | append: m.photo | append: '-' | append: size | append: '.webp' | relative_url }}{% endcapture -%}
 <figure class="tile" data-category="{{ m.category | slugify }}">
-  <a class="tile-open" href="{% if m.youtube %}https://www.youtube.com/watch?v={{ m.youtube }}{% else %}{{ full }}{% endif %}"{% if m.youtube %} target="_blank" rel="noopener" data-embed="https://www.youtube-nocookie.com/embed/{{ m.youtube }}"{% endif %} data-caption="{{ m.title | escape }}{% if m.caption %}. {{ m.caption | escape }}{% endif %}">
-    {% include img.html name=m.photo alt=m.alt class=m.focus sizes="(min-width: 42rem) 19rem, 46vw" %}
+  <a class="tile-open"
+     {% if m.youtube %}
+     href="https://www.youtube.com/watch?v={{ m.youtube }}" target="_blank" rel="noopener"
+     aria-label="Play video, {{ m.title | escape }}"
+     data-embed="https://www.youtube-nocookie.com/embed/{{ m.youtube }}"
+     {% else %}
+     href="{{ full }}"
+     {% endif %}
+     data-caption="{{ m.title | escape }}{% if m.caption %}. {{ m.caption | escape }}{% endif %}">
+    {% include img.html name=m.photo alt=m.alt class=m.focus sizes=tile_sizes %}
     {%- if m.youtube %}<span class="play">Play video</span>{% endif %}
   </a>
-  <figcaption><strong>{{ m.title }}</strong>{% if m.date %} <span class="muted">{{ m.date }}</span>{% endif %}{% if m.caption %}<br><span class="muted">{{ m.caption }}</span>{% endif %}</figcaption>
+  <figcaption>
+    <strong>{{ m.title | escape }}</strong>
+    {% if m.date %}<span class="muted tile-date">{{ m.date | escape }}</span>{% endif %}
+    {% if m.caption %}<span class="muted">{{ m.caption | escape }}</span>{% endif %}
+  </figcaption>
 </figure>

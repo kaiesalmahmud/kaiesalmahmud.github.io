@@ -3,11 +3,13 @@ title: Gallery
 permalink: /gallery/
 lead: Photos and video from field campaigns, the lab, training and earlier projects.
 ---
-{% assign cats = "Field campaigns,Lab,Training and conferences,Earlier work" | split: "," %}
-<div class="filters" role="group" aria-label="Filter the gallery">
+<div class="filters" role="group" aria-label="Filter the gallery" hidden>
   <button type="button" data-filter="all" aria-pressed="true">All</button>
-  {% for c in cats %}<button type="button" data-filter="{{ c | slugify }}" aria-pressed="false">{{ c }}</button>
-  {% endfor %}
+  <button type="button" data-filter="field-campaigns" aria-pressed="false">Fieldwork</button>
+  <button type="button" data-filter="lab" aria-pressed="false">Lab</button>
+  <button type="button" data-filter="training-and-conferences" aria-pressed="false">Events</button>
+  <button type="button" data-filter="earlier-work" aria-pressed="false">Earlier work</button>
 </div>
+<p id="gallery-count" class="visually-hidden" role="status"></p>
 <div class="tiles">{% for m in site.data.gallery %}{% include tile.html m=m %}{% endfor %}</div>
 {% include lightbox.html %}

@@ -16,9 +16,9 @@
   items:
     - key: sband-radiometer
       title: S-band radiometer
-      text: I built a tunable receiver that records 30 million samples per second. Two independent calibrations of its cold reference agreed to about 1 K.
+      text: I built a tunable receiver that records 30 million samples per second. Two independent calibrations of its cold reference agreed to about 1 K.
       home_title: S-band radiometer and 5G field tests
-      home_text: I built the receiver and wrote its acquisition software. Our second field campaign captured about 1 TB of raw signals alongside known 5G transmissions.
+      home_text: I built the receiver and wrote its acquisition software. Our second field campaign captured about 1 TB of raw signals alongside known 5G transmissions.
       home_links:
         - { label: "Receiver design", url: /projects/sband-radiometer/ }
         - { label: "Field experiments", url: /projects/aerpaw-campaigns/ }
@@ -39,10 +39,10 @@
         - { label: "Experimental setup", url: "/research/#field-experiments" }
     - key: hexacopter
       title: Hexacopter for the radiometer
-      text: I assembled the aircraft and designed its carbon-fiber mount. We tested it with a 10 lb dummy payload. Flights with the radiometer are next.
+      text: I assembled the aircraft and designed its carbon-fiber mount. We tested it with a 10 lb dummy payload. Flights with the radiometer are next.
       photo: hexacopter-preflight
       alt: Kaies kneeling behind the hexacopter on a white landing pad before a test flight
-      focus: high
+      focus: top
       links:
         - { label: "Flight video", url: "https://www.youtube.com/watch?v=bBtUC6-DLH0" }
     - key: forest-vital-signs

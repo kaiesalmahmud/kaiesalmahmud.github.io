@@ -28,8 +28,14 @@ layout: default
   {% if media.size > 0 %}
     <section class="block" id="media">
       <h2>{% if clips.size == 0 %}Photos{% elsif photos.size == 0 %}Videos{% else %}Photos and video{% endif %}</h2>
-      <div class="tiles">
-        {% for m in clips %}{% include tile.html m=m %}{% endfor %}
+      <div class="tiles{% if media.size == 5 or media.size == 6 %} three-up{% endif %}">
+        {% for m in clips %}
+          {% if media.size == 5 and forloop.first %}
+            {% include tile.html m=m sizes="(max-width: 56rem) 92vw, (min-width: 80rem) 24rem, 30vw" %}
+          {% else %}
+            {% include tile.html m=m %}
+          {% endif %}
+        {% endfor %}
         {% for m in photos %}{% include tile.html m=m %}{% endfor %}
       </div>
     </section>

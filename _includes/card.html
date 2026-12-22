@@ -12,10 +12,8 @@
   {% assign destination = include.p.links.first.url %}
 {% endif %}
 <li>
-  <a class="card-link" href="{{ destination | escape }}"{% unless include.p.key %} target="_blank" rel="noopener"{% endunless %} aria-label="{{ card_title | escape }}">
-    {% include img.html name=include.p.photo alt=include.p.alt class=include.p.focus sizes="(min-width: 60rem) 30vw, (min-width: 42rem) 45vw, 92vw" %}
-    <h3>{{ card_title }}</h3>
-  </a>
+  {% include img.html name=include.p.photo alt=include.p.alt class=include.p.focus sizes="(min-width: 60rem) 30vw, (min-width: 42rem) 45vw, 92vw" %}
+  <h3><a class="card-link" href="{{ destination | escape }}"{% unless include.p.key %} target="_blank" rel="noopener"{% endunless %}>{{ card_title | escape }}</a></h3>
   <p>{{ card_text }}</p>
   {% include links.html p=include.p links=card_links %}
 </li>

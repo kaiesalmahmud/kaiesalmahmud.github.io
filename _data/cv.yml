@@ -15,11 +15,11 @@
       where: IMPRESS Lab, University of Georgia
       when: Jan 2024 to present
       points:
-        - Built and calibrated an S-band radiometer on a software-defined radio that records raw I/Q at 30 MS/s.
+        - Built and calibrated an S-band radiometer on a software-defined radio that records raw I/Q at 30 MS/s.
         - Wrote the Python software for RF switching, temperature logging and acquisition, and processed terabytes of recordings.
-        - Characterized the active cold source against liquid nitrogen at five frequencies, with approximately 1 K agreement between independent campaigns.
+        - Characterized the active cold source against liquid nitrogen at five frequencies, with approximately 1 K agreement between independent campaigns.
         - Led two controlled interference campaigns at the AERPAW testbed. The second covered 120 experiments at four receiver sites.
-        - Assembled a custom hexacopter and carbon-fiber radiometer mount, and flight tested it with dummy payloads up to 10 lb.
+        - Assembled a custom hexacopter and carbon-fiber radiometer mount, and flight tested it with dummy payloads up to 10 lb.
     - title: Research Assistant, Federated Learning
       where: University of Dhaka, with Griffith University
       when: May 2021 to Dec 2023

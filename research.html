@@ -12,7 +12,7 @@ photo_caption: Running a 5G interference experiment at AERPAW, October 2026.
     <div class="prose">
       <p class="state">Completed</p>
       <p>Scientists use microwave measurements to estimate soil moisture and sea surface salinity. Even a weak transmission can distort those measurements. I built a radiometer that records the raw signal so I can study how radio frequency interference (RFI) varies over time and across frequencies.</p>
-      <p>The receiver tunes from 3.2 to 3.6 GHz. About once a second, it cycles through two antenna ports and two calibration references. A software-defined radio records 30 million complex samples per second.</p>
+      <p>The receiver tunes from 3.2 to 3.6 GHz. About once a second, it cycles through two antenna ports and two calibration references. A software-defined radio records 30 million complex samples per second.</p>
     </div>
     {% include figure.html name="radiometer-schematic" alt="A four-way switch selects an antenna polarization, an ambient load or an active cold source. The signal passes through an isolator, bandpass filter and low-noise amplifier to a software-defined radio and control computers." caption="The receiver uses the same signal path for the antenna and both calibration references. Temperature sensors monitor the RF components." %}
     <p class="links">
@@ -25,9 +25,9 @@ photo_caption: Running a 5G interference experiment at AERPAW, October 2026.
 <section class="split-text" id="calibration">
   <h2>Calibration</h2>
   <div>
-    <p class="prose">I tested the active cold reference against liquid nitrogen at five frequencies. The estimates from two independent campaigns agreed to within about <strong>1 K</strong>.</p>
-    {% capture calibration_caption %}At an internal temperature of 42 °C, the receiver’s response was nearly linear at all three frequencies shown. The red points mark the estimated temperature of the active cold source. From our <a href="https://ieeexplore.ieee.org/abstract/document/11758259" target="_blank" rel="noopener">VTC 2026 paper</a>, © 2026 IEEE.{% endcapture %}
-    {% include figure.html name="linearity" alt="Temperature versus received power at 3.3, 3.4 and 3.5 GHz. For each frequency, the liquid nitrogen, dry ice, active cold source and ambient reference measurements fall close to a straight line." caption=calibration_caption %}
+    <p class="prose">I tested the active cold reference against liquid nitrogen at five frequencies. The estimates from two independent campaigns agreed to within about <strong>1 K</strong>.</p>
+    {% capture calibration_caption %}At an internal temperature of 42 °C, the receiver’s response was nearly linear at all three frequencies shown. The red points mark the estimated temperature of the active cold source. From our <a href="https://ieeexplore.ieee.org/abstract/document/11758259" target="_blank" rel="noopener">VTC 2026 paper</a>, © 2026 IEEE.{% endcapture %}
+    {% include figure.html name="linearity" alt="Temperature versus received power at 3.3, 3.4 and 3.5 GHz. For each frequency, the liquid nitrogen, dry ice, active cold source and ambient reference measurements fall close to a straight line." caption=calibration_caption %}
   </div>
 </section>
 
@@ -35,11 +35,11 @@ photo_caption: Running a 5G interference experiment at AERPAW, October 2026.
   <h2>5G field experiments</h2>
   <div>
     <div class="prose">
-      <p class="state">Two campaigns completed · Dataset preparation ongoing</p>
+      <p class="state ongoing">Two campaigns complete · Preparing the dataset</p>
       <p>I led two campaigns at AERPAW, NC State’s outdoor wireless testbed. We programmed the base stations to transmit known waveforms, then recorded what reached the radiometer. That gives us a way to check whether a detector correctly identifies interference.</p>
     </div>
     {% include figure.html name="aerpaw-first-campaign" alt="The radiometer on a tripod in the foreground, with a base station tower to the right and testbed equipment to the left." caption="The April 2026 setup at AERPAW. We tested the receiver near a single base station before expanding to multiple transmitters in October." %}
-    <p class="prose">In October we ran <strong>120 experiments at four receiver sites</strong> and collected about 1 TB of raw data. We’re preparing an open dataset that pairs the recordings with transmitter settings, calibration measurements and temperature logs.</p>
+    <p class="prose">In October we ran <strong>120 experiments at four receiver sites</strong> and collected about 1 TB of raw data. We’re preparing an open dataset that pairs the recordings with transmitter settings, calibration measurements and temperature logs.</p>
     <p class="links"><a href="{{ '/projects/aerpaw-campaigns/' | relative_url }}">Field setup and campaign details</a></p>
   </div>
 </section>
@@ -47,7 +47,7 @@ photo_caption: Running a 5G interference experiment at AERPAW, October 2026.
 <section class="split-text" id="next-steps">
   <h2>Next steps</h2>
   <div class="prose">
-    <p class="state">Proposed</p>
+    <p class="state proposed">Proposed</p>
     <h3>Onboard detection and retuning</h3>
     <p>I plan to run a detector on the instrument’s computer and retune the radio when it finds interference. I’ll compare those measurements with recordings made at a fixed frequency.</p>
     <h3>A digital twin of the testbed</h3>

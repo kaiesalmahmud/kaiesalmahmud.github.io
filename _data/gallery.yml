@@ -6,7 +6,7 @@
 #   category  Field campaigns, Lab, Training and conferences, or Earlier work
 #   project   optional project key from projects.yml, to show this item on its case study
 #   photo     name of the photo in _images/, without .jpg (run tools/images.py first)
-#   focus     top, high, mid, lower or low, to move the crop of the thumbnail (optional)
+#   focus     top, high, mid, lower, low or award, to move the crop of the thumbnail (optional)
 #   alt       description of the photo for screen readers
 #   youtube   video ID; "photo" is then the still that people click
 
@@ -81,7 +81,7 @@
   alt: "A person with a remote controller kneeling behind the hexacopter on its landing pad"
 
 - title: "Second hexacopter test flight"
-  caption: "With a 10.1 lb dummy payload."
+  caption: "With a 10.1 lb dummy payload."
   category: Field campaigns
   youtube: bBtUC6-DLH0
   project: hexacopter
@@ -93,6 +93,7 @@
   date: "Sep 2026"
   category: Training and conferences
   photo: vtc-2026
+  focus: award
   alt: "Kaies Al Mahmud holding an award certificate in front of an IEEE VTS backdrop"
 
 - title: "The radiometer by the tower"
@@ -156,8 +157,9 @@
   category: Field campaigns
   youtube: ZpvYhlmsSh0
   project: forest-vital-signs
-  photo: video-husky-day-2
-  alt: "People working on the rover"
+  photo: husky-rover-forest
+  focus: low
+  alt: "The yellow and black Husky rover with its sensor frame on a leaf-covered forest floor"
 
 - title: Husky rover at Whitehall Forest, day 3
   category: Field campaigns

@@ -1,6 +1,26 @@
 // Opens photos and videos in a viewer, and filters the gallery.
 // Without JavaScript the links still open the photo or the YouTube page.
 (() => {
+  const filters = document.querySelector(".filters");
+  if (filters) {
+    const buttons = filters.querySelectorAll("[data-filter]");
+    const tiles = document.querySelectorAll(".tile");
+    const count = document.getElementById("gallery-count");
+    buttons.forEach((button) => {
+      button.addEventListener("click", () => {
+        const category = button.dataset.filter;
+        buttons.forEach((item) => item.setAttribute("aria-pressed", item === button));
+        let visible = 0;
+        tiles.forEach((tile) => {
+          tile.hidden = category !== "all" && tile.dataset.category !== category;
+          if (!tile.hidden) visible++;
+        });
+        count.textContent = `${button.textContent}, ${visible} ${visible === 1 ? "item" : "items"} shown.`;
+      });
+    });
+    filters.hidden = false;
+  }
+
   const dialog = document.querySelector(".lightbox");
   if (!dialog || !dialog.showModal) return;
   const stage = dialog.querySelector(".lb-stage");
@@ -31,13 +51,6 @@
       links = [...document.querySelectorAll(".tile:not([hidden]) .tile-open")];
       dialog.showModal();
       show(links.indexOf(link));
-    }
-    const filter = e.target.closest("[data-filter]");
-    if (filter) {
-      document.querySelectorAll("[data-filter]").forEach((b) => b.setAttribute("aria-pressed", b === filter));
-      document.querySelectorAll(".tile").forEach((t) => {
-        t.hidden = filter.dataset.filter !== "all" && t.dataset.category !== filter.dataset.filter;
-      });
     }
   });
   dialog.addEventListener("click", (e) => {

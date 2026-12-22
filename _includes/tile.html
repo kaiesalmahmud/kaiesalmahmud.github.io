@@ -13,7 +13,12 @@
      {% endif %}
      data-caption="{{ m.title | escape }}{% if m.caption %}. {{ m.caption | escape }}{% endif %}">
     {% include img.html name=m.photo alt=m.alt class=m.focus sizes=tile_sizes %}
-    {%- if m.youtube %}<span class="play">Play video</span>{% endif %}
+    {% if m.youtube %}
+      <span class="play" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M4 1.5 15 8 4 14.5Z"/></svg>
+        <span>Play video</span>
+      </span>
+    {% endif %}
   </a>
   <figcaption>
     <strong>{{ m.title | escape }}</strong>

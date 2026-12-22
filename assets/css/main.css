@@ -181,7 +181,7 @@ img.high{object-position:50% 38%!important}
 .prose h3{margin-bottom:.6rem}
 .paper-figure{margin:1.75rem 0;max-width:46rem}
 .paper-figure a:has(img){display:block;width:fit-content;cursor:zoom-in}
-.paper-figure img{max-height:34rem;object-fit:contain}
+.paper-figure img{max-height:34rem;object-fit:contain;object-position:0 50%}
 .paper-figure figcaption{max-width:42rem}
 .case-study .page-head{margin-bottom:2rem}
 .case-study .breadcrumb{margin-bottom:.65rem;font-size:1rem}

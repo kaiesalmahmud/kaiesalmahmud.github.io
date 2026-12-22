@@ -20,6 +20,8 @@ I did the machine learning part: cleaning and organizing the images,
 augmentation, building the models, training, and testing. My co-authors later
 added the final model tuning and wrote the paper.
 
+{% include figure.html src="banana-workflow.jpg" alt="Workflow from banana field photos and labeled leaves, through a dataset split, preprocessing and augmentation, to model development, evaluation and complexity analysis" caption="The workflow, from photos taken in banana fields to model evaluation. Figure from our paper." %}
+
 The published model, BananaSqueezeNet, reached 96.25% accuracy on three
 diseases and healthy leaves. It did better than larger networks such as
 ResNet-50 and InceptionV3 in the same tests. The paper came out in Smart

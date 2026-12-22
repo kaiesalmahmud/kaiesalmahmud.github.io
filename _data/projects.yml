@@ -1,0 +1,87 @@
+# The Projects page. Each group is a kind of work.
+#
+#   title   short name (required)
+#   text    one or two sentences (required)
+#   photo   name of a photo in _images/, without .jpg. Groups with "cards: true"
+#           show photos, the other groups are plain lists.
+#   focus   optional: moves the crop (top, high, mid, lower or low)
+#   links   what is published or public: papers, code, videos
+#   home    true: also shown on the home page
+
+- group: Instruments and field experiments
+  cards: true
+  items:
+    - title: S-band radiometer
+      text: A microwave radiometer on a software-defined radio. I designed, built and calibrated it, and it records the raw signal so interference can be studied.
+      photo: rf-layer
+      home: true
+      links:
+        - { label: "VTC 2026 paper", url: "https://doi.org/10.1109/VTC2026-Fall68024.2026.11758259" }
+        - { label: "IGARSS 2025 paper", url: "https://ieeexplore.ieee.org/abstract/document/11243346" }
+    - title: 5G interference experiments
+      text: Two field campaigns at the AERPAW testbed, which I led. We transmit known waveforms near the radiometer, so every recording has ground truth.
+      photo: radiometer-at-aerpaw
+      focus: mid
+      home: true
+      links:
+        - { label: "About this research", url: /research/ }
+    - title: Hexacopter for the radiometer
+      text: I assembled the aircraft and designed its carbon-fiber mount. It has flown with a 10 lb dummy payload, and flights with the radiometer are next.
+      photo: hexacopter-tower
+      focus: low
+      home: true
+      links:
+        - { label: "Flight video", url: "https://www.youtube.com/watch?v=bBtUC6-DLH0" }
+    - title: Forest Vital Signs
+      text: Mapping how much a forest canopy weakens microwave signals, with GNSS receivers and LiDAR. I operate the rover and helped design its payload. The team won the 2025 IEEE GRSS Student Grand Challenge.
+      photo: husky-operator
+      focus: lower
+      links:
+        - { label: "IGARSS 2026 paper", url: "https://ieeexplore.ieee.org/abstract/document/11730992" }
+        - { label: "Field video", url: "https://www.youtube.com/watch?v=5p8IhXp8O3w" }
+    - title: Autonomous Data Mule Challenge
+      text: A drone that decides where to fly and which base station to download from. I led our team, and we tied for third place.
+      photo: aerpaw-workshop-group
+      links:
+        - { label: "Dataset paper", url: "https://doi.org/10.1109/IEEEDATA.2026.3685296" }
+    - title: Firefighting rover
+      text: A phone-controlled rover that triggers an extinguisher remotely, built by a team of five in Dhaka. I built the Raspberry Pi control, the frame and the packaging.
+      photo: firefighting-rover-demo
+
+- group: Machine learning
+  items:
+    - title: Smart parking
+      text: A camera system that tracks which parking slots are occupied and reads Bengali license plates. I built the prototype at Bondstein Technologies.
+      links:
+        - { label: "Occupancy video", url: "https://www.youtube.com/watch?v=XbYh6Wb8F_w" }
+        - { label: "Plate reading video", url: "https://www.youtube.com/watch?v=5AM7WabtyKE" }
+    - title: Federated learning
+      text: A training method that keeps working when some participants send bad updates. This was my undergraduate thesis, in a team of two.
+      links:
+        - { label: "Paper", url: "https://doi.org/10.1109/BigData66926.2025.11400749" }
+        - { label: "Code", url: "https://github.com/kaiesalmahmud/SKD-FL" }
+    - title: Cropping intensity in Bangladesh
+      text: A map of how many crops are grown per year in 544 sub-districts, from two decades of satellite data.
+      links:
+        - { label: "Write-up (PDF)", url: /assets/pdf/Cropping_Intensity_Mapping.pdf }
+    - title: Banana leaf diseases
+      text: A small neural network that recognizes three common diseases from a photo of a leaf.
+      links:
+        - { label: "Paper", url: "https://doi.org/10.1016/j.atech.2023.100214" }
+    - title: Questions to SQL
+      text: A prototype that answers questions about a company database in plain language, built at City Group.
+      links:
+        - { label: "Code", url: "https://github.com/kaiesalmahmud/DB-Connect" }
+
+- group: Teaching tools
+  items:
+    - title: Drone Builder
+      text: Build a drone in 3D, practice the wiring and setup, and try a first simulated flight in the browser.
+      links:
+        - { label: "Open the app", url: "https://kaiesalmahmud.github.io/drone-builder/" }
+        - { label: "Code", url: "https://github.com/kaiesalmahmud/drone-builder" }
+    - title: Radiometry Studio
+      text: An interactive course on microwave radiometry with a virtual S-band laboratory.
+      links:
+        - { label: "Open the app", url: "https://kaiesalmahmud.github.io/radiometry-studio/" }
+        - { label: "Code", url: "https://github.com/kaiesalmahmud/radiometry-studio" }

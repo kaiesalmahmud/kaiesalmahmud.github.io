@@ -4,7 +4,6 @@
 #   caption   one sentence of context (optional)
 #   date      free text, for example "Oct 2026" (optional)
 #   category  Field campaigns, Lab, Training and conferences, or Earlier work
-#   project   key of the project page that should also show it (optional)
 #   photo     name of the photo in _images/, without .jpg (run tools/images.py first)
 #   focus     top, high, mid, lower or low, to move the crop of the thumbnail (optional)
 #   alt       description of the photo for screen readers
@@ -14,14 +13,12 @@
   caption: "The radiometer on the left is recording while I run the experiment."
   date: "Oct 2026"
   category: Field campaigns
-  project: aerpaw-campaigns
   photo: recording-under-tent
   alt: "A person working on a laptop at a table under a red tent, with the radiometer beside them"
 
 - title: "A receiver site by the corn field"
   date: "Oct 2026"
   category: Field campaigns
-  project: aerpaw-campaigns
   photo: receiver-site-cornfield
   focus: low
   alt: "The radiometer on a tripod and a table with computers in front of a corn field"
@@ -36,7 +33,6 @@
 - title: "Getting the hexacopter ready"
   date: "Oct 2026"
   category: Field campaigns
-  project: hexacopter
   photo: hexacopter-table
   alt: "A person next to the hexacopter, which stands on a white table, with a base station tower behind it"
 
@@ -64,7 +60,6 @@
   caption: "The radiometer on its tripod, close to a base station tower."
   date: "Apr 2026"
   category: Field campaigns
-  project: aerpaw-campaigns
   photo: aerpaw-first-campaign
   alt: "The radiometer on a tripod in front of a trailer and a base station tower"
 
@@ -72,7 +67,6 @@
   caption: "The horn points up on top of the instrument box, during our second campaign at AERPAW."
   date: "Oct 2026"
   category: Field campaigns
-  project: sband-radiometer
   photo: radiometer-field
   alt: "A white instrument box with a blue horn antenna on a tripod in a field, with a person standing beside it"
 
@@ -80,14 +74,12 @@
   caption: "The payload hangs from the carbon-fiber mount under the frame."
   date: "Oct 2026"
   category: Field campaigns
-  project: hexacopter
   photo: hexacopter-dummy-payload
   alt: "A black six-rotor drone with a payload under its frame, standing on a round white pad"
 
 - title: "Before a test flight"
   date: "Oct 2026"
   category: Field campaigns
-  project: hexacopter
   photo: hexacopter-preflight
   focus: top
   alt: "A person with a remote controller kneeling behind the hexacopter on its landing pad"
@@ -95,7 +87,6 @@
 - title: "Second hexacopter test flight"
   caption: "With a 10.1 lb dummy payload."
   category: Field campaigns
-  project: hexacopter
   youtube: bBtUC6-DLH0
   photo: video-hexacopter-flight
   alt: "The hexacopter in the air against a blue sky"
@@ -103,7 +94,6 @@
 - title: "Frame assembled, arms folded"
   date: "Dec 2024"
   category: Lab
-  project: hexacopter
   photo: hexacopter-assembly
   alt: "The hexacopter frame on a lab floor with its propellers folded"
 
@@ -111,7 +101,6 @@
   caption: "The radiometer out of its box, with the battery beside it."
   date: "2026"
   category: Lab
-  project: sband-radiometer
   photo: radiometer-stack
   alt: "A stack of black carbon-fiber layers covered with circuit boards and wiring, next to a battery"
 
@@ -119,7 +108,6 @@
   caption: "An early bench setup, from the horn antenna at the bottom to the radio and computers at the top."
   date: "Jan 2025"
   category: Lab
-  project: sband-radiometer
   photo: radiometer-parts-on-bench
   alt: "A horn antenna, RF parts, power boards, a battery, a radio board and a small computer laid out and wired together on a workbench"
 
@@ -132,21 +120,18 @@
 - title: "Under the canopy"
   caption: "The rover and its operator among the trees."
   category: Field campaigns
-  project: forest-vital-signs
   photo: husky-under-canopy
   focus: low
   alt: "The rover and its operator, small among tall trees"
 
 - title: "Two fixed receivers with solar power"
   category: Field campaigns
-  project: forest-vital-signs
   photo: forest-receivers
   alt: "A person standing behind two antenna tripods and two solar panels in a pine forest"
 
 - title: "The rover next to a fixed receiver"
   caption: "Two antennas on a tripod stay in place while the rover moves under the canopy."
   category: Field campaigns
-  project: forest-vital-signs
   photo: rover-and-receivers
   alt: "Two round antennas on a tripod and a yellow and black rover in a green forest"
 
@@ -154,7 +139,6 @@
   caption: "The gimbal at the front carries the antenna."
   date: "2025"
   category: Field campaigns
-  project: forest-vital-signs
   photo: husky-rover-payload
   alt: "A rover carrying antennas and sensors on a forest road, with its operator behind it"
 
@@ -176,7 +160,6 @@
   caption: "I presented the adaptive radiometer and its digital twin."
   date: "May 2025"
   category: Training and conferences
-  project: sband-radiometer
   photo: aerpaw-workshop-poster
   alt: "Kaies Al Mahmud next to a research poster about microwave radiometry in the S-band"
 
@@ -190,27 +173,23 @@
   caption: "Announcement graphic by AERPAW."
   date: "2025"
   category: Training and conferences
-  project: data-mule-challenge
   photo: data-mule-third-place
   alt: "AERPAW graphic that says third place winner, IMPRESS at UGA, University of Georgia"
 
 - title: Setting up the S-band radiometer V1 on a tripod
   category: Lab
-  project: sband-radiometer
   youtube: hn5QLt3ftXQ
   photo: video-tripod-setup
   alt: "A person in gloves fitting the radiometer box on a table"
 
 - title: Husky rover at Whitehall Forest, day 2
   category: Field campaigns
-  project: forest-vital-signs
   youtube: ZpvYhlmsSh0
   photo: video-husky-day-2
   alt: "People working on the rover"
 
 - title: Husky rover at Whitehall Forest, day 3
   category: Field campaigns
-  project: forest-vital-signs
   youtube: 5p8IhXp8O3w
   photo: video-husky-day-3
   alt: "People setting up equipment in the forest"
@@ -218,7 +197,6 @@
 - title: "License plate reading test"
   date: "2023"
   category: Earlier work
-  project: smart-parking
   youtube: 5AM7WabtyKE
   photo: video-plate-reading
   alt: "A car at a gate with a box drawn around its license plate"
@@ -226,7 +204,6 @@
 - title: "Parking space occupancy test"
   date: "2023"
   category: Earlier work
-  project: smart-parking
   youtube: XbYh6Wb8F_w
   photo: parking-occupancy
   alt: "A garage camera view with occupied slots in red and vacant slots in green"
@@ -235,7 +212,6 @@
   caption: "At the ICT Ministry of Bangladesh."
   date: "2019"
   category: Earlier work
-  project: firefighting-rover
   photo: firefighting-rover-demo
   alt: "A red tracked rover on a floor with a group of people standing around it"
 

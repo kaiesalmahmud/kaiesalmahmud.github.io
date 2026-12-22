@@ -1,39 +1,33 @@
 ---
 title: Projects
 permalink: /projects/
-lead: Instruments and field experiments from my PhD, and the machine learning work that came before it.
+lead: I build instruments and take them to the field. Before the PhD I worked on machine learning for cameras and satellite images.
+# Old addresses that now lead here.
+redirect_from:
+  - /projects/aerpaw-campaigns/
+  - /projects/banana-leaf-disease/
+  - /projects/cropping-intensity/
+  - /projects/data-mule-challenge/
+  - /projects/federated-learning/
+  - /projects/firefighting-rover/
+  - /projects/forest-vital-signs/
+  - /projects/hexacopter/
+  - /projects/sband-radiometer/
+  - /projects/smart-parking/
+  - /projects/text-to-sql/
 ---
-{% assign all = site.projects | sort: "order" %}
-{% assign phd = all | where: "group", "phd" %}
-{% assign earlier = all | where: "group", "earlier" %}
-<section>
-  <h2>PhD research</h2>
-  <ul class="project-list">
-    {% for p in phd %}
-    <li>
-      <a href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">{% include img.html name=p.image alt="" sizes="(min-width: 60rem) 26rem, 92vw" class=p.focus %}</a>
-      <div>
-        <h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
-        <p>{{ p.summary }}</p>
-        <p class="muted">My role: {{ p.role | downcase | replace: "i wrote", "I wrote" }}</p>
-      </div>
-    </li>
-    {% endfor %}
-  </ul>
-</section>
-<section class="block">
-  <h2>Side projects</h2>
+<nav class="jump" aria-label="Kinds of projects">{% for g in site.data.projects %}<a href="#{{ g.group | slugify }}">{{ g.group }}</a>{% endfor %}</nav>
+{% for g in site.data.projects %}
+<section id="{{ g.group | slugify }}"{% unless forloop.first %} class="block"{% endunless %}>
+  <h2>{{ g.group }}</h2>
+  {% if g.cards %}
+  <ul class="cards">{% for p in g.items %}{% include card.html p=p %}{% endfor %}</ul>
+  {% else %}
   <ul class="rows">
-    {% for p in site.data.side_projects %}
-    <li><h3><a href="{{ p.url }}">{{ p.title }}</a></h3><p>{{ p.text }} <a href="{{ p.code }}">Code on GitHub</a></p></li>
+    {% for p in g.items %}
+    <li><h3>{{ p.title }}</h3><div><p>{{ p.text }}</p>{% include links.html p=p %}</div></li>
     {% endfor %}
   </ul>
+  {% endif %}
 </section>
-<section class="block">
-  <h2>Earlier work</h2>
-  <ul class="rows">
-    {% for p in earlier %}
-    <li><h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3><p>{{ p.summary }} <span class="muted">{{ p.where }}, {{ p.period }}</span></p></li>
-    {% endfor %}
-  </ul>
-</section>
+{% endfor %}

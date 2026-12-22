@@ -1,5 +1,5 @@
 # Talks, training, awards and service. Newest first within each group.
-# "talks" shows on the Publications page, the rest on the CV page. "link" is optional.
+# "talks" shows on the Publications page, the rest on the CV page.
 talks:
   - { when: "2026", text: "Talk on the S-band radiometer, IEEE VTC2026-Fall, Boston" }
   - { when: "2026", text: "Oral presentation on the S-band radiometer, IGARSS 2026, Washington, DC" }
@@ -11,8 +11,8 @@ training:
   - { when: "Current", text: "FAA Part 107 Remote Pilot Certificate" }
 awards:
   - { when: "2026", text: "Student Travel Award, IEEE VTS and U.S. National Science Foundation, for VTC2026-Fall" }
-  - { when: "2025", text: "Winner, IEEE GRSS Student Grand Challenge (team member)", link: /projects/forest-vital-signs/ }
-  - { when: "2025", text: "Third place (tie), AERPAW Autonomous Data Mule Challenge (team lead)", link: /projects/data-mule-challenge/ }
+  - { when: "2025", text: "Winner, IEEE GRSS Student Grand Challenge (team member)" }
+  - { when: "2025", text: "Third place (tie), AERPAW Autonomous Data Mule Challenge (team lead)" }
 service:
   - { when: "2025 to present", text: "Founding member and Vice President, IEEE GRSS UGA Student Branch Chapter" }
   - { when: "2022", text: "Country Team Lead, Indonesia International Mathematics Competition" }

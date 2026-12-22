@@ -5,7 +5,6 @@
 #   text    two or three sentences: what you did and what you carried forward
 #   photo   optional: name of a photo in _images/, without .jpg
 #   alt     describes the photo for screen readers
-#   links   optional: a list of { label, url }
 
 - year: "2018"
   title: Robotics and mechatronics at the University of Dhaka
@@ -23,8 +22,6 @@
     extinguisher remotely in a demo at the ICT Ministry.
   photo: firefighting-rover-demo
   alt: The red tracked rover at the ICT Ministry with people standing around it
-  links:
-    - { label: "The rover", url: /projects/firefighting-rover/ }
 
 - year: "2020 to 2023"
   title: Machine learning and satellite data
@@ -35,9 +32,6 @@
     20 years of MODIS data.
   photo: ndvi-map
   alt: Satellite vegetation map of Bangladesh
-  links:
-    - { label: "Banana leaf diseases", url: /projects/banana-leaf-disease/ }
-    - { label: "Cropping intensity", url: /projects/cropping-intensity/ }
 
 - year: "2021 to 2023"
   title: Federated learning that resists poisoned nodes
@@ -47,8 +41,6 @@
   photo: skd-accuracy
   focus: chart
   alt: Line chart of test accuracy over 20 rounds. The curve without selection falls, and the curves with selection stay higher.
-  links:
-    - { label: "Federated learning", url: /projects/federated-learning/ }
 
 - year: "2023"
   title: Industry, from cameras to deployed models
@@ -58,9 +50,6 @@
     agent.
   photo: parking-occupancy
   alt: Parking occupancy test with detected cars outlined
-  links:
-    - { label: "Smart parking", url: /projects/smart-parking/ }
-    - { label: "Questions to SQL", url: /projects/text-to-sql/ }
 
 - year: "2024"
   title: Back to hardware for the PhD
@@ -69,8 +58,6 @@
     an S-band radiometer on a software-defined radio.
   photo: radiometer-parts-on-bench
   alt: A horn antenna, RF parts, a radio board and a small computer wired together on a workbench
-  links:
-    - { label: "The radiometer", url: /projects/sband-radiometer/ }
 
 - year: "2025"
   title: First results and first field work
@@ -80,9 +67,6 @@
     CyberPowder fellowship, and the first liquid-nitrogen calibration.
   photo: aerpaw-workshop-poster
   alt: Kaies Al Mahmud next to a research poster
-  links:
-    - { label: "Forest Vital Signs", url: /projects/forest-vital-signs/ }
-    - { label: "Data Mule Challenge", url: /projects/data-mule-challenge/ }
 
 - year: "2026"
   title: The instrument in the field
@@ -92,9 +76,6 @@
     tests, and my proposal defense in November.
   photo: aerpaw-first-campaign
   alt: The radiometer on a tripod near a base station tower
-  links:
-    - { label: "AERPAW campaigns", url: /projects/aerpaw-campaigns/ }
-    - { label: "Hexacopter", url: /projects/hexacopter/ }
 
 - year: "Next"
   title: An open dataset, flights and onboard adaptation
@@ -105,5 +86,3 @@
   photo: hexacopter-portrait
   focus: low
   alt: Kaies Al Mahmud standing beside the hexacopter on its landing pad, next to a corn field
-  links:
-    - { label: "Research plan", url: /research/ }

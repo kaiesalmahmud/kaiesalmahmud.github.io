@@ -58,7 +58,7 @@ from the video.
 Copy a file in `_projects/`, rename it, and edit the fields at the top.
 `group` is `phd` or `earlier`, and `order` sets the position in the list.
 A `phd` project needs an `image`. `cover_class: small` is for photos under
-1200 pixels wide, and `focus` (`low`, `mid` or `high`) moves the crop.
+1200 pixels wide, and `focus` (`top`, `high`, `mid`, `lower` or `low`) moves the crop.
 
 ## Preview on your own computer (optional)
 

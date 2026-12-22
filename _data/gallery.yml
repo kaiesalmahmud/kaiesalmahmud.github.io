@@ -6,7 +6,7 @@
 #   category  Field campaigns, Lab, Training and conferences, or Earlier work
 #   project   key of the project page that should also show it (optional)
 #   photo     name of the photo in _images/, without .jpg (run tools/images.py first)
-#   focus     low or high, to move the crop of the thumbnail (optional)
+#   focus     top, high, mid, lower or low, to move the crop of the thumbnail (optional)
 #   alt       description of the photo for screen readers
 #   youtube   video ID; "photo" is then the still that people click
 
@@ -95,6 +95,7 @@
   category: Field campaigns
   project: hexacopter
   photo: hexacopter-preflight
+  focus: top
   alt: "A person with a remote controller kneeling behind the hexacopter on its landing pad"
 
 - title: "Second hexacopter test flight"
@@ -131,6 +132,7 @@
 - title: "Driving the rover"
   category: Field campaigns
   photo: husky-operator
+  focus: lower
   alt: "An operator with a remote controller standing beside the rover among pine trees"
 
 - title: "Under the canopy"

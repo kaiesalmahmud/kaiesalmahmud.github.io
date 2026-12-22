@@ -2,6 +2,7 @@
 title: Unlocking Forest Vital Signs
 key: forest-vital-signs
 image: husky-operator
+focus: lower
 image_alt: "An operator with a remote controller standing beside a yellow and black rover among tall pine trees"
 image_caption: "The Husky rover with its receivers and gimbal payload."
 summary: Mapping vegetation optical depth by combining GNSS signals measured under the canopy with airborne LiDAR.

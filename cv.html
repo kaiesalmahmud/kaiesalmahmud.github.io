@@ -1,12 +1,21 @@
 ---
 title: CV
+layout: default
 permalink: /cv/
 description: Curriculum vitae of Kaies Al Mahmud, PhD candidate in Electrical and Computer Engineering at the University of Georgia.
 ---
-<div class="actions cv-actions">
-  <a class="button primary" href="{{ site.cv_pdf | relative_url }}" download>Download CV (PDF)</a>
-  <a href="{{ site.cv_pdf | relative_url }}" target="_blank" rel="noopener">Open in a new tab</a>
+<div class="wrap page cv-page">
+  <header class="cv-header">
+    <h1>CV</h1>
+    <div class="actions cv-actions">
+      <a class="button primary" href="{{ site.cv_pdf | relative_url }}" download>Download CV (PDF)</a>
+      <a href="{{ site.cv_pdf | relative_url }}" target="_blank" rel="noopener">Open PDF</a>
+    </div>
+  </header>
+  <div class="cv-preview">
+    <noscript>
+      <object data="{{ site.cv_pdf | relative_url }}" type="application/pdf" aria-label="Kaies Al Mahmud’s CV"></object>
+    </noscript>
+  </div>
 </div>
-<object class="cv-preview" data="{{ site.cv_pdf | relative_url }}" type="application/pdf" aria-label="Kaies Al Mahmud’s CV">
-  <a href="{{ site.cv_pdf | relative_url }}" target="_blank" rel="noopener">View the PDF in your browser</a>
-</object>
+<script type="module" src="{{ '/assets/js/cv.js' | relative_url }}"></script>

@@ -180,8 +180,12 @@ img.high{object-position:50% 38%!important}
 .case-study .prose h2:first-child{margin-top:0}
 
 /* CV */
-.cv-actions{align-items:center;gap:1rem 1.5rem;margin-bottom:1.5rem}
-.cv-preview{display:block;width:100%;height:80vh;min-height:28rem;border:1px solid var(--line)}
+.cv-page{max-width:56rem}
+.cv-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.5rem}
+.cv-actions{align-items:center;gap:1rem 1.5rem}
+.cv-preview{display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem}
+.cv-preview canvas,.cv-preview object{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.cv-preview object{height:80vh}
 
 /* Journey */
 .journey li{display:grid;grid-template-columns:9rem minmax(0,1fr) minmax(0,26rem);gap:clamp(1.25rem,3vw,3rem);align-items:start;padding:2rem 0;border-top:1px solid var(--line)}
@@ -253,5 +257,8 @@ img.high{object-position:50% 38%!important}
 @media (max-width:22rem){
   .site-header nav{gap:.25rem}
   .site-header nav a{font-size:.8125rem}
+  .hero-text .role,.hero-text .status{text-wrap:balance}
+  .hero-text h1{font-size:1.75rem}
+  .hero-text .links{font-size:.875rem;column-gap:.55rem}
 }
 @media print{.site-header nav,.actions,.site-footer{display:none}}

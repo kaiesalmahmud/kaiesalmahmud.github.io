@@ -27,14 +27,14 @@ it selects which knowledge to pass on.
 - Each client labels part of its own data with its current model, so it needs
   fewer labeled examples.
 
-{% include figure.html src="skd-framework.png" alt="Two private models learn from public and private data, produce class scores, and learn from the averaged scores" caption="The framework, as shown in our paper." %}
+{% include figure.html name="skd-framework" alt="Two private models learn from public and private data, produce class scores, and learn from the averaged scores" caption="The framework, as shown in our paper." %}
 
 In our experiments it stayed robust with 40% of the nodes poisoned. In the
 supervised test on handwritten letters, poisoning 4 of 10 clients cut the
 accuracy of the honest clients from about 80% to 66%. Selecting clients by
 average accuracy brought it back to about 80%.
 
-{% include figure.html src="skd-results.png" alt="Two line charts of test accuracy over 20 rounds for non-poisoned and poisoned clients. The curve without selection stays lowest in both." caption="Test accuracy with 4 of 10 clients poisoned, on the balanced handwritten letters data. The blue curve is the baseline without selection, and the others are our selection rules." %}
+{% include figure.html name="skd-results" alt="Two line charts of test accuracy over 20 rounds for non-poisoned and poisoned clients. The curve without selection stays lowest in both." caption="Test accuracy with 4 of 10 clients poisoned, on the balanced handwritten letters data. The blue curve is the baseline without selection, and the others are our selection rules." %}
 
 My teammate Syeda Faiza Ahmed wrote the paper, which was published at IEEE
 BigData 2025.

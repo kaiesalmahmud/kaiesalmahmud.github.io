@@ -1,0 +1,5 @@
+- { label: Research, url: /research/ }
+- { label: Projects, url: /projects/ }
+- { label: Publications, url: /publications/ }
+- { label: Journey, url: /journey/ }
+- { label: CV, url: /cv/ }

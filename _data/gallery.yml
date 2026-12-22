@@ -1,41 +1,49 @@
-# Photos and video for the Gallery page. Newest first.
+# Photos and videos. The Gallery page shows all of them, newest first.
 #
-# The easy way to add photos is the helper script, which resizes them,
-# removes location data, and adds the entries here for you:
-#
-#   python3 tools/add_media.py ~/Pictures/aerpaw/*.jpg \
-#       --category "Field campaigns" --project aerpaw-campaigns --date "Oct 2026"
-#
-# Then edit the titles and captions below.
-#
-# Fields
-#   title     short name shown under the tile (required)
+#   title     short name (required)
 #   caption   one sentence of context (optional)
 #   date      free text, for example "Oct 2026" (optional)
-#   category  one of: Field campaigns, Lab, Training and conferences, Earlier work
-#   project   key of a project page that should also show this item (optional)
-#   alt       description of the photo for screen readers (optional)
-# and exactly one of
-#   photo     file name in assets/media/full/ (a same-named thumbnail lives in assets/media/thumb/)
-#   video     file name in assets/media/video/ (keep clips short, under about 25 MB);
-#             poster: names its still image in assets/media/thumb/
-#   youtube   the ID of a YouTube video, the part after "watch?v="
-#   playlist  the ID of a YouTube playlist, the part after "list="
+#   category  Field campaigns, Lab, Training and conferences, or Earlier work
+#   project   key of the project page that should also show it (optional)
+#   photo     name of the photo in _images/, without .jpg (run tools/images.py first)
+#   focus     low or high, to move the crop of the thumbnail (optional)
+#   alt       description of the photo for screen readers
+#   youtube   video ID; "photo" is then the still that people click
+
+- title: "Next to a base station tower"
+  caption: "The hexacopter before its automated test flight."
+  date: "Oct 2026"
+  category: Field campaigns
+  photo: hexacopter-tower
+  focus: low
+  alt: "The hexacopter on a round white landing pad below a base station tower"
+
+- title: "Pointing across the field"
+  date: "Oct 2026"
+  category: Field campaigns
+  photo: radiometer-tower
+  alt: "The radiometer on a tripod with its horn antenna pointing across a field"
+
+- title: "The RF front end"
+  caption: "The switch, isolator, filter and amplifier on their aluminum plate."
+  category: Lab
+  photo: rf-front-end
+  alt: "RF components joined by gold connectors on an aluminum plate"
 
 - title: "First campaign at AERPAW"
   caption: "The radiometer on its tripod, close to a base station tower."
   date: "Apr 2026"
   category: Field campaigns
   project: aerpaw-campaigns
-  photo: aerpaw-first-campaign.jpg
+  photo: aerpaw-first-campaign
   alt: "The radiometer on a tripod in front of a trailer and a base station tower"
 
 - title: "The radiometer in the field"
   caption: "The horn points up on top of the instrument box, during our second campaign at AERPAW."
   date: "Oct 2026"
   category: Field campaigns
-  project: aerpaw-campaigns
-  photo: radiometer-field-oct-2026.jpg
+  project: sband-radiometer
+  photo: radiometer-field
   alt: "A white instrument box with a blue horn antenna on a tripod in a field, with a person standing beside it"
 
 - title: "The hexacopter with a dummy payload"
@@ -43,14 +51,14 @@
   date: "Oct 2026"
   category: Field campaigns
   project: hexacopter
-  photo: hexacopter-dummy-payload.jpg
+  photo: hexacopter-dummy-payload
   alt: "A black six-rotor drone with a payload under its frame, standing on a round white pad"
 
 - title: "Before a test flight"
   date: "Oct 2026"
   category: Field campaigns
   project: hexacopter
-  photo: hexacopter-preflight.jpg
+  photo: hexacopter-preflight
   alt: "A person with a remote controller kneeling behind the hexacopter on its landing pad"
 
 - title: "Second hexacopter test flight"
@@ -58,12 +66,14 @@
   category: Field campaigns
   project: hexacopter
   youtube: bBtUC6-DLH0
+  photo: video-hexacopter-flight
+  alt: "The hexacopter in the air against a blue sky"
 
 - title: "Frame assembled, arms folded"
   date: "Dec 2024"
   category: Lab
   project: hexacopter
-  photo: hexacopter-assembly.jpg
+  photo: hexacopter-assembly
   alt: "The hexacopter frame on a lab floor with its propellers folded"
 
 - title: "The full stack out of its box"
@@ -71,7 +81,7 @@
   date: "2026"
   category: Lab
   project: sband-radiometer
-  photo: radiometer-stack.jpg
+  photo: radiometer-stack
   alt: "A stack of black carbon-fiber layers covered with circuit boards and wiring, next to a battery"
 
 - title: "The parts on the bench"
@@ -79,14 +89,13 @@
   date: "Jan 2025"
   category: Lab
   project: sband-radiometer
-  photo: radiometer-parts-on-bench.jpg
+  photo: radiometer-parts-on-bench
   alt: "A horn antenna, RF parts, power boards, a battery, a radio board and a small computer laid out and wired together on a workbench"
 
 - title: "The rover next to a fixed receiver"
   caption: "Two antennas on a tripod stay in place while the rover moves under the canopy."
   category: Field campaigns
-  project: forest-vital-signs
-  photo: rover-and-receivers.jpg
+  photo: rover-and-receivers
   alt: "Two round antennas on a tripod and a yellow and black rover in a green forest"
 
 - title: "The rover with its full payload"
@@ -94,21 +103,21 @@
   date: "2025"
   category: Field campaigns
   project: forest-vital-signs
-  photo: husky-rover-payload.jpg
+  photo: husky-rover-payload
   alt: "A rover carrying antennas and sensors on a forest road, with its operator behind it"
 
 - title: "IEEE VTC2026-Fall in Boston"
   caption: "With the student travel award from the IEEE Vehicular Technology Society and the National Science Foundation."
   date: "Sep 2026"
   category: Training and conferences
-  photo: vtc-2026.jpg
+  photo: vtc-2026
   alt: "Kaies Al Mahmud holding an award certificate in front of an IEEE VTS backdrop"
 
 - title: "CyberPowder training"
   caption: "The 2025 group at the University of Utah."
   date: "2025"
   category: Training and conferences
-  photo: cyberpowder-2025.jpg
+  photo: cyberpowder-2025
   alt: "A group of people on a rooftop with mountains behind them"
 
 - title: "Poster at the AERPAW Community Workshop"
@@ -116,13 +125,13 @@
   date: "May 2025"
   category: Training and conferences
   project: sband-radiometer
-  photo: aerpaw-workshop-poster.jpg
+  photo: aerpaw-workshop-poster
   alt: "Kaies Al Mahmud next to a research poster about microwave radiometry in the S-band"
 
 - title: "AERPAW Community Workshop"
   date: "May 2025"
   category: Training and conferences
-  photo: aerpaw-workshop-group.jpg
+  photo: aerpaw-workshop-group
   alt: "A large group of workshop participants in front of a radio tower"
 
 - title: "Third place in the Data Mule Challenge"
@@ -130,44 +139,40 @@
   date: "2025"
   category: Training and conferences
   project: data-mule-challenge
-  photo: data-mule-third-place.jpg
+  photo: data-mule-third-place
   alt: "AERPAW graphic that says third place winner, IMPRESS at UGA, University of Georgia"
 
 - title: Setting up the S-band radiometer V1 on a tripod
   category: Lab
   project: sband-radiometer
   youtube: hn5QLt3ftXQ
+  photo: video-tripod-setup
+  alt: "A person in gloves fitting the radiometer box on a table"
 
 - title: Husky rover at Whitehall Forest, day 2
   category: Field campaigns
   project: forest-vital-signs
   youtube: ZpvYhlmsSh0
+  photo: video-husky-day-2
+  alt: "People working on the rover"
 
 - title: Husky rover at Whitehall Forest, day 3
   category: Field campaigns
   project: forest-vital-signs
   youtube: 5p8IhXp8O3w
-
-- title: License plate reading test
-  category: Earlier work
-  project: smart-parking
-  youtube: 5AM7WabtyKE
-
-- title: Parking space occupancy test
-  category: Earlier work
-  project: smart-parking
-  youtube: XbYh6Wb8F_w
+  photo: video-husky-day-3
+  alt: "People setting up equipment in the forest"
 
 - title: "Demonstrating the firefighting rover"
   caption: "At the ICT Ministry of Bangladesh."
   date: "2019"
   category: Earlier work
   project: firefighting-rover
-  photo: firefighting-rover-demo.jpg
+  photo: firefighting-rover-demo
   alt: "A red tracked rover on a floor with a group of people standing around it"
 
 - title: "Math camp in Bangladesh"
   date: "2018"
   category: Earlier work
-  photo: math-camp.jpg
+  photo: math-camp
   alt: "Two instructors standing at a board"

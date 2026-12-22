@@ -1,0 +1,27 @@
+---
+title: CV
+permalink: /cv/
+description: Curriculum vitae of Kaies Al Mahmud, PhD candidate in Electrical and Computer Engineering at the University of Georgia.
+---
+<p class="actions cv-actions"><a class="button primary" href="{{ site.cv_pdf | relative_url }}" download>Download PDF</a><a class="button" href="mailto:{{ site.email }}">Email me</a></p>
+{% for s in site.data.cv %}
+<section class="split-text">
+  <h2>{{ s.section }}</h2>
+  <div>
+    {% if s.text %}<p class="prose">{{ s.text }}</p>{% endif %}
+    {% for e in s.entries %}
+    <div class="entry">
+      <h3>{{ e.title }}</h3>
+      {% if e.when %}<p class="when">{{ e.when }}</p>{% endif %}
+      {% if e.where %}<p class="where muted">{{ e.where }}</p>{% endif %}
+      {% if e.points %}<ul>{% for b in e.points %}<li>{{ b }}</li>{% endfor %}</ul>{% endif %}
+    </div>
+    {% endfor %}
+    {% if s.list %}{% assign entries = site.data.activities[s.list] %}{% include dated-list.html items=entries %}{% endif %}
+  </div>
+</section>
+{% endfor %}
+<section class="split-text">
+  <h2>Publications</h2>
+  <ul class="pubs">{% for p in site.data.publications %}{% include pub.html p=p %}{% endfor %}</ul>
+</section>

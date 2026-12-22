@@ -17,7 +17,7 @@ researchgate: "https://www.researchgate.net/profile/Kaies-Al-Mahmud"
 github: "https://github.com/kaiesalmahmud"
 linkedin: "https://www.linkedin.com/in/kaiesalmahmud"
 
-# One line on the home page and the Journey page saying what you are looking
+# One line on the home page saying what you are looking
 # for. Update it when your plans change; leave it empty ("") to hide it.
 status: "PhD expected December 2027. Open to summer 2027 research internships in RF systems, microwave radiometry and wireless sensing."
 
@@ -25,13 +25,11 @@ status: "PhD expected December 2027. Open to summer 2027 research internships in
 # put your site code here, for example "kaies" for kaies.goatcounter.com.
 goatcounter: ""
 
-# Put a PDF in assets/pdf/ and set its path here to show a download button
-# on the CV page, for example: /assets/pdf/Kaies_Al_Mahmud_CV.pdf
+# The CV that the Download button serves. Leave your phone number out of it.
 cv_pdf: "/assets/pdf/Kaies_Al_Mahmud_CV.pdf"
 
-# Put a portrait in assets/img/ and set its path here to show it on the
-# home page, for example: /assets/img/portrait.jpg
-portrait: "/assets/img/portrait.jpg"
+# Browser tab and search result title of the home page.
+home_title: "Kaies Al Mahmud | Microwave radiometry and RF systems"
 
 collections:
   projects:
@@ -41,11 +39,12 @@ collections:
 defaults:
   - scope: { path: "", type: "projects" }
     values: { layout: "project" }
+  - scope: { path: "assets/pdf" }
+    values: { sitemap: false }
   - scope: { path: "" }
     values: { layout: "page" }
 
 plugins:
-  - jekyll-seo-tag
   - jekyll-sitemap
 
 exclude:

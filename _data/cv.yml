@@ -1,0 +1,61 @@
+# The CV page. Keep it in step with the PDF in assets/pdf/.
+# Publications, awards, training and service come from publications.yml and activities.yml.
+- section: Research interests
+  text: Passive microwave radiometry and calibration, detection and mitigation of radio frequency interference, active-passive spectrum coexistence, SDR-based instrumentation, field campaigns and open datasets, and machine learning for remote sensing.
+- section: Education
+  entries:
+    - title: Ph.D. in Electrical and Computer Engineering
+      where: University of Georgia. GPA 3.97/4.00. Advisor Dr. Mehmet Kurum.
+      when: 2024 to 2027 (expected)
+    - title: B.Sc. (Hons.) in Robotics and Mechatronics Engineering
+      where: University of Dhaka. GPA 3.50/4.00, ranked 5th in class.
+      when: 2018 to 2022
+- section: Research experience
+  entries:
+    - title: Graduate Research Assistant
+      where: IMPRESS Lab, University of Georgia
+      when: Jan 2024 to present
+      points:
+        - Built and calibrated an S-band radiometer on a software-defined radio that records raw I/Q at 30 MS/s.
+        - Wrote the Python software for RF switching, temperature logging and acquisition, and processed terabytes of recordings.
+        - Characterized the active cold source against liquid nitrogen at five frequencies, with approximately 1 K agreement between independent campaigns.
+        - Led two controlled interference campaigns at the AERPAW testbed. The second covered 120 experiments at four receiver sites.
+        - Assembled a custom hexacopter and carbon-fiber radiometer mount, and flight tested it with dummy payloads up to 10 lb.
+    - title: Research Assistant, Federated Learning
+      where: University of Dhaka, with Griffith University
+      when: May 2021 to Dec 2023
+      points:
+        - Designed most of the algorithms and wrote all the code for a semi-supervised federated learning method that stays robust with up to 40% of nodes poisoned.
+    - title: Research Assistant, Machine Learning
+      where: GIS and Remote Sensing Lab, Gazipur Agricultural University
+      when: Mar 2021 to Dec 2022
+      points:
+        - Applied machine learning and geospatial analysis across three agricultural remote sensing projects.
+- section: Industry experience
+  entries:
+    - title: Machine Learning Engineer
+      where: City Group, Dhaka
+      when: Jun to Nov 2023
+      points: [Built a prototype that answers plain-language questions from a PostgreSQL database.]
+    - title: Junior Machine Learning Engineer
+      where: Bondstein Technologies, Dhaka
+      when: Jan to May 2023
+      points: [Built a parking occupancy and license plate recognition prototype end to end. The company later deployed a next version.]
+    - title: Junior Machine Learning Engineer
+      where: Aqualink Bangladesh, Dhaka
+      when: Jun to Aug 2021
+      points: [Extracted satellite reflectance data and built geospatial visualizations in Google Earth Engine.]
+- section: Skills
+  entries:
+    - title: RF and instrumentation
+      where: USRP B200/B210, Keysight FieldFox, S21 measurements, RF component selection, radiometric calibration
+    - title: Programming and data
+      where: Python, MATLAB, Bash, PyTorch, TensorFlow, Google Earth Engine, QGIS, Git
+    - title: Hardware and field systems
+      where: Soldering, Autodesk Fusion, 3D printing, UAV assembly, Mission Planner, Husky UGV, Raspberry Pi
+- section: Awards and fellowships
+  list: awards
+- section: Training
+  list: training
+- section: Service
+  list: service

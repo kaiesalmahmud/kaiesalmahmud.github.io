@@ -1,21 +1,18 @@
-# The Journey page reads this file, oldest stop first.
+# The Journey page, oldest stop first.
 #
-# Fields
-#   year     shown on the left rail (required)
-#   title    five to eight words (required)
-#   text     one or two short sentences: what you did, and what you carried forward
-#   photo    optional: a file in assets/media/full/ (add it with tools/add_media.py); wins over a video
-#   youtube  optional: a YouTube video ID; shows its thumbnail instead of a photo
-#   alt      describe the photo for screen readers
-#   links    optional: project pages, as a list of { label, url }
-#   current  optional: true marks the stop that is happening now
+#   year    shown on the left (required)
+#   title   short heading (required)
+#   text    two or three sentences: what you did and what you carried forward
+#   photo   optional: name of a photo in _images/, without .jpg
+#   alt     describes the photo for screen readers
+#   links   optional: a list of { label, url }
 
 - year: "2018"
   title: Robotics and mechatronics at the University of Dhaka
   text: >-
     One degree that mixed electrical, mechanical and computer engineering. I
     also travelled across Bangladesh to help run regional math olympiads.
-  photo: math-camp.jpg
+  photo: math-camp
   alt: Two instructors standing at a board during a math camp
 
 - year: "2019"
@@ -24,7 +21,7 @@
     A government-funded prototype built by a team of five. I built the
     Raspberry Pi control, the frame and the packaging, and we triggered the
     extinguisher remotely in a demo at the ICT Ministry.
-  photo: firefighting-rover-demo.jpg
+  photo: firefighting-rover-demo
   alt: The red tracked rover at the ICT Ministry with people standing around it
   links:
     - { label: "The rover", url: /projects/firefighting-rover/ }
@@ -36,7 +33,7 @@
     GIS and Remote Sensing Lab at Gazipur. There I worked on a banana leaf
     disease model and mapped cropping intensity across 544 sub-districts from
     20 years of MODIS data.
-  photo: ndvi-map.jpg
+  photo: ndvi-map
   alt: Satellite vegetation map of Bangladesh
   links:
     - { label: "Banana leaf diseases", url: /projects/banana-leaf-disease/ }
@@ -56,7 +53,7 @@
     At Bondstein I built a smart-parking prototype from IP cameras to a YOLOv8
     model to the company's server. At City Group I built a plain-language SQL
     agent.
-  youtube: XbYh6Wb8F_w
+  photo: parking-occupancy
   alt: Parking occupancy test with detected cars outlined
   links:
     - { label: "Smart parking", url: /projects/smart-parking/ }
@@ -67,8 +64,8 @@
   text: >-
     I missed building the sensor and owning the whole pipeline. At UGA I built
     an S-band radiometer on a software-defined radio.
-  youtube: hn5QLt3ftXQ
-  alt: Setting up the first version of the radiometer on a tripod
+  photo: radiometer-parts-on-bench
+  alt: A horn antenna, RF parts, a radio board and a small computer wired together on a workbench
   links:
     - { label: "The radiometer", url: /projects/sband-radiometer/ }
 
@@ -78,7 +75,7 @@
     Talk at USNC-URSI NRSM in Boulder, the GRSS Student Grand Challenge win,
     a tie for third place as team lead in the AERPAW Data Mule Challenge, a
     CyberPowder fellowship, and the first liquid-nitrogen calibration.
-  photo: aerpaw-workshop-poster.jpg
+  photo: aerpaw-workshop-poster
   alt: Kaies Al Mahmud next to a research poster
   links:
     - { label: "Forest Vital Signs", url: /projects/forest-vital-signs/ }
@@ -90,20 +87,19 @@
     A second calibration campaign (about 1 K agreement), two interference
     campaigns at AERPAW, talks at IGARSS and VTC2026-Fall, hexacopter flight
     tests, and my proposal defense in November.
-  photo: aerpaw-first-campaign.jpg
+  photo: aerpaw-first-campaign
   alt: The radiometer on a tripod near a base station tower
   links:
     - { label: "AERPAW campaigns", url: /projects/aerpaw-campaigns/ }
     - { label: "Hexacopter", url: /projects/hexacopter/ }
 
 - year: "Next"
-  current: true
   title: An open dataset, flights and onboard adaptation
   text: >-
     Releasing the ground-truth dataset, flying the radiometer, and teaching it
     to detect interference and retune while it measures. PhD expected
     December 2027.
-  photo: hexacopter-dummy-payload.jpg
-  alt: The hexacopter with a dummy payload on a landing pad
+  photo: hexacopter-preflight
+  alt: Kaies Al Mahmud kneeling behind the hexacopter on its landing pad
   links:
     - { label: "Research plan", url: /research/ }

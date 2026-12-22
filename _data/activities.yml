@@ -1,5 +1,5 @@
 # Talks, training, awards and service. Newest first within each group.
-# "talks" shows on the Publications page. "link" is optional.
+# "talks" shows on the Publications page, the rest on the CV page. "link" is optional.
 talks:
   - { when: "2026", text: "Talk on the S-band radiometer, IEEE VTC2026-Fall, Boston" }
   - { when: "2026", text: "Oral presentation on the S-band radiometer, IGARSS 2026, Washington, DC" }
@@ -8,7 +8,7 @@ talks:
 training:
   - { when: "2026", text: "IEEE GRSS Microwave Radiometry School" }
   - { when: "2025", text: "CyberPowder Fellowship, training on the POWDER wireless testbed at the University of Utah" }
-  - { when: "", text: "FAA Part 107 Remote Pilot Certificate" }
+  - { when: "Current", text: "FAA Part 107 Remote Pilot Certificate" }
 awards:
   - { when: "2026", text: "Student Travel Award, IEEE VTS and U.S. National Science Foundation, for VTC2026-Fall" }
   - { when: "2025", text: "Winner, IEEE GRSS Student Grand Challenge (team member)", link: /projects/forest-vital-signs/ }

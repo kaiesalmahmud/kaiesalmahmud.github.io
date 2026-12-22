@@ -1,41 +1,39 @@
 ---
 title: Projects
 permalink: /projects/
-lead: Instruments and field experiments from my PhD, things I build on the side, and machine learning work from before it.
-wide: true
+lead: Instruments and field experiments from my PhD, and the machine learning work that came before it.
 ---
 {% assign all = site.projects | sort: "order" %}
-<section class="group">
+{% assign phd = all | where: "group", "phd" %}
+{% assign earlier = all | where: "group", "earlier" %}
+<section>
   <h2>PhD research</h2>
   <ul class="project-list">
-    {% assign projects = all | where: "group", "phd" %}
-    {% for p in projects %}
-    {% include cover.html p=p %}
+    {% for p in phd %}
     <li>
-      {% if cover %}<a class="thumb" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ cover }}" alt="" loading="lazy"></a>{% endif %}
+      <a href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">{% include img.html name=p.image alt="" sizes="(min-width: 60rem) 26rem, 92vw" class=p.focus %}</a>
       <div>
         <h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
         <p>{{ p.summary }}</p>
-        {% if p.role %}<p class="meta">My role: {{ p.role }}</p>{% endif %}
+        <p class="muted">My role: {{ p.role | downcase | replace: "i wrote", "I wrote" }}</p>
       </div>
     </li>
     {% endfor %}
   </ul>
 </section>
-<section class="group">
+<section class="block">
   <h2>Side projects</h2>
-  {% include side-projects.html %}
+  <ul class="rows">
+    {% for p in site.data.side_projects %}
+    <li><h3><a href="{{ p.url }}">{{ p.title }}</a></h3><p>{{ p.text }} <a href="{{ p.code }}">Code on GitHub</a></p></li>
+    {% endfor %}
+  </ul>
 </section>
-<section class="group">
+<section class="block">
   <h2>Earlier work</h2>
-  <ul class="project-list compact">
-    {% assign projects = all | where: "group", "earlier" %}
-    {% for p in projects %}
-    <li>
-      <h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
-      <p>{{ p.summary }}</p>
-      <p class="meta">{{ p.where }}{% if p.where and p.period %}, {% endif %}{{ p.period }}</p>
-    </li>
+  <ul class="rows">
+    {% for p in earlier %}
+    <li><h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3><p>{{ p.summary }} <span class="muted">{{ p.where }}, {{ p.period }}</span></p></li>
     {% endfor %}
   </ul>
 </section>

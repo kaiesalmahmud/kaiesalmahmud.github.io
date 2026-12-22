@@ -1,5 +1,4 @@
 <figure class="figure{% if include.class %} {{ include.class }}{% endif %}">
-{% assign src = "/assets/img/figures/" | append: include.src | relative_url %}
-<a href="{{ src }}"><img src="{{ src }}" alt="{{ include.alt | escape }}" loading="lazy"></a>
+{% include img.html name=include.name alt=include.alt sizes=include.sizes %}
 <figcaption>{{ include.caption }}</figcaption>
 </figure>

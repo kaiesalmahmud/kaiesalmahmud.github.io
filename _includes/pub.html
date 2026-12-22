@@ -1,6 +1,6 @@
-{%- assign primary = include.p.links | first -%}
 <li class="pub">
-  <p class="pub-title">{% if primary %}<a href="{{ primary.url | escape }}">{{ include.p.title | escape }}</a>{% else %}{{ include.p.title | escape }}{% endif %}</p>
+  <p class="pub-title">{{ include.p.title | escape }}</p>
   <p>{{ include.p.authors | replace: "K. Al Mahmud", "<strong>K. Al Mahmud</strong>" }}</p>
-  <p class="muted">{{ include.p.venue }}{% for l in include.p.links offset:1 %} <a class="extra" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>
+  <p class="muted">{{ include.p.venue }}</p>
+  {% include links.html p=include.p %}
 </li>

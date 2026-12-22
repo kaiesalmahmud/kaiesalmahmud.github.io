@@ -21,7 +21,7 @@ redirect_from:
 <section id="{{ g.group | slugify }}"{% unless forloop.first %} class="block"{% endunless %}>
   <h2>{{ g.group }}</h2>
   {% if g.cards %}
-  <ul class="cards">{% for p in g.items %}{% include card.html p=p %}{% endfor %}</ul>
+  <ul class="cards{% if g.cards == "two" %} two{% endif %}">{% for p in g.items %}{% include card.html p=p %}{% endfor %}</ul>
   {% else %}
   <ul class="rows">
     {% for p in g.items %}

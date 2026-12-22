@@ -9,11 +9,11 @@
   type: conference
   selected: true
 
-- title: "Unlocking Forest Vital Signs: High Spatiotemporal VOD Mapping at Large Scales Fusing GNSS-T and LiDAR Data"
-  authors: "A. Ghosh et al."
-  venue: "IEEE International Geoscience and Remote Sensing Symposium (IGARSS), Washington, DC, 2026"
+- title: "Unlocking Forest Vital Signs: High Spatiotemporal VOD Mapping at Large Scales Fusing GNSS-T and LiDAR Data at the Fifth IEEE GRSS Student Grand Challenge Work"
+  authors: "A. Ghosh, M. E. Hoque, K. Al Mahmud, J. Halder, S. B. Baray, T. Anjum, M. Kurum"
+  venue: "IEEE International Geoscience and Remote Sensing Symposium (IGARSS), Washington, DC, 2026, pp. 1109–1113"
   links:
-    - { label: "IEEE Xplore", url: "https://ieeexplore.ieee.org/abstract/document/11730992" }
+    - { label: "DOI", url: "https://doi.org/10.1109/IGARSS60577.2026.11730992" }
   year: 2026
   type: conference
 
@@ -28,7 +28,7 @@
 
 - title: "Microwave Radiometry in the Unprotected S-Band: Development of an Adaptive Radiometer and Digital Twin Integration"
   authors: "K. Al Mahmud, M. Kurum, M. M. Farhad, A. M. Alam, A. C. Gurbuz"
-  venue: "IEEE International Geoscience and Remote Sensing Symposium (IGARSS), Brisbane, Australia, 2025, pp. 2500-2504"
+  venue: "IEEE International Geoscience and Remote Sensing Symposium (IGARSS), Brisbane, Australia, 2025, pp. 2500–2504"
   links:
     - { label: "IEEE Xplore", url: "https://ieeexplore.ieee.org/abstract/document/11243346" }
   year: 2025
@@ -37,7 +37,7 @@
 
 - title: "Adaptive Semi-Supervised Federated Learning with Selective Knowledge Distillation"
   authors: "S. F. Ahmed, K. Al Mahmud, M. S. Islam, L. Jamal"
-  venue: "IEEE International Conference on Big Data (BigData), Macau, 2025, pp. 3345-3354"
+  venue: "IEEE International Conference on Big Data (BigData), Macau, 2025, pp. 3345–3354"
   links:
     - { label: "DOI", url: "https://doi.org/10.1109/BigData66926.2025.11400749" }
     - { label: "Code", url: "https://github.com/kaiesalmahmud/SKD-FL" }

@@ -44,6 +44,9 @@
   text: >-
     My undergraduate thesis: selective knowledge distillation that keeps
     learning with 40% of nodes poisoned. Published at IEEE BigData 2025.
+  photo: skd-accuracy
+  focus: chart
+  alt: Line chart of test accuracy over 20 rounds. The curve without selection falls, and the curves with selection stay higher.
   links:
     - { label: "Federated learning", url: /projects/federated-learning/ }
 

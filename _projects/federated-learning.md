@@ -36,5 +36,4 @@ average accuracy brought it back to about 80%.
 
 {% include figure.html name="skd-results" alt="Two line charts of test accuracy over 20 rounds for non-poisoned and poisoned clients. The curve without selection stays lowest in both." caption="Test accuracy with 4 of 10 clients poisoned, on the balanced handwritten letters data. The blue curve is the baseline without selection, and the others are our selection rules." %}
 
-My teammate Syeda Faiza Ahmed wrote the paper, which was published at IEEE
-BigData 2025.
+The paper was published at IEEE BigData 2025.

@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Turn the photos in _images/ into the sizes the site serves.
 
-Put a photo in _images/ (for example _images/rf-front-end.jpg), then run
+Put a photo in _images/ (for example _images/radiometer-field.jpg), then run
 
     python tools/images.py
 
 It writes WebP copies to assets/images/, removes location and camera data from
 the original, and records the sizes in _data/images.json. Pages then refer to
-the photo by its name: {% include img.html name="rf-front-end" alt="..." %}
+the photo by its name: {% include img.html name="radiometer-field" alt="..." %}
 
 Needs Pillow:  pip install pillow      (iPhone .heic photos also: pip install pillow-heif)
 """

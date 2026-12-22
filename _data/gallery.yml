@@ -60,12 +60,6 @@
   photo: radiometer-at-aerpaw
   alt: "The radiometer on a tripod with a base station tower behind it"
 
-- title: "The RF front end"
-  caption: "The switch, isolator, filter and amplifier on their aluminum plate."
-  category: Lab
-  photo: rf-front-end
-  alt: "RF components joined by gold connectors on an aluminum plate"
-
 - title: "First campaign at AERPAW"
   caption: "The radiometer on its tripod, close to a base station tower."
   date: "Apr 2026"
@@ -113,8 +107,8 @@
   photo: hexacopter-assembly
   alt: "The hexacopter frame on a lab floor with its propellers folded"
 
-- title: "The full stack out of its box"
-  caption: "The control and power layer is on top, with the battery beside it."
+- title: "Outdoor temperature stability test"
+  caption: "The radiometer out of its box, with the battery beside it."
   date: "2026"
   category: Lab
   project: sband-radiometer

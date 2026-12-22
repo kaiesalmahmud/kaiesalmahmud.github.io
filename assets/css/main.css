@@ -147,6 +147,7 @@ figcaption{font-size:.9375rem;line-height:1.45;margin-top:.65rem}
 .cards .links{grid-area:resources}
 /* Extend the title link over the photo while preserving the image description. */
 .card-link::before{content:"";position:absolute;grid-area:photo;inset:0}
+.card-link:focus-visible{outline:none}
 .card-link:focus-visible::before{outline:3px solid var(--blue);outline-offset:3px}
 .cards img.studio{border:1px solid var(--line);object-position:0 0}
 .cards .links,.rows .links{padding-top:.45rem;font-size:1rem}

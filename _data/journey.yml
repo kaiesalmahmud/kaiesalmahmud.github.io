@@ -99,7 +99,8 @@
     Releasing the ground-truth dataset, flying the radiometer, and teaching it
     to detect interference and retune while it measures. PhD expected
     December 2027.
-  photo: hexacopter-preflight
-  alt: Kaies Al Mahmud kneeling behind the hexacopter on its landing pad
+  photo: hexacopter-portrait
+  focus: low
+  alt: Kaies Al Mahmud standing beside the hexacopter on its landing pad, next to a corn field
   links:
     - { label: "Research plan", url: /research/ }

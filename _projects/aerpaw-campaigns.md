@@ -1,9 +1,10 @@
 ---
 title: Controlled 5G interference experiments at AERPAW
 key: aerpaw-campaigns
-image: radiometer-tower
-image_alt: "The radiometer on a tripod, pointing its blue horn antenna across a field, with a base station tower behind it"
-image_caption: "The radiometer in a field at the AERPAW testbed, with a base station tower on the left."
+image: radiometer-at-aerpaw
+focus: mid
+image_alt: "The radiometer on a tripod in a field, with a white building and a tall base station tower behind it"
+image_caption: "The radiometer next to a base station tower at the AERPAW testbed, April 2026."
 summary: Field campaigns where known 5G waveforms are transmitted near the radiometer, so every recording comes with ground truth.
 period: 2026 to present
 where: AERPAW testbed, NC State University, Raleigh, NC

@@ -1,9 +1,10 @@
 ---
 title: An S-band radiometer built on a software-defined radio
 key: sband-radiometer
-image: radiometer-side
-image_alt: "The radiometer seen from the side on its tripod, with farm buildings behind it"
-image_caption: "The instrument at a receiver site during the October 2026 campaign."
+image: rf-layer
+cover_class: small
+image_alt: "The RF layer seen from above in its metal frame, with labels on the switch, isolator, filter and amplifier"
+image_caption: "The RF layer, with the four-way switch, the isolator (ISO), the bandpass filter (FLT) and the low-noise amplifier (AMP)."
 summary: I designed, built and calibrated a microwave radiometer that records raw I/Q, so interference can be studied in the same data as the measurement.
 period: 2024 to present
 where: IMPRESS Lab, University of Georgia
@@ -59,7 +60,7 @@ integrated it with the radio and the control computers.
 - The three layers hold the RF parts, the radio, and control and power. They
   fit in a stationary box or on a frame under a drone.
 
-{% include figure.html name="rf-front-end" alt="The aluminum RF plate with a black cylindrical switch, an isolator, a filter and an amplifier joined by gold connectors" caption="The RF front end on its aluminum plate. The black cylinder is the four-way switch." class="narrow" %}
+{% include figure.html name="radiometer-side" alt="The closed instrument box on its tripod, with farm buildings behind it" caption="The instrument in its box at a receiver site in October 2026." class="narrow" %}
 
 {% include figure.html name="radiometer-schematic" alt="Block diagram of the radiometer. The antenna, an ambient load and an active cold source feed a four-way switch, then an isolator, a bandpass filter and an amplifier on a temperature-controlled plate, then a software-defined radio and the control computers." caption="The receiver and its digital backend. The reference sources share the signal path of the antenna." %}
 

@@ -12,7 +12,7 @@ layout: default
     <p class="lead">{{ page.summary }}</p>
   </header>
   {% if page.image and page.hide_cover != true %}
-  <figure class="cover">
+  <figure class="cover{% if page.cover_class %} {{ page.cover_class }}{% endif %}">
     {% include img.html name=page.image alt=page.image_alt class=page.focus sizes="(min-width: 80rem) 76rem, 92vw" eager=true %}
     {% if page.image_caption %}<figcaption>{{ page.image_caption }}</figcaption>{% endif %}
   </figure>
@@ -33,7 +33,7 @@ layout: default
   </div>
   {% if media.size > 0 %}
   <section class="block">
-    <h2>{% if media.size == 1 %}Photo{% else %}Photos and video{% endif %}</h2>
+    <h2>{% assign clips = media | where_exp: "m", "m.youtube" %}{% if media.size == clips.size %}Video{% elsif clips.size > 0 %}Photos and video{% else %}Photos{% endif %}</h2>
     <div class="tiles">{% for m in media %}{% include tile.html m=m %}{% endfor %}</div>
   </section>
   {% include lightbox.html %}

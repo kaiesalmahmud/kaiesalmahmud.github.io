@@ -10,6 +10,36 @@
 #   alt       description of the photo for screen readers
 #   youtube   video ID; "photo" is then the still that people click
 
+- title: "Recording under the tent"
+  caption: "The radiometer on the left is recording while I run the experiment."
+  date: "Oct 2026"
+  category: Field campaigns
+  project: aerpaw-campaigns
+  photo: recording-under-tent
+  alt: "A person working on a laptop at a table under a red tent, with the radiometer beside them"
+
+- title: "A receiver site by the corn field"
+  date: "Oct 2026"
+  category: Field campaigns
+  project: aerpaw-campaigns
+  photo: receiver-site-cornfield
+  focus: low
+  alt: "The radiometer on a tripod and a table with computers in front of a corn field"
+
+- title: "Beside the hexacopter"
+  date: "Oct 2026"
+  category: Field campaigns
+  photo: hexacopter-portrait
+  focus: low
+  alt: "Kaies Al Mahmud standing beside the hexacopter on its landing pad"
+
+- title: "Getting the hexacopter ready"
+  date: "Oct 2026"
+  category: Field campaigns
+  project: hexacopter
+  photo: hexacopter-table
+  alt: "A person next to the hexacopter, which stands on a white table, with a base station tower behind it"
+
 - title: "Next to a base station tower"
   caption: "The hexacopter before its automated test flight."
   date: "Oct 2026"
@@ -23,6 +53,12 @@
   category: Field campaigns
   photo: radiometer-tower
   alt: "The radiometer on a tripod with its horn antenna pointing across a field"
+
+- title: "The radiometer by the tower"
+  date: "Apr 2026"
+  category: Field campaigns
+  photo: radiometer-at-aerpaw
+  alt: "The radiometer on a tripod with a base station tower behind it"
 
 - title: "The RF front end"
   caption: "The switch, isolator, filter and amplifier on their aluminum plate."
@@ -92,9 +128,29 @@
   photo: radiometer-parts-on-bench
   alt: "A horn antenna, RF parts, power boards, a battery, a radio board and a small computer laid out and wired together on a workbench"
 
+- title: "Driving the rover"
+  category: Field campaigns
+  photo: husky-operator
+  alt: "An operator with a remote controller standing beside the rover among pine trees"
+
+- title: "Under the canopy"
+  caption: "The rover and its operator among the trees."
+  category: Field campaigns
+  project: forest-vital-signs
+  photo: husky-under-canopy
+  focus: low
+  alt: "The rover and its operator, small among tall trees"
+
+- title: "Two fixed receivers with solar power"
+  category: Field campaigns
+  project: forest-vital-signs
+  photo: forest-receivers
+  alt: "A person standing behind two antenna tripods and two solar panels in a pine forest"
+
 - title: "The rover next to a fixed receiver"
   caption: "Two antennas on a tripod stay in place while the rover moves under the canopy."
   category: Field campaigns
+  project: forest-vital-signs
   photo: rover-and-receivers
   alt: "Two round antennas on a tripod and a yellow and black rover in a green forest"
 
@@ -162,6 +218,22 @@
   youtube: 5p8IhXp8O3w
   photo: video-husky-day-3
   alt: "People setting up equipment in the forest"
+
+- title: "License plate reading test"
+  date: "2023"
+  category: Earlier work
+  project: smart-parking
+  youtube: 5AM7WabtyKE
+  photo: video-plate-reading
+  alt: "A car at a gate with a box drawn around its license plate"
+
+- title: "Parking space occupancy test"
+  date: "2023"
+  category: Earlier work
+  project: smart-parking
+  youtube: XbYh6Wb8F_w
+  photo: parking-occupancy
+  alt: "A garage camera view with occupied slots in red and vacant slots in green"
 
 - title: "Demonstrating the firefighting rover"
   caption: "At the ICT Ministry of Bangladesh."

@@ -2,9 +2,15 @@
 layout: default
 ---
 <div class="wrap page">
-  <header class="page-head">
-    <h1>{{ page.title }}</h1>
-    {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
+  <header class="page-head{% if page.photo %} with-photo{% endif %}">
+    <div>
+      <h1>{{ page.title }}</h1>
+      {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
+    </div>
+    {% if page.photo %}<figure>
+      {% include img.html name=page.photo alt=page.photo_alt sizes="(min-width: 80rem) 32rem, (min-width: 48rem) 42vw, 92vw" eager=true %}
+      <figcaption>{{ page.photo_caption }}</figcaption>
+    </figure>{% endif %}
   </header>
   {{ content }}
 </div>

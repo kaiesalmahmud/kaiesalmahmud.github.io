@@ -36,6 +36,8 @@
     GIS and Remote Sensing Lab at Gazipur. There I worked on a banana leaf
     disease model and mapped cropping intensity across 544 sub-districts from
     20 years of MODIS data.
+  photo: ndvi-map.jpg
+  alt: Satellite vegetation map of Bangladesh
   links:
     - { label: "Banana leaf diseases", url: /projects/banana-leaf-disease/ }
     - { label: "Cropping intensity", url: /projects/cropping-intensity/ }

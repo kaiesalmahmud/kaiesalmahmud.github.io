@@ -43,6 +43,9 @@ figcaption{font-size:.9375rem;line-height:1.45;margin-top:.65rem}
 .site-header nav a{padding:.35rem 0;color:var(--ink);text-decoration:none}
 .site-header nav a:hover,.site-header nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.4em;text-decoration-color:var(--blue)}
 
+.jump{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;margin:-.75rem 0 clamp(2rem,4vw,3rem)}
+.jump a{padding:.25rem 0}
+[id]{scroll-margin-top:4.5rem}
 .actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:0}
 .button{display:inline-block;padding:.7rem 1.3rem;border:1.5px solid var(--ink);border-radius:4px;color:var(--ink);font-weight:600;text-decoration:none}
 .button:hover{background:var(--tint)}
@@ -56,6 +59,7 @@ figcaption{font-size:.9375rem;line-height:1.45;margin-top:.65rem}
 .hero-text h1{margin-bottom:1.4rem;font-size:clamp(2.1rem,3.3vw,2.95rem);text-wrap:wrap}
 .hero-text p{font-size:1.1875rem;line-height:1.5}
 .hero-text .status{color:var(--muted);font-size:1.0625rem;margin-bottom:1.75rem}
+.hero-text .links{margin-top:1.25rem;font-size:1.0625rem}
 .hero-photo img{background:var(--tint)}
 .hero-photo img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 18%}
 .hero-photo figcaption{padding-inline:var(--gutter)}
@@ -180,7 +184,9 @@ img.high{object-position:50% 38%!important}
 @media (max-width:42rem){
   .cards{grid-template-columns:minmax(0,1fr);gap:2.25rem}
   body{font-size:1rem}
-  .site-header .wrap{padding-block:.9rem}
+  /* The menu row stays at the top while the name scrolls away. */
+  .site-header{position:sticky;top:-2.9rem;z-index:2;background:#fff;border-bottom:1px solid var(--line)}
+  .site-header .wrap{padding-block:.9rem .35rem}
   .site-header nav{width:100%;justify-content:space-between;gap:.5rem}
   .site-header nav a{font-size:.9375rem}
   .hero-text p{font-size:1.0625rem}

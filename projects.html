@@ -16,8 +16,9 @@ redirect_from:
   - /projects/smart-parking/
   - /projects/text-to-sql/
 ---
+<nav class="jump" aria-label="Kinds of projects">{% for g in site.data.projects %}<a href="#{{ g.group | slugify }}">{{ g.group }}</a>{% endfor %}</nav>
 {% for g in site.data.projects %}
-<section{% unless forloop.first %} class="block"{% endunless %}>
+<section id="{{ g.group | slugify }}"{% unless forloop.first %} class="block"{% endunless %}>
   <h2>{{ g.group }}</h2>
   {% if g.cards %}
   <ul class="cards">{% for p in g.items %}{% include card.html p=p %}{% endfor %}</ul>

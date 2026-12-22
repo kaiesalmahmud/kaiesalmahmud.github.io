@@ -7,6 +7,7 @@ layout: default
     <p>I’m Kaies Al Mahmud, a PhD candidate in Electrical and Computer Engineering at the University of Georgia.</p>
     {% if site.status and site.status != "" %}<p class="status">{{ site.status }}</p>{% endif %}
     <p class="actions"><a class="button primary" href="{{ '/cv/' | relative_url }}">View CV</a><a class="button" href="mailto:{{ site.email }}">Email me</a></p>
+    <p class="links"><a href="{{ site.scholar }}">Google Scholar</a><a href="{{ site.linkedin }}">LinkedIn</a><a href="{{ site.github }}">GitHub</a></p>
   </div>
   <figure class="hero-photo">
     {% include img.html name="hexacopter-preflight" alt="Kaies Al Mahmud kneeling in a green field behind a large black hexacopter on a white landing pad" sizes="(min-width: 105rem) 41rem, (min-width: 60rem) 54vw, (min-width: 40rem) 45vw, 100vw" eager=true %}

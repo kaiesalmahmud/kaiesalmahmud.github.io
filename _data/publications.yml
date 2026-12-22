@@ -40,6 +40,7 @@
   venue: "IEEE International Conference on Big Data (BigData), Macau, 2025, pp. 3345-3354"
   links:
     - { label: "DOI", url: "https://doi.org/10.1109/BigData66926.2025.11400749" }
+    - { label: "Code", url: "https://github.com/kaiesalmahmud/SKD-FL" }
   year: 2025
   type: conference
   selected: true

@@ -50,19 +50,6 @@
   photo: radiometer-tower
   alt: "The radiometer on a tripod with its horn antenna pointing across a field"
 
-- title: "The radiometer by the tower"
-  date: "Apr 2026"
-  category: Field campaigns
-  photo: radiometer-at-aerpaw
-  alt: "The radiometer on a tripod with a base station tower behind it"
-
-- title: "First campaign at AERPAW"
-  caption: "The radiometer on its tripod, close to a base station tower."
-  date: "Apr 2026"
-  category: Field campaigns
-  photo: aerpaw-first-campaign
-  alt: "The radiometer on a tripod in front of a trailer and a base station tower"
-
 - title: "The radiometer in the field"
   caption: "The horn points up on top of the instrument box, during our second campaign at AERPAW."
   date: "Oct 2026"
@@ -91,11 +78,25 @@
   photo: video-hexacopter-flight
   alt: "The hexacopter in the air against a blue sky"
 
-- title: "Frame assembled, arms folded"
-  date: "Dec 2024"
-  category: Lab
-  photo: hexacopter-assembly
-  alt: "The hexacopter frame on a lab floor with its propellers folded"
+- title: "IEEE VTC2026-Fall in Boston"
+  caption: "With the student travel award from the IEEE Vehicular Technology Society and the National Science Foundation."
+  date: "Sep 2026"
+  category: Training and conferences
+  photo: vtc-2026
+  alt: "Kaies Al Mahmud holding an award certificate in front of an IEEE VTS backdrop"
+
+- title: "The radiometer by the tower"
+  date: "Apr 2026"
+  category: Field campaigns
+  photo: radiometer-at-aerpaw
+  alt: "The radiometer on a tripod with a base station tower behind it"
+
+- title: "First campaign at AERPAW"
+  caption: "The radiometer on its tripod, close to a base station tower."
+  date: "Apr 2026"
+  category: Field campaigns
+  photo: aerpaw-first-campaign
+  alt: "The radiometer on a tripod in front of a trailer and a base station tower"
 
 - title: "Outdoor temperature stability test"
   caption: "The radiometer out of its box, with the battery beside it."
@@ -103,13 +104,6 @@
   category: Lab
   photo: radiometer-stack
   alt: "A stack of black carbon-fiber layers covered with circuit boards and wiring, next to a battery"
-
-- title: "The parts on the bench"
-  caption: "An early bench setup, from the horn antenna at the bottom to the radio and computers at the top."
-  date: "Jan 2025"
-  category: Lab
-  photo: radiometer-parts-on-bench
-  alt: "A horn antenna, RF parts, power boards, a battery, a radio board and a small computer laid out and wired together on a workbench"
 
 - title: "Driving the rover"
   category: Field campaigns
@@ -142,12 +136,25 @@
   photo: husky-rover-payload
   alt: "A rover carrying antennas and sensors on a forest road, with its operator behind it"
 
-- title: "IEEE VTC2026-Fall in Boston"
-  caption: "With the student travel award from the IEEE Vehicular Technology Society and the National Science Foundation."
-  date: "Sep 2026"
+- title: Husky rover at Whitehall Forest, day 2
+  category: Field campaigns
+  youtube: ZpvYhlmsSh0
+  photo: video-husky-day-2
+  alt: "People working on the rover"
+
+- title: Husky rover at Whitehall Forest, day 3
+  category: Field campaigns
+  youtube: 5p8IhXp8O3w
+  photo: video-husky-day-3
+  alt: "People setting up equipment in the forest"
+
+- title: "Third place in the Data Mule Challenge"
+  caption: "Announcement graphic by AERPAW."
+  date: "2025"
   category: Training and conferences
-  photo: vtc-2026
-  alt: "Kaies Al Mahmud holding an award certificate in front of an IEEE VTS backdrop"
+  photo: data-mule-third-place
+  focus: low
+  alt: "AERPAW graphic that says third place winner, IMPRESS at UGA, University of Georgia"
 
 - title: "CyberPowder training"
   caption: "The 2025 group at the University of Utah."
@@ -161,6 +168,7 @@
   date: "May 2025"
   category: Training and conferences
   photo: aerpaw-workshop-poster
+  focus: top
   alt: "Kaies Al Mahmud next to a research poster about microwave radiometry in the S-band"
 
 - title: "AERPAW Community Workshop"
@@ -169,30 +177,24 @@
   photo: aerpaw-workshop-group
   alt: "A large group of workshop participants in front of a radio tower"
 
-- title: "Third place in the Data Mule Challenge"
-  caption: "Announcement graphic by AERPAW."
-  date: "2025"
-  category: Training and conferences
-  photo: data-mule-third-place
-  alt: "AERPAW graphic that says third place winner, IMPRESS at UGA, University of Georgia"
-
 - title: Setting up the S-band radiometer V1 on a tripod
   category: Lab
   youtube: hn5QLt3ftXQ
   photo: video-tripod-setup
   alt: "A person in gloves fitting the radiometer box on a table"
 
-- title: Husky rover at Whitehall Forest, day 2
-  category: Field campaigns
-  youtube: ZpvYhlmsSh0
-  photo: video-husky-day-2
-  alt: "People working on the rover"
+- title: "The parts on the bench"
+  caption: "An early bench setup, from the horn antenna at the bottom to the radio and computers at the top."
+  date: "Jan 2025"
+  category: Lab
+  photo: radiometer-parts-on-bench
+  alt: "A horn antenna, RF parts, power boards, a battery, a radio board and a small computer laid out and wired together on a workbench"
 
-- title: Husky rover at Whitehall Forest, day 3
-  category: Field campaigns
-  youtube: 5p8IhXp8O3w
-  photo: video-husky-day-3
-  alt: "People setting up equipment in the forest"
+- title: "Frame assembled, arms folded"
+  date: "Dec 2024"
+  category: Lab
+  photo: hexacopter-assembly
+  alt: "The hexacopter frame on a lab floor with its propellers folded"
 
 - title: "License plate reading test"
   date: "2023"

@@ -4,9 +4,10 @@
 #   text    one or two sentences (required)
 #   photo   name of a photo in _images/, without .jpg. Groups with "cards: true"
 #           show photos, the other groups are plain lists.
+#   alt     describes the photo for screen readers
 #   focus   optional: moves the crop (top, high, mid, lower or low)
 #   links   what is published or public: papers, code, videos
-#   home    true: also shown on the home page
+#   home    true: also shown on the home page (needs a photo)
 
 - group: Instruments and field experiments
   cards: true
@@ -14,6 +15,7 @@
     - title: S-band radiometer
       text: A microwave radiometer on a software-defined radio. I designed, built and calibrated it, and it records the raw signal so interference can be studied.
       photo: rf-layer
+      alt: The RF layer from above, with labels on the switch, isolator, filter and amplifier
       home: true
       links:
         - { label: "VTC 2026 paper", url: "https://doi.org/10.1109/VTC2026-Fall68024.2026.11758259" }
@@ -21,6 +23,7 @@
     - title: 5G interference experiments
       text: Two field campaigns at the AERPAW testbed, which I led. We transmit known waveforms near the radiometer, so every recording has ground truth.
       photo: radiometer-at-aerpaw
+      alt: The radiometer on a tripod near a base station tower
       focus: mid
       home: true
       links:
@@ -28,6 +31,7 @@
     - title: Hexacopter for the radiometer
       text: I assembled the aircraft and designed its carbon-fiber mount. It has flown with a 10 lb dummy payload, and flights with the radiometer are next.
       photo: hexacopter-tower
+      alt: The hexacopter on a round white landing pad below a base station tower
       focus: low
       home: true
       links:
@@ -35,6 +39,7 @@
     - title: Forest Vital Signs
       text: Mapping how much a forest canopy weakens microwave signals, with GNSS receivers and LiDAR. I operate the rover and helped design its payload. The team won the 2025 IEEE GRSS Student Grand Challenge.
       photo: husky-operator
+      alt: Kaies Al Mahmud with a remote controller beside the rover among pine trees
       focus: lower
       links:
         - { label: "IGARSS 2026 paper", url: "https://ieeexplore.ieee.org/abstract/document/11730992" }
@@ -42,11 +47,13 @@
     - title: Autonomous Data Mule Challenge
       text: A drone that decides where to fly and which base station to download from. I led our team, and we tied for third place.
       photo: aerpaw-workshop-group
+      alt: Workshop participants in front of a radio tower
       links:
         - { label: "Dataset paper", url: "https://doi.org/10.1109/IEEEDATA.2026.3685296" }
     - title: Firefighting rover
       text: A phone-controlled rover that triggers an extinguisher remotely, built by a team of five in Dhaka. I built the Raspberry Pi control, the frame and the packaging.
       photo: firefighting-rover-demo
+      alt: The red tracked rover on the floor with people standing around it
 
 - group: Machine learning
   items:

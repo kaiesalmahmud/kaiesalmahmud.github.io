@@ -17,8 +17,7 @@ layout: default
 
 <section class="wrap block">
   <h2>Selected work</h2>
-  {% assign work = site.data.projects.first.items | where: "home", true %}
-  <ul class="cards">{% for p in work %}{% include card.html p=p %}{% endfor %}</ul>
+  <ul class="cards">{% for g in site.data.projects %}{% for p in g.items %}{% if p.home %}{% include card.html p=p %}{% endif %}{% endfor %}{% endfor %}</ul>
   <p class="more"><a href="{{ '/projects/' | relative_url }}">All projects</a></p>
 </section>
 

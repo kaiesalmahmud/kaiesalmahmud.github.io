@@ -97,6 +97,8 @@ figcaption{font-size:.9375rem;line-height:1.45;margin-top:.65rem}
 .links{display:flex;flex-wrap:wrap;gap:.15rem 1.25rem;margin:0}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3rem clamp(1.5rem,3vw,2.5rem)}
 .cards img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 62%;background:var(--tint)}
+.cards li{display:flex;flex-direction:column}
+.cards .links{margin-top:auto}
 .cards h3{margin:1rem 0 .4rem}
 .cards p{margin:0 0 .4rem}
 img.low{object-position:50% 85%!important}

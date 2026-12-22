@@ -28,7 +28,7 @@
 
 - title: "Microwave Radiometry in the Unprotected S-Band: Development of an Adaptive Radiometer and Digital Twin Integration"
   authors: "K. Al Mahmud, M. Kurum, M. M. Farhad, A. M. Alam, A. C. Gurbuz"
-  venue: "IEEE International Geoscience and Remote Sensing Symposium (IGARSS), Brisbane, Australia, 2025, pp. 2500-2504"
+  venue: "IEEE International Geoscience and Remote Sensing Symposium (IGARSS), Brisbane, Australia, 2025, pp. 2500–2504"
   links:
     - { label: "IEEE Xplore", url: "https://ieeexplore.ieee.org/abstract/document/11243346" }
   year: 2025
@@ -37,7 +37,7 @@
 
 - title: "Adaptive Semi-Supervised Federated Learning with Selective Knowledge Distillation"
   authors: "S. F. Ahmed, K. Al Mahmud, M. S. Islam, L. Jamal"
-  venue: "IEEE International Conference on Big Data (BigData), Macau, 2025, pp. 3345-3354"
+  venue: "IEEE International Conference on Big Data (BigData), Macau, 2025, pp. 3345–3354"
   links:
     - { label: "DOI", url: "https://doi.org/10.1109/BigData66926.2025.11400749" }
     - { label: "Code", url: "https://github.com/kaiesalmahmud/SKD-FL" }

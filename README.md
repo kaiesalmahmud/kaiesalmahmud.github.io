@@ -26,7 +26,7 @@ is nothing to install for text changes.
 ## Add or replace a photo
 
 1. Put the photo in `_images/` with a short name, for example
-   `_images/rf-front-end.jpg`. To replace a photo, keep its name.
+   `_images/radiometer-field.jpg`. To replace a photo, keep its name.
 2. Run the script. It makes the sizes that phones and laptops need, and it
    removes the location and camera data.
 
@@ -36,12 +36,12 @@ is nothing to install for text changes.
    ```
 
 3. Use the photo by its name, without `.jpg`:
-   - in the gallery: `photo: rf-front-end` in `_data/gallery.yml`. Add
+   - in the gallery: `photo: radiometer-field` in `_data/gallery.yml`. Add
      `project:` with the `key` of a project to also show it on that page.
-   - as the main photo of a project: `image: rf-front-end` and `image_alt:` at
+   - as the main photo of a project: `image: radiometer-field` and `image_alt:` at
      the top of the project file.
    - inside a page:
-     `{% include figure.html name="rf-front-end" alt="What it shows" caption="A caption." %}`
+     `{% include figure.html name="radiometer-field" alt="What it shows" caption="A caption." %}`
 4. Commit everything, including `assets/images/` and `_data/images.json`.
 
 `assets/share.jpg` is the picture that shows when someone shares a link to

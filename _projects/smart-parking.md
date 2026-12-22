@@ -33,6 +33,8 @@ steps. One model finds the plate in the frame. A second model reads the
 Bengali characters on the cropped plate. The result is checked against the
 expected plate format before it is sent to the server.
 
+{% include figure.html name="video-plate-reading" alt="A car at a gate with a box drawn around its license plate and the reading printed below it" caption="The plate reading test, April 2023. The red box marks the plate that was found, and the reading is printed below it. Both are blurred here." %}
+
 ## The rest of the job
 
 I also set up the GPU machines, the CCTV cameras and the network, wrote the

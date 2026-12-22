@@ -191,6 +191,10 @@ img.high{object-position:50% 38%!important}
   .site-header nav a{font-size:.9375rem}
   .hero-text p{font-size:1.0625rem}
   .hero-text .status{font-size:1rem}
+  .lead{font-size:1.0625rem;margin-top:.75rem}
+  .page-head{margin-bottom:1.75rem}
+  .cards p,.rows p,.links,.jump{font-size:.9688rem}
+  .cards h3,.rows h3{font-size:1.125rem}
   .about .wrap{grid-template-columns:minmax(0,1fr)}
   .about img{width:8rem}
   .dated li{grid-template-columns:5.5rem 1fr}

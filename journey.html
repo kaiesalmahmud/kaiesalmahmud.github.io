@@ -10,10 +10,9 @@ lead: I build sensing systems end to end, from the sensor to real data to machin
     <div>
       <h2>{{ s.title }}</h2>
       <p>{{ s.text }}</p>
-      {% if s.links %}<p class="links">{% for l in s.links %}<a href="{{ l.url | relative_url }}">{{ l.label }}</a>{% endfor %}</p>{% endif %}
     </div>
     {% if s.photo %}{% include img.html name=s.photo alt=s.alt sizes="(min-width: 60rem) 26rem, 92vw" class=s.focus %}{% endif %}
   </li>
   {% endfor %}
 </ol>
-<p class="more"><a href="{{ '/gallery/' | relative_url }}">More photos and videos</a></p>
+<p class="more"><a href="{{ '/projects/' | relative_url }}">Projects</a> and <a href="{{ '/gallery/' | relative_url }}">more photos and videos</a></p>

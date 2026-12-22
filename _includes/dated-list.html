@@ -1,5 +1,5 @@
 <ul class="dated">
   {%- for a in include.items limit: include.limit %}
-  <li><span class="when">{{ a.when }}</span><span>{% if a.link %}<a href="{{ a.link | relative_url }}">{{ a.text }}</a>{% else %}{{ a.text }}{% endif %}</span></li>
+  <li><span class="when">{{ a.when }}</span><span>{{ a.text }}</span></li>
   {%- endfor %}
 </ul>

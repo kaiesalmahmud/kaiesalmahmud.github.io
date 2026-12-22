@@ -1,9 +1,0 @@
-# Shown on the Projects page.
-- title: Drone Builder
-  url: https://kaiesalmahmud.github.io/drone-builder/
-  code: https://github.com/kaiesalmahmud/drone-builder
-  text: Build a drone in 3D, practice the wiring and setup, and try a first simulated flight in the browser.
-- title: Radiometry Studio
-  url: https://kaiesalmahmud.github.io/radiometry-studio/
-  code: https://github.com/kaiesalmahmud/radiometry-studio
-  text: An interactive course on microwave radiometry with a virtual S-band laboratory.

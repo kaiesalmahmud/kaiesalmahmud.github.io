@@ -31,14 +31,7 @@ cv_pdf: "/assets/pdf/Kaies_Al_Mahmud_CV.pdf"
 # Browser tab and search result title of the home page.
 home_title: "Kaies Al Mahmud | Microwave radiometry and RF systems"
 
-collections:
-  projects:
-    output: true
-    permalink: /projects/:name/
-
 defaults:
-  - scope: { path: "", type: "projects" }
-    values: { layout: "project" }
   - scope: { path: "assets/pdf" }
     values: { sitemap: false }
   - scope: { path: "" }
@@ -46,6 +39,7 @@ defaults:
 
 plugins:
   - jekyll-sitemap
+  - jekyll-redirect-from
 
 exclude:
   - README.md

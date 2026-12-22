@@ -10,10 +10,9 @@ is nothing to install for text changes.
 |---|---|
 | Name, email, profile links, "PhD expected ... open to ..." line | `_config.yml` |
 | Home page | `index.html` |
-| News | `_data/news.yml` (the home page shows the first five) |
+| News | `_data/news.yml` (the home page shows the first four) |
 | Research page | `research.html` |
-| A project page | one file per project in `_projects/` |
-| Side projects | `_data/side_projects.yml` |
+| Projects page | `_data/projects.yml` (`home: true` also shows a project on the home page) |
 | Publications | `_data/publications.yml` (`selected: true` also shows it on the home page) |
 | Talks, training, awards, service | `_data/activities.yml` |
 | Journey page | `_data/journey.yml` |
@@ -36,12 +35,10 @@ is nothing to install for text changes.
    ```
 
 3. Use the photo by its name, without `.jpg`:
-   - in the gallery: `photo: radiometer-field` in `_data/gallery.yml`. Add
-     `project:` with the `key` of a project to also show it on that page.
-   - as the main photo of a project: `image: radiometer-field` and `image_alt:` at
-     the top of the project file.
+   - in the gallery: `photo: radiometer-field` in `_data/gallery.yml`
+   - for a project: `photo: radiometer-field` in `_data/projects.yml`
    - inside a page:
-     `{% include figure.html name="radiometer-field" alt="What it shows" caption="A caption." %}`
+     `{% include img.html name="radiometer-field" alt="What it shows" %}`
 4. Commit everything, including `assets/images/` and `_data/images.json`.
 
 `assets/share.jpg` is the picture that shows when someone shares a link to
@@ -55,10 +52,11 @@ from the video.
 
 ## Add a project
 
-Copy a file in `_projects/`, rename it, and edit the fields at the top.
-`group` is `phd` or `earlier`, and `order` sets the position in the list.
-A `phd` project needs an `image`. `cover_class: small` is for photos under
-1200 pixels wide, and `focus` (`top`, `high`, `mid`, `lower` or `low`) moves the crop.
+Add an entry to `_data/projects.yml` with a title, one or two sentences and
+links to what is public, such as a paper, code or a video. The notes at the
+top of that file explain each field. The old project pages had their own
+addresses, and `redirect_from` in `projects.html` sends those to the
+Projects page.
 
 ## Preview on your own computer (optional)
 

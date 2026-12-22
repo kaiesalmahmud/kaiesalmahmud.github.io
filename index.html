@@ -16,31 +16,8 @@ layout: default
 
 <section class="wrap block">
   <h2>Selected work</h2>
-  <div class="feature">
-    <a class="feature-photo" href="{{ '/projects/sband-radiometer/' | relative_url }}" tabindex="-1" aria-hidden="true">{% include img.html name="rf-layer" alt="" sizes="(min-width: 60rem) 38rem, 92vw" %}</a>
-    <div>
-      <h3><a href="{{ '/projects/sband-radiometer/' | relative_url }}">An S-band radiometer built on a software-defined radio</a></h3>
-      <p>I designed, built and calibrated it. It keeps the full raw signal, so interference can be studied in the same data as the measurement.</p>
-      <dl class="specs">
-        <div><dt>Band</dt><dd>3.2 to 3.6 GHz, shared with other users</dd></div>
-        <div><dt>Data</dt><dd>Raw I/Q at 30 MS/s</dd></div>
-        <div><dt>Calibration</dt><dd>About 1 K agreement between two liquid nitrogen campaigns</dd></div>
-        <div><dt>Fieldwork</dt><dd>Two campaigns next to live base stations</dd></div>
-      </dl>
-    </div>
-  </div>
-  <div class="pair">
-    <article>
-      <a href="{{ '/projects/aerpaw-campaigns/' | relative_url }}" tabindex="-1" aria-hidden="true">{% include img.html name="radiometer-at-aerpaw" alt="" sizes="(min-width: 60rem) 37rem, 92vw" %}</a>
-      <h3><a href="{{ '/projects/aerpaw-campaigns/' | relative_url }}">Controlled 5G interference experiments at AERPAW</a></h3>
-      <p>I led two field campaigns where we transmit known waveforms near the radiometer. The second ran 120 experiments and recorded about 1 TB.</p>
-    </article>
-    <article>
-      <a href="{{ '/projects/hexacopter/' | relative_url }}" tabindex="-1" aria-hidden="true">{% include img.html name="hexacopter-tower" alt="" sizes="(min-width: 60rem) 37rem, 92vw" class="low" %}</a>
-      <h3><a href="{{ '/projects/hexacopter/' | relative_url }}">A hexacopter platform for the radiometer</a></h3>
-      <p>I assembled the aircraft and designed its carbon-fiber mount. It has flown with a 10 lb dummy payload, and flights with the radiometer are next.</p>
-    </article>
-  </div>
+  {% assign work = site.data.projects.first.items | where: "home", true %}
+  <ul class="cards">{% for p in work %}{% include card.html p=p %}{% endfor %}</ul>
   <p class="more"><a href="{{ '/projects/' | relative_url }}">All projects</a></p>
 </section>
 
@@ -55,7 +32,7 @@ layout: default
   </div>
   <div>
     <h2>News</h2>
-    {% include dated-list.html items=site.data.news limit=5 %}
+    {% include dated-list.html items=site.data.news limit=4 %}
   </div>
 </section>
 

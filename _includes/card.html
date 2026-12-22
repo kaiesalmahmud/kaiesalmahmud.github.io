@@ -1,0 +1,6 @@
+<li>
+  {% include img.html name=include.p.photo alt="" class=include.p.focus sizes="(min-width: 60rem) 24rem, (min-width: 42rem) 45vw, 92vw" %}
+  <h3>{{ include.p.title }}</h3>
+  <p>{{ include.p.text }}</p>
+  {% include links.html p=include.p %}
+</li>

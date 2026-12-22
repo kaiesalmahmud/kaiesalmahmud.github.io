@@ -166,6 +166,14 @@
    1600
   ]
  },
+ "linearity": {
+  "w": 780,
+  "h": 525,
+  "widths": [
+   480,
+   780
+  ]
+ },
  "math-camp": {
   "w": 640,
   "h": 480,
@@ -224,6 +232,16 @@
    480,
    960,
    1200
+  ]
+ },
+ "radiometer-schematic": {
+  "w": 1800,
+  "h": 1151,
+  "widths": [
+   480,
+   960,
+   1280,
+   1600
   ]
  },
  "radiometer-stack": {
@@ -299,6 +317,15 @@
   "widths": [
    480,
    597
+  ]
+ },
+ "thermal-stability": {
+  "w": 1079,
+  "h": 546,
+  "widths": [
+   480,
+   960,
+   1079
   ]
  },
  "video-hexacopter-flight": {

@@ -1,0 +1,39 @@
+---
+layout: default
+---
+{% assign key = page.url | split: '/' | last %}
+{% for group in site.data.projects %}
+  {% assign project = group.items | where: "key", key | first %}
+  {% if project %}{% break %}{% endif %}
+{% endfor %}
+{% assign media = site.data.gallery | where: "project", key %}
+{% assign clips = media | where_exp: "item", "item.youtube" %}
+{% assign photos = media | where_exp: "item", "item.youtube == nil" %}
+<article class="wrap page case-study">
+  <header class="page-head{% if project.photo %} with-photo{% endif %}">
+    <div>
+      <p class="breadcrumb"><a href="{{ '/projects/' | relative_url }}">Projects</a></p>
+      <h1>{{ page.title | escape }}</h1>
+      <p class="lead">{{ project.text }}</p>
+      {% include links.html p=project %}
+      {% if media.size > 0 %}
+        <p class="media-jump"><a href="#media">{% if clips.size == 0 %}View photos{% elsif photos.size == 0 %}Watch videos{% else %}View photos and video{% endif %}</a></p>
+      {% endif %}
+    </div>
+    {% if project.photo %}
+      {% include img.html name=project.photo alt=project.alt class=project.focus sizes="(min-width: 80rem) 32rem, (min-width: 48rem) 42vw, 92vw" eager=true %}
+    {% endif %}
+  </header>
+  <div class="prose">{{ content }}</div>
+  {% if media.size > 0 %}
+    <section class="block" id="media">
+      <h2>{% if clips.size == 0 %}Photos{% elsif photos.size == 0 %}Videos{% else %}Photos and video{% endif %}</h2>
+      <div class="tiles">
+        {% for m in clips %}{% include tile.html m=m %}{% endfor %}
+        {% for m in photos %}{% include tile.html m=m %}{% endfor %}
+      </div>
+    </section>
+    {% include lightbox.html %}
+  {% endif %}
+  <p class="more"><a href="{{ '/projects/' | relative_url }}">All projects</a></p>
+</article>

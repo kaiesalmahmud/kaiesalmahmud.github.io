@@ -1,23 +1,35 @@
 ---
 layout: default
 ---
-<section class="hero">
+<section class="wrap hero">
   <div class="hero-text">
-    <h1>I build microwave radiometers and study how they can share spectrum with 5G.</h1>
-    <p>I’m Kaies Al Mahmud, a PhD candidate in Electrical and Computer Engineering at the University of Georgia.</p>
+    <p class="role">PhD candidate in ECE · University of Georgia</p>
+    <h1>I build microwave radiometers to study 5G interference.</h1>
+    <p class="intro">I designed and calibrated an S-band receiver and led two field campaigns at AERPAW. In the second, we ran <strong>120 experiments across four sites.</strong></p>
     {% if site.status and site.status != "" %}<p class="status">{{ site.status }}</p>{% endif %}
     <p class="actions"><a class="button primary" href="{{ '/cv/' | relative_url }}">View CV</a><a class="button" href="mailto:{{ site.email }}">Email me</a></p>
-    <p class="links"><a href="{{ site.scholar }}">Google Scholar</a><a href="{{ site.linkedin }}">LinkedIn</a><a href="{{ site.github }}">GitHub</a></p>
+    <p class="links">
+      <a href="{{ site.scholar }}" target="_blank" rel="noopener">Google Scholar</a>
+      <a href="{{ site.orcid }}" target="_blank" rel="noopener">ORCID</a>
+      <a href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="{{ site.github }}" target="_blank" rel="noopener">GitHub</a>
+    </p>
   </div>
   <figure class="hero-photo">
-    {% include img.html name="hexacopter-preflight" alt="Kaies Al Mahmud kneeling in a green field behind a large black hexacopter on a white landing pad" sizes="(min-width: 105rem) 41rem, (min-width: 60rem) 54vw, (min-width: 40rem) 45vw, 100vw" eager=true %}
-    <figcaption>With the hexacopter I built to carry the radiometer, October 2026</figcaption>
+    {% include img.html name="radiometer-field" alt="Kaies Al Mahmud beside his tripod-mounted receiver with a blue horn antenna" sizes="(min-width: 82rem) 37.5rem, (min-width: 44rem) 46vw, 92vw" eager=true %}
+    <figcaption>With my S-band radiometer at AERPAW, October 2026</figcaption>
   </figure>
 </section>
 
 <section class="wrap block">
   <h2>Selected work</h2>
-  <ul class="cards">{% for g in site.data.projects %}{% for p in g.items %}{% if p.home %}{% include card.html p=p %}{% endif %}{% endfor %}{% endfor %}</ul>
+  <ul class="cards featured">
+    {% for g in site.data.projects %}
+      {% for p in g.items %}
+        {% if p.home %}{% include card.html p=p featured=true %}{% endif %}
+      {% endfor %}
+    {% endfor %}
+  </ul>
   <p class="more"><a href="{{ '/projects/' | relative_url }}">All projects</a></p>
 </section>
 
@@ -42,7 +54,7 @@ layout: default
     <div>
       <h2>From robotics to radiometry</h2>
       <p>I studied robotics and mechatronics in Dhaka, then worked on machine learning for satellite images and for camera systems in industry. I missed building the hardware, so I came to Georgia for a PhD that covers the whole path from sensor to data.</p>
-      <p>On the side I am building <a href="https://kaiesalmahmud.github.io/drone-builder/">Drone Builder</a> and <a href="https://kaiesalmahmud.github.io/radiometry-studio/">Radiometry Studio</a>, two free teaching tools that run in the browser.</p>
+      <p>I also build free teaching tools. In <a href="/drone-builder/" target="_blank" rel="noopener">Drone Builder</a>, you can wire a virtual drone and try your first flight.</p>
       <p class="more"><a href="{{ '/journey/' | relative_url }}">How I got here</a></p>
     </div>
   </div>

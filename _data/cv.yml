@@ -1,5 +1,4 @@
-# The CV page. Keep it in step with the PDF in assets/pdf/.
-# Publications, awards, training and service come from publications.yml and activities.yml.
+# Historical résumé text. The CV page now displays assets/pdf/Kaies_Al_Mahmud_CV.pdf.
 - section: Research interests
   text: Passive microwave radiometry and calibration, detection and mitigation of radio frequency interference, active-passive spectrum coexistence, SDR-based instrumentation, field campaigns and open datasets, and machine learning for remote sensing.
 - section: Education

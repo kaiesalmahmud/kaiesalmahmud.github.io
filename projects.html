@@ -2,19 +2,6 @@
 title: Projects
 permalink: /projects/
 lead: I build instruments and take them to the field. Before the PhD I worked on machine learning for cameras and satellite images.
-# Old addresses that now lead here.
-redirect_from:
-  - /projects/aerpaw-campaigns/
-  - /projects/banana-leaf-disease/
-  - /projects/cropping-intensity/
-  - /projects/data-mule-challenge/
-  - /projects/federated-learning/
-  - /projects/firefighting-rover/
-  - /projects/forest-vital-signs/
-  - /projects/hexacopter/
-  - /projects/sband-radiometer/
-  - /projects/smart-parking/
-  - /projects/text-to-sql/
 ---
 <nav class="jump" aria-label="Kinds of projects">{% for g in site.data.projects %}<a href="#{{ g.group | slugify }}">{{ g.group }}</a>{% endfor %}</nav>
 {% for g in site.data.projects %}
@@ -25,7 +12,10 @@ redirect_from:
   {% else %}
   <ul class="rows">
     {% for p in g.items %}
-    <li><h3>{{ p.title }}</h3><div><p>{{ p.text }}</p>{% include links.html p=p %}</div></li>
+    <li>
+      <h3><a href="{{ '/projects/' | append: p.key | append: '/' | relative_url }}">{{ p.title }}</a></h3>
+      <div><p>{{ p.text }}</p>{% include links.html p=p %}</div>
+    </li>
     {% endfor %}
   </ul>
   {% endif %}

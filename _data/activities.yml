@@ -1,5 +1,5 @@
 # Talks, training, awards and service. Newest first within each group.
-# "talks" shows on the Publications page, the rest on the CV page.
+# "talks" shows on the Publications page. Other entries are retained for reference.
 talks:
   - { when: "2026", text: "Talk on the S-band radiometer, IEEE VTC2026-Fall, Boston" }
   - { when: "2026", text: "Oral presentation on the S-band radiometer, IGARSS 2026, Washington, DC" }

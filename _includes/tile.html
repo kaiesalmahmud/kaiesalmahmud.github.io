@@ -2,7 +2,7 @@
 {%- assign size = site.data.images[m.photo].widths | last -%}
 {%- capture full %}{{ '/assets/images/' | append: m.photo | append: '-' | append: size | append: '.webp' | relative_url }}{% endcapture -%}
 <figure class="tile" data-category="{{ m.category | slugify }}">
-  <a class="tile-open" href="{% if m.youtube %}https://www.youtube.com/watch?v={{ m.youtube }}{% else %}{{ full }}{% endif %}"{% if m.youtube %} data-embed="https://www.youtube-nocookie.com/embed/{{ m.youtube }}"{% endif %} data-caption="{{ m.title | escape }}{% if m.caption %}. {{ m.caption | escape }}{% endif %}">
+  <a class="tile-open" href="{% if m.youtube %}https://www.youtube.com/watch?v={{ m.youtube }}{% else %}{{ full }}{% endif %}"{% if m.youtube %} target="_blank" rel="noopener" data-embed="https://www.youtube-nocookie.com/embed/{{ m.youtube }}"{% endif %} data-caption="{{ m.title | escape }}{% if m.caption %}. {{ m.caption | escape }}{% endif %}">
     {% include img.html name=m.photo alt=m.alt class=m.focus sizes="(min-width: 42rem) 19rem, 46vw" %}
     {%- if m.youtube %}<span class="play">Play video</span>{% endif %}
   </a>

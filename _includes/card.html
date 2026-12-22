@@ -1,6 +1,21 @@
+{% assign card_title = include.p.title %}
+{% assign card_text = include.p.text %}
+{% assign card_links = include.p.links %}
+{% if include.featured %}
+  {% assign card_title = include.p.home_title | default: card_title %}
+  {% assign card_text = include.p.home_text | default: card_text %}
+  {% assign card_links = include.p.home_links | default: card_links %}
+{% endif %}
+{% if include.p.key %}
+  {% assign destination = '/projects/' | append: include.p.key | append: '/' | relative_url %}
+{% else %}
+  {% assign destination = include.p.links.first.url %}
+{% endif %}
 <li>
-  {% include img.html name=include.p.photo alt=include.p.alt class=include.p.focus sizes="(min-width: 60rem) 24rem, (min-width: 42rem) 45vw, 92vw" %}
-  <h3>{{ include.p.title }}</h3>
-  <p>{{ include.p.text }}</p>
-  {% include links.html p=include.p %}
+  <a class="card-link" href="{{ destination | escape }}"{% unless include.p.key %} target="_blank" rel="noopener"{% endunless %} aria-label="{{ card_title | escape }}">
+    {% include img.html name=include.p.photo alt=include.p.alt class=include.p.focus sizes="(min-width: 60rem) 30vw, (min-width: 42rem) 45vw, 92vw" %}
+    <h3>{{ card_title }}</h3>
+  </a>
+  <p>{{ card_text }}</p>
+  {% include links.html p=include.p links=card_links %}
 </li>

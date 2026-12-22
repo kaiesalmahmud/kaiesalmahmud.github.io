@@ -1,34 +1,67 @@
 ---
 title: Research
 permalink: /research/
-lead: I study how microwave radiometers can keep working in spectrum that they share with 5G and other transmitters.
-photo: aerpaw-first-campaign
-photo_alt: The radiometer on a tripod in a field, with a base station tower and a low building behind it
-photo_caption: The radiometer near a base station tower at AERPAW, April 2026.
+lead: How can a radiometer measure Earth’s faint microwave emissions when a nearby 5G base station transmits in the same band?
+photo: recording-under-tent
+photo_alt: Kaies Al Mahmud at the recording computer under a red tent, with the radiometer on a tripod to his left
+photo_caption: Running a 5G interference experiment at AERPAW, October 2026.
 ---
-<section class="split-text">
-  <h2>The problem</h2>
-  <div class="prose">
-    <p>Microwave radiometers measure the faint natural emission of the Earth. Climate variables such as soil moisture and sea surface salinity are derived from these measurements. The signal is very weak, so man-made transmissions can easily contaminate it. This contamination is called radio frequency interference, or RFI.</p>
-    <p>A few narrow bands are reserved for passive sensing. Most of the spectrum is shared, and it is getting busier. To study radiometry in shared spectrum we need three things that are hard to find today: an instrument that can work outdoors next to real transmitters, real recordings where the interference is known, and a radiometer that can react to interference while it measures.</p>
+<section class="split-text" id="receiver">
+  <h2>The S-band radiometer</h2>
+  <div>
+    <div class="prose">
+      <p class="state">Completed</p>
+      <p>Scientists use microwave measurements to estimate soil moisture and sea surface salinity. Even a weak transmission can distort those measurements. I built a radiometer that records the raw signal so I can study how radio frequency interference (RFI) varies over time and across frequencies.</p>
+      <p>The receiver tunes from 3.2 to 3.6 GHz. About once a second, it cycles through two antenna ports and two calibration references. A software-defined radio records 30 million complex samples per second.</p>
+    </div>
+    {% include figure.html name="radiometer-schematic" alt="A four-way switch selects an antenna polarization, an ambient load or an active cold source. The signal passes through an isolator, bandpass filter and low-noise amplifier to a software-defined radio and control computers." caption="The receiver uses the same signal path for the antenna and both calibration references. Temperature sensors monitor the RF components." %}
+    <p class="links">
+      <a href="{{ '/projects/sband-radiometer/' | relative_url }}">How I built the radiometer</a>
+      <a href="https://ieeexplore.ieee.org/abstract/document/11758259" target="_blank" rel="noopener">VTC 2026 paper</a>
+    </p>
   </div>
 </section>
+
+<section class="split-text" id="calibration">
+  <h2>Calibration</h2>
+  <div>
+    <p class="prose">I tested the active cold reference against liquid nitrogen at five frequencies. The estimates from two independent campaigns agreed to within about <strong>1 K</strong>.</p>
+    {% capture calibration_caption %}At an internal temperature of 42 °C, the receiver’s response was nearly linear at all three frequencies shown. The red points mark the estimated temperature of the active cold source. From our <a href="https://ieeexplore.ieee.org/abstract/document/11758259" target="_blank" rel="noopener">VTC 2026 paper</a>, © 2026 IEEE.{% endcapture %}
+    {% include figure.html name="linearity" alt="Temperature versus received power at 3.3, 3.4 and 3.5 GHz. For each frequency, the liquid nitrogen, dry ice, active cold source and ambient reference measurements fall close to a straight line." caption=calibration_caption %}
+  </div>
+</section>
+
+<section class="split-text" id="field-experiments">
+  <h2>5G field experiments</h2>
+  <div>
+    <div class="prose">
+      <p class="state">Two campaigns completed · Dataset preparation ongoing</p>
+      <p>I led two campaigns at AERPAW, NC State’s outdoor wireless testbed. We programmed the base stations to transmit known waveforms, then recorded what reached the radiometer. That gives us a way to check whether a detector correctly identifies interference.</p>
+    </div>
+    {% include figure.html name="aerpaw-first-campaign" alt="The radiometer on a tripod in the foreground, with a base station tower to the right and testbed equipment to the left." caption="The April 2026 setup at AERPAW. We tested the receiver near a single base station before expanding to multiple transmitters in October." %}
+    <p class="prose">In October we ran <strong>120 experiments at four receiver sites</strong> and collected about 1 TB of raw data. We’re preparing an open dataset that pairs the recordings with transmitter settings, calibration measurements and temperature logs.</p>
+    <p class="links"><a href="{{ '/projects/aerpaw-campaigns/' | relative_url }}">Field setup and campaign details</a></p>
+  </div>
+</section>
+
+<section class="split-text" id="next-steps">
+  <h2>Next steps</h2>
+  <div class="prose">
+    <p class="state">Proposed</p>
+    <h3>Onboard detection and retuning</h3>
+    <p>I plan to run a detector on the instrument’s computer and retune the radio when it finds interference. I’ll compare those measurements with recordings made at a fixed frequency.</p>
+    <h3>A digital twin of the testbed</h3>
+    <p>I’ll simulate the scene’s natural emissions, the 5G signals and the receiver. By training detectors on simulated recordings first, I can test how much field data they still need.</p>
+    <p><a href="https://ieeexplore.ieee.org/abstract/document/11243346" target="_blank" rel="noopener">Related work on digital twin integration (IGARSS 2025)</a></p>
+  </div>
+</section>
+
 <section class="split-text">
-  <h2>My dissertation</h2>
+  <h2>Dissertation and support</h2>
   <div class="prose">
     <p><strong>Toward RFI-Aware Microwave Radiometry in Unprotected Bands: Instrument, Ground-Truth Dataset, and Onboard Adaptation</strong></p>
-    <p>I work in the <a href="{{ site.lab_url }}">IMPRESS Lab</a> with Dr. Mehmet Kurum, in collaboration with Dr. Ali C. Gurbuz at NC State. The dissertation has four parts.</p>
-    <ol class="parts">
-      <li><p class="state">Completed</p><h3>The instrument</h3><p>An S-band radiometer built on a software-defined radio. It switches between the antenna, a hot source and an active cold source about once per second, so it is calibrated continuously. I characterized the cold source against liquid nitrogen in two separate campaigns, with approximately 1 K agreement between them.</p><p><a href="https://doi.org/10.1109/VTC2026-Fall68024.2026.11758259">Paper on the instrument (VTC 2026)</a></p></li>
-      <li><p class="state">Ongoing</p><h3>Controlled experiments at AERPAW</h3><p>AERPAW is an outdoor NSF wireless testbed at NC State with programmable 5G base stations. We transmit known waveforms near the radiometer, so every recording has ground truth. Two campaigns are complete. The second ran 120 experiments at four receiver sites and recorded about 1 TB of raw data. We are preparing the recordings as a dataset for RFI detection.</p></li>
-      <li><p class="state">Proposed</p><h3>Onboard detection and adaptive retuning</h3><p>A compact detector will run on the instrument’s own computer, flag the contaminated parts of the spectrum, and retune the radio to a cleaner window. I will test whether this gives better measurements than staying on a fixed frequency.</p></li>
-      <li><p class="state">Proposed</p><h3>A digital twin of the testbed</h3><p>A simulation of the natural emission of the scene, the propagation of the 5G signals, and the receiver. It will produce synthetic recordings in the same format as the real dataset. I will use it to test how much real data we can save by training detectors on simulated data first.</p></li>
-    </ol>
-  </div>
-</section>
-<section class="split-text">
-  <h2>Support</h2>
-  <div class="prose">
-    <p>This work is supported by the National Science Foundation under awards 2332661 and 2332662. I also thank Dr. Md Mehedi Farhad for his work on instrument development, Ahmed Manavi Alam for the 5G field experiments, and Dr. Ozgur Ozdemir and the AERPAW team.</p>
+    <p>I work with Dr. Mehmet Kurum in the <a href="{{ site.lab_url }}" target="_blank" rel="noopener">IMPRESS Lab</a> at the University of Georgia and collaborate with Dr. Ali C. Gurbuz at NC State.</p>
+    <p>Dr. Md Mehedi Farhad helped develop the instrument. Ahmed Manavi Alam designed the 5G transmission settings, and we planned the field experiments together. Dr. Ozgur Ozdemir and the AERPAW team supported both campaigns.</p>
+    <p>The National Science Foundation supports this work under awards 2332661 and 2332662.</p>
   </div>
 </section>

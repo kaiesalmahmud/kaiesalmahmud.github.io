@@ -8,16 +8,15 @@ is nothing to install for text changes.
 
 | To change | Edit |
 |---|---|
-| Name, email, profile links, "PhD expected ... open to ..." line | `_config.yml` |
+| Name, email, profile links, internship availability | `_config.yml` |
 | Home page | `index.html` |
 | News | `_data/news.yml` (the home page shows the first four) |
 | Research page | `research.html` |
 | Projects page | `_data/projects.yml` (`home: true` also shows a project on the home page) |
 | Publications | `_data/publications.yml` (`selected: true` also shows it on the home page) |
-| Talks, training, awards, service | `_data/activities.yml` |
+| Talks on the Publications page | `_data/activities.yml` |
 | Journey page | `_data/journey.yml` |
-| CV page | `_data/cv.yml` |
-| CV download | replace `assets/pdf/Kaies_Al_Mahmud_CV.pdf`, without a phone number |
+| CV preview and download | replace `assets/pdf/Kaies_Al_Mahmud_CV.pdf`, without a phone number |
 | Gallery | `_data/gallery.yml` |
 | Menu | `_data/nav.yml` |
 | Colors, type and layout | `assets/css/main.css` (colors are at the top) |
@@ -48,15 +47,17 @@ the site.
 
 Upload it to YouTube, then add an entry to `_data/gallery.yml` with
 `youtube: VIDEO_ID` (the part after `watch?v=`) and `photo:` set to a still
-from the video.
+from the video. Set `project:` on a photo or video to the matching project
+key, such as `sband-radiometer`, to include it on that project page as well.
 
 ## Add a project
 
 Add an entry to `_data/projects.yml` with a title, one or two sentences and
 links to what is public, such as a paper, code or a video. The notes at the
-top of that file explain each field. The old project pages had their own
-addresses, and `redirect_from` in `projects.html` sends those to the
-Projects page.
+top of that file explain each field. For a case study, set `key:` to a short
+slug and add `_projects/<slug>.md` with a title, description and Markdown
+body. This publishes the page at `/projects/<slug>/`. Standalone teaching
+tools link directly to the first URL in their list.
 
 ## Preview on your own computer (optional)
 

@@ -19,7 +19,7 @@ linkedin: "https://www.linkedin.com/in/kaiesalmahmud"
 
 # One line on the home page saying what you are looking
 # for. Update it when your plans change; leave it empty ("") to hide it.
-status: "PhD expected December 2027. Open to summer 2027 research internships in RF systems, microwave radiometry and wireless sensing."
+status: "Open to summer 2027 research internships."
 
 # Privacy-friendly visit counts (https://www.goatcounter.com/). Sign up, then
 # put your site code here, for example "kaies" for kaies.goatcounter.com.
@@ -31,15 +31,21 @@ cv_pdf: "/assets/pdf/Kaies_Al_Mahmud_CV.pdf"
 # Browser tab and search result title of the home page.
 home_title: "Kaies Al Mahmud | Microwave radiometry and RF systems"
 
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
 defaults:
   - scope: { path: "assets/pdf" }
     values: { sitemap: false }
   - scope: { path: "" }
     values: { layout: "page" }
+  - scope: { path: "", type: "projects" }
+    values: { layout: "project" }
 
 plugins:
   - jekyll-sitemap
-  - jekyll-redirect-from
 
 exclude:
   - README.md

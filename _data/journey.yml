@@ -2,7 +2,8 @@
 #
 #   year    shown on the left (required)
 #   title   short heading (required)
-#   text    three or four sentences: what you did and what you carried forward
+#   text    three or four sentences: what you did and what you carried forward.
+#           Links are written in HTML: <a href="https://...">words</a>
 #   photo   optional: name of a photo in _images/, without .jpg
 #   alt     describes the photo for screen readers
 #   focus   optional: "chart" fits a chart in the frame, "whole" shows the full picture
@@ -83,8 +84,10 @@
   text: >-
     I presented the radiometer at USNC-URSI NRSM in Boulder and at the
     AERPAW Community Workshop, and trained on the POWDER wireless testbed as
-    a CyberPowder fellow. I led our team to a tie for third place in the
-    AERPAW Data Mule Challenge, and our Forest Vital Signs team won the IEEE
+    a <a href="https://www.powderwireless.net/cyberpowder2025" target="_blank" rel="noopener">CyberPowder fellow</a>.
+    I led our team to a tie for third place in the
+    <a href="https://aerpaw.org/aerpaw-aadm-challenge/" target="_blank" rel="noopener">AERPAW Data Mule Challenge</a>,
+    and our Forest Vital Signs team won the IEEE
     GRSS Student Grand Challenge. The year ended with the radiometer’s first
     calibration against liquid nitrogen.
   photo: aerpaw-workshop-poster

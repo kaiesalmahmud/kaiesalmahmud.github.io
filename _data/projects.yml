@@ -63,6 +63,7 @@
       alt: Workshop participants in front of a radio tower
       links:
         - { label: "Dataset paper", url: "https://doi.org/10.1109/IEEEDATA.2026.3685296" }
+        - { label: "Challenge results", url: "https://aerpaw.org/aerpaw-aadm-challenge/" }
     - key: firefighting-rover
       title: Firefighting rover
       text: A tracked rover that carries an extinguisher toward a fire while its operator stays at a safe distance, controlled from a phone over Wi-Fi. A team of five built it and demonstrated it at Bangladesh’s ICT Ministry in 2019.

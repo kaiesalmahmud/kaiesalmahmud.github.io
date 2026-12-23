@@ -28,7 +28,7 @@ goatcounter: ""
 # Proves to Google Search Console that this site is yours. Paste the code from
 # its "HTML tag" option: only the part inside content="...". Keep it here after
 # the check passes.
-google_verification: ""
+google_verification: "UGLdkUpcp_MqdU7qejuXlbpoQ19mSJrV133AOeFMN14"
 
 # The CV that the Download button serves. Leave your phone number out of it.
 cv_pdf: "/assets/pdf/Kaies_Al_Mahmud_CV.pdf"

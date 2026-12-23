@@ -153,7 +153,10 @@ figcaption{font-size:.9375rem;line-height:1.45;margin-top:.65rem}
 .cards img.studio{border:1px solid var(--line);object-position:0 0}
 .cards .links,.rows .links{padding-top:.45rem;font-size:1rem}
 .featured h3{font-size:clamp(1.25rem,1.55vw,1.4rem)}
-.cards p:not(.links){grid-area:summary;margin:0 0 .4rem;text-wrap:pretty}
+.cards .summary{grid-area:summary}
+.cards .summary p{margin:0 0 .4rem;text-wrap:pretty}
+.cards .summary .project-role,.rows .project-role{margin-top:.5rem;color:var(--muted);font-size:1rem;text-wrap:pretty}
+.project-role strong{color:var(--ink);font-weight:600}
 img.low{object-position:50% 85%!important}
 img.top{object-position:50% 10%!important}
 img.upper{object-position:50% 34%!important}

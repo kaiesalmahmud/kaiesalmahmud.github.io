@@ -5,6 +5,7 @@
 #   text    three or four sentences: what you did and what you carried forward
 #   photo   optional: name of a photo in _images/, without .jpg
 #   alt     describes the photo for screen readers
+#   focus   optional: "chart" fits a chart in the frame, "whole" shows the full picture
 
 - year: "2018"
   title: Robotics and mechatronics at the University of Dhaka
@@ -31,13 +32,16 @@
 - year: "2020 to 2023"
   title: Machine learning and satellite data
   text: >-
-    I learned machine learning during the COVID lockdown, then joined the
-    GIS and Remote Sensing Lab at Gazipur Agricultural University. There I
-    worked on a lightweight model that recognizes banana leaf diseases,
-    published as a journal paper, and mapped cropping intensity across 544
-    sub-districts of Bangladesh from two decades of MODIS satellite data.
-  photo: ndvi-map
-  alt: Satellite vegetation map of Bangladesh
+    I took an interest in machine learning and data analysis, started
+    learning on my own, and joined the GIS and Remote Sensing Lab at Gazipur
+    Agricultural University. I worked on a variety of projects there. They
+    included mapping cropping intensity across 544 sub-districts of
+    Bangladesh from two decades of MODIS satellite data, forecasting onion
+    yield from climate and satellite data, and a lightweight model that
+    recognizes banana leaf diseases, published as a journal paper.
+  photo: cropland-map
+  focus: whole
+  alt: Map of Bangladesh showing irrigated cropland in orange, rainfed cropland in green and minor irrigation in brown
 
 - year: "2021 to 2023"
   title: Federated learning that resists poisoned nodes
@@ -52,13 +56,14 @@
   alt: Line chart of test accuracy over 20 rounds. The curve without selection falls, and the curves with selection stay higher.
 
 - year: "2023"
-  title: Industry, from cameras to deployed models
+  title: Industry, from computer vision to language models
   text: >-
     At Bondstein Technologies I built a smart-parking prototype end to end,
     from the cameras and network to fine-tuned YOLOv8 models. The company
-    later deployed a new version commercially. At City Group I built a
-    prototype that lets executives ask questions about company data in plain
-    language.
+    later deployed a new version commercially. At City Group I worked with
+    large language models and built a prototype SQL agent. Executives could
+    ask about company data in plain language, and the agent would query the
+    database and summarize the answer.
   photo: parking-occupancy
   alt: Parking occupancy test with detected cars outlined
 

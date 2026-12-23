@@ -212,6 +212,7 @@ img.high{object-position:50% 38%!important}
 .journey h2{font-size:1.45rem;margin-bottom:.6rem}
 .journey p{max-width:36rem}
 .journey img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.journey img.whole{aspect-ratio:auto;height:auto}
 .journey img.chart{object-fit:contain;padding:.5rem;border:1px solid var(--line);background:#fff}
 
 /* Photos and video */

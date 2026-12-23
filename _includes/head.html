@@ -18,8 +18,39 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="preload" href="{{ '/assets/fonts/archivo.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<link rel="icon" href="{{ '/assets/img/favicon.png' | relative_url }}" type="image/png" sizes="192x192">
 <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
-{% if page.url == "/" %}<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"{{ site.author }}","url":"{{ site.url }}","email":"mailto:{{ site.email }}","image":"{{ '/assets/share.jpg' | absolute_url }}","jobTitle":"PhD candidate, Electrical and Computer Engineering","affiliation":{"@type":"CollegeOrUniversity","name":"University of Georgia"},"sameAs":["{{ site.scholar }}","{{ site.orcid }}","{{ site.linkedin }}","{{ site.github }}","{{ site.researchgate }}"]}
+{% if site.google_verification and site.google_verification != "" %}<meta name="google-site-verification" content="{{ site.google_verification }}">{% endif %}
+{% if page.url == "/" %}{% assign home = "/" | absolute_url %}{% assign portrait = site.data.images.portrait.widths | last %}<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "{{ home }}#website",
+      "name": {{ site.title | jsonify }},
+      "url": "{{ home }}"
+    },
+    {
+      "@type": "ProfilePage",
+      "url": "{{ home }}",
+      "name": {{ title | jsonify }},
+      "isPartOf": { "@id": "{{ home }}#website" },
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "{{ home }}#person",
+        "name": {{ site.author | jsonify }},
+        "description": {{ description | strip | jsonify }},
+        "url": "{{ home }}",
+        "email": "mailto:{{ site.email }}",
+        "image": "{{ '/assets/images/portrait-' | append: portrait | append: '.webp' | absolute_url }}",
+        "jobTitle": "PhD candidate, Electrical and Computer Engineering",
+        "affiliation": { "@type": "CollegeOrUniversity", "name": "University of Georgia", "url": "https://www.uga.edu/" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Dhaka" },
+        "sameAs": {{ "" | split: "" | push: site.scholar | push: site.orcid | push: site.linkedin | push: site.github | push: site.researchgate | jsonify }}
+      }
+    }
+  ]
+}
 </script>{% endif %}
 {% if site.goatcounter and site.goatcounter != "" %}<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>{% endif %}

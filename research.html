@@ -6,18 +6,28 @@ photo: recording-under-tent
 photo_alt: Kaies Al Mahmud at the recording computer under a red tent, with the radiometer on a tripod to his left
 photo_caption: Running a 5G interference experiment at AERPAW, October 2026.
 ---
+<section class="split-text" id="background">
+  <h2>Background</h2>
+  <div class="prose">
+    <p>Microwave radiometers measure the faint natural emission of the Earth. Scientists use these measurements to estimate soil moisture, sea surface salinity and other climate variables. Even a weak transmission in the same band can distort them, which is known as radio frequency interference (RFI).</p>
+    <p>Few bands are reserved for passive sensing, and wireless networks keep expanding into the rest. My dissertation studies how a radiometer can work in shared spectrum. It has four parts: an instrument that can operate near active transmitters, field recordings with known interference, detection on the instrument itself, and a simulation of the whole experiment.</p>
+  </div>
+</section>
+
 <section class="split-text" id="receiver">
   <h2>The S-band radiometer</h2>
   <div>
     <div class="prose">
       <p class="state">Completed</p>
-      <p>Scientists use microwave measurements to estimate soil moisture and sea surface salinity. Even a weak transmission can distort those measurements. I built a radiometer that records the raw signal so I can study how radio frequency interference (RFI) varies over time and across frequencies.</p>
-      <p>The receiver tunes from 3.2 to 3.6 GHz. About once a second, it cycles through two antenna ports and two calibration references. A software-defined radio records 30 million complex samples per second.</p>
+      <p>The radiometer is built on a software-defined radio and tunes from 3.2 to 3.6 GHz. It records the raw signal at 30 million complex samples per second, so interference can be studied in both time and frequency after the measurement.</p>
+      <p>About once a second, the receiver cycles through two antenna ports and two internal references, one hot and one cold. The RF components sit on a temperature-controlled plate to limit changes in gain. The electronics form a compact three-layer stack, designed to work on a tripod or under a drone.</p>
     </div>
     {% capture schematic_caption %}The receiver uses the same signal path for the antenna and both calibration references. Temperature sensors monitor the RF components. From our <a href="https://ieeexplore.ieee.org/abstract/document/11243346" target="_blank" rel="noopener">IGARSS 2025 paper</a>, © 2025 IEEE.{% endcapture %}
     {% include figure.html name="radiometer-schematic" alt="A four-way switch selects an antenna polarization, an ambient load or an active cold source. The signal passes through an isolator, bandpass filter and low-noise amplifier to a software-defined radio and control computers." caption=schematic_caption %}
     <p class="links">
       <a href="https://ieeexplore.ieee.org/abstract/document/11758259" target="_blank" rel="noopener">VTC 2026 paper</a>
+      <a href="https://ieeexplore.ieee.org/abstract/document/11243346" target="_blank" rel="noopener">IGARSS 2025 paper</a>
+      <a href="https://ieeexplore.ieee.org/abstract/document/10907107" target="_blank" rel="noopener">NRSM 2025 paper</a>
     </p>
   </div>
 </section>
@@ -25,8 +35,13 @@ photo_caption: Running a 5G interference experiment at AERPAW, October 2026.
 <section class="split-text" id="calibration">
   <h2>Calibration</h2>
   <div>
-    <p class="prose">I tested the active cold reference against liquid nitrogen at five frequencies. The estimates from two independent campaigns agreed to within about <strong>1 K</strong>.</p>
-    {% include figure.html name="calibration-setup" alt="The radiometer electronics on a lab bench, with one blue cable running into a cup labeled dry ice and another into a cup labeled liquid nitrogen." caption="Characterizing the active cold source in the lab against a liquid nitrogen reference." %}
+    <div class="prose">
+      <p class="state">Completed</p>
+      <p>The two internal references convert received power to temperature. The cold one is an electronic source, so its equivalent temperature has to be measured first. I characterized it against liquid nitrogen at five frequencies and several plate temperatures.</p>
+      <p>Two independent campaigns, three months apart, agreed to about <strong>1 K</strong>. The source changes with both temperature and frequency, so a receiver that retunes needs a calibration table instead of a single value.</p>
+    </div>
+    {% capture calibration_caption %}Characterizing the active cold source in the lab against a liquid nitrogen reference. From our <a href="https://ieeexplore.ieee.org/abstract/document/11758259" target="_blank" rel="noopener">VTC 2026 paper</a>, © 2026 IEEE.{% endcapture %}
+    {% include figure.html name="calibration-setup" alt="The radiometer electronics on a lab bench, with one blue cable running into a cup labeled dry ice and another into a cup labeled liquid nitrogen." caption=calibration_caption %}
   </div>
 </section>
 
@@ -35,10 +50,11 @@ photo_caption: Running a 5G interference experiment at AERPAW, October 2026.
   <div>
     <div class="prose">
       <p class="state ongoing">Two campaigns complete · Preparing the dataset</p>
-      <p>I led two campaigns at AERPAW, NC State’s outdoor wireless testbed. We programmed the base stations to transmit known waveforms, then recorded what reached the radiometer. That gives us a way to check whether a detector correctly identifies interference.</p>
+      <p>AERPAW is NC State’s outdoor wireless testbed, with programmable 5G base stations. During our experiments, the base stations transmit known waveforms while the radiometer records. Each recording can then show whether a detector identifies the interference correctly.</p>
+      <p>I led two campaigns there in 2026. The first, in April, tested the instrument and the setup near a single base station. The second, in October, ran <strong>120 experiments at four receiver sites</strong> over four days, with five waveforms and up to three base stations transmitting at once. The radiometer also picked up interference from transmitters outside its line of sight.</p>
     </div>
-    {% include figure.html name="aerpaw-first-campaign" alt="The radiometer on a tripod in the foreground, with a base station tower to the right and testbed equipment to the left." caption="The April 2026 setup at AERPAW. We tested the receiver near a single base station before expanding to multiple transmitters in October." %}
-    <p class="prose">In October we ran <strong>120 experiments at four receiver sites</strong> and collected about 1 TB of raw data. We’re preparing an open dataset that pairs the recordings with transmitter settings, calibration measurements and temperature logs.</p>
+    {% include figure.html name="aerpaw-first-campaign" alt="The radiometer on a tripod in the foreground, with a base station tower to the right and testbed equipment to the left." caption="The April 2026 setup, near a single base station at AERPAW." %}
+    <p class="prose">The October campaign produced about 1 TB of raw data. We are preparing the recordings for release as an open dataset, together with the transmitter settings, calibration measurements and temperature logs.</p>
     <p class="links"><a href="{{ '/gallery/' | relative_url }}">Photos from the field</a></p>
   </div>
 </section>
@@ -46,12 +62,13 @@ photo_caption: Running a 5G interference experiment at AERPAW, October 2026.
 <section class="split-text" id="next-steps">
   <h2>Next steps</h2>
   <div class="prose">
-    <p class="state proposed">Proposed</p>
+    <p class="state proposed">Planned</p>
+    <h3>Flights with the radiometer</h3>
+    <p>A custom hexacopter will carry the radiometer to measure from the air. The aircraft has flown with dummy payloads of up to 10 lb.</p>
     <h3>Onboard detection and retuning</h3>
-    <p>I plan to run a detector on the instrument’s computer and retune the radio when it finds interference. I’ll compare those measurements with recordings made at a fixed frequency.</p>
+    <p>A compact detector will run on the instrument’s own computer and retune the radio when it finds interference. Comparing this with fixed-frequency operation will show whether it gives better measurements.</p>
     <h3>A digital twin of the testbed</h3>
-    <p>I’ll simulate the scene’s natural emissions, the 5G signals and the receiver. By training detectors on simulated recordings first, I can test how much field data they still need.</p>
-    <p><a href="https://ieeexplore.ieee.org/abstract/document/11243346" target="_blank" rel="noopener">Related work on digital twin integration (IGARSS 2025)</a></p>
+    <p>A simulation of the scene’s natural emission, the 5G signals and the receiver will produce synthetic recordings in the same format as the field data. Detectors trained on them first may need less field data, and the study will measure how much less.</p>
   </div>
 </section>
 
@@ -59,7 +76,7 @@ photo_caption: Running a 5G interference experiment at AERPAW, October 2026.
   <h2>Dissertation and support</h2>
   <div class="prose">
     <p><strong>Toward RFI-Aware Microwave Radiometry in Unprotected Bands: Instrument, Ground-Truth Dataset, and Onboard Adaptation</strong></p>
-    <p>I work with Dr. Mehmet Kurum in the <a href="{{ site.lab_url }}" target="_blank" rel="noopener">IMPRESS Lab</a> at the University of Georgia and collaborate with Dr. Ali C. Gurbuz at NC State.</p>
+    <p>My advisor is Dr. Mehmet Kurum. I work in the <a href="{{ site.lab_url }}" target="_blank" rel="noopener">IMPRESS Lab</a> at the University of Georgia and collaborate with Dr. Ali C. Gurbuz at NC State University.</p>
     <p>Dr. Md Mehedi Farhad helped develop the instrument. Ahmed Manavi Alam designed the 5G transmission settings, and we planned the field experiments together. Dr. Ozgur Ozdemir and the AERPAW team supported both campaigns.</p>
     <p>The National Science Foundation supports this work under awards 2332661 and 2332662.</p>
   </div>

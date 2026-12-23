@@ -2,42 +2,51 @@
 #
 #   year    shown on the left (required)
 #   title   short heading (required)
-#   text    two or three sentences: what you did and what you carried forward
+#   text    three or four sentences: what you did and what you carried forward
 #   photo   optional: name of a photo in _images/, without .jpg
 #   alt     describes the photo for screen readers
 
 - year: "2018"
   title: Robotics and mechatronics at the University of Dhaka
   text: >-
-    One degree that mixed electrical, mechanical and computer engineering. I
-    also travelled across Bangladesh to help run regional math olympiads.
+    A degree that combined electrical, mechanical and computer engineering,
+    from mechanical drawing to control systems and embedded programming.
+    Alongside it I helped run regional math olympiads across Bangladesh. I
+    later coordinated the Bangladesh Robot Olympiad and chaired the
+    university’s IEEE Robotics and Automation Society student branch.
   photo: math-camp
   alt: Two instructors standing at a board during a math camp
 
 - year: "2019"
   title: A phone-controlled firefighting rover
   text: >-
-    A government-funded prototype built by a team of five. I built the
-    Raspberry Pi control, the frame and the packaging, and we triggered the
-    extinguisher remotely in a demo at the ICT Ministry.
+    My first hands-on team project was a prototype for a government-funded
+    research project. An operator could drive the rover from a phone and
+    trigger its extinguisher from a safe distance. In a team of five, I
+    built the Raspberry Pi control, the frame and the packaging. We
+    demonstrated the rover at Bangladesh’s ICT Ministry.
   photo: firefighting-rover-demo
   alt: The red tracked rover at the ICT Ministry with people standing around it
 
 - year: "2020 to 2023"
   title: Machine learning and satellite data
   text: >-
-    I taught myself machine learning during the COVID lockdown, then joined the
-    GIS and Remote Sensing Lab at Gazipur. There I worked on a banana leaf
-    disease model and mapped cropping intensity across 544 sub-districts from
-    20 years of MODIS data.
+    I learned machine learning during the COVID lockdown, then joined the
+    GIS and Remote Sensing Lab at Gazipur Agricultural University. There I
+    worked on a lightweight model that recognizes banana leaf diseases,
+    published as a journal paper, and mapped cropping intensity across 544
+    sub-districts of Bangladesh from two decades of MODIS satellite data.
   photo: ndvi-map
   alt: Satellite vegetation map of Bangladesh
 
 - year: "2021 to 2023"
   title: Federated learning that resists poisoned nodes
   text: >-
-    My undergraduate thesis: selective knowledge distillation that keeps
-    learning with 40% of nodes poisoned. Published at IEEE BigData 2025.
+    My undergraduate thesis studied how devices can learn from one another
+    without sharing their data, even when some of them send poisoned
+    updates. The method chooses which devices to learn from in each round.
+    In our tests it recovered most or all of the lost accuracy with 40% of
+    the devices poisoned. The work was published at IEEE BigData 2025.
   photo: skd-accuracy
   focus: chart
   alt: Line chart of test accuracy over 20 rounds. The curve without selection falls, and the curves with selection stay higher.
@@ -45,44 +54,54 @@
 - year: "2023"
   title: Industry, from cameras to deployed models
   text: >-
-    At Bondstein I built a smart-parking prototype from IP cameras to a YOLOv8
-    model to the company's server. At City Group I built a plain-language SQL
-    agent.
+    At Bondstein Technologies I built a smart-parking prototype end to end,
+    from the cameras and network to fine-tuned YOLOv8 models. The company
+    later deployed a new version commercially. At City Group I built a
+    prototype that lets executives ask questions about company data in plain
+    language.
   photo: parking-occupancy
   alt: Parking occupancy test with detected cars outlined
 
 - year: "2024"
   title: Back to hardware for the PhD
   text: >-
-    I missed building the sensor and owning the whole pipeline. At UGA I built
-    an S-band radiometer on a software-defined radio.
+    In industry I missed the hardware, and I wanted to work on the whole
+    path from sensor to data. I joined the IMPRESS Lab at the University of
+    Georgia and began building an S-band radiometer on a software-defined
+    radio. The work ran from selecting and soldering RF components to
+    writing the acquisition software.
   photo: radiometer-parts-on-bench
   alt: A horn antenna, RF parts, a radio board and a small computer wired together on a workbench
 
 - year: "2025"
   title: First results and first field work
   text: >-
-    Talk at USNC-URSI NRSM in Boulder, the GRSS Student Grand Challenge win,
-    a tie for third place as team lead in the AERPAW Data Mule Challenge, a
-    CyberPowder fellowship, and the first liquid-nitrogen calibration.
+    I presented the radiometer at USNC-URSI NRSM in Boulder and at the
+    AERPAW Community Workshop, and trained on the POWDER wireless testbed as
+    a CyberPowder fellow. I led our team to a tie for third place in the
+    AERPAW Data Mule Challenge, and our Forest Vital Signs team won the IEEE
+    GRSS Student Grand Challenge. The year ended with the radiometer’s first
+    calibration against liquid nitrogen.
   photo: aerpaw-workshop-poster
   alt: Kaies Al Mahmud next to a research poster
 
 - year: "2026"
   title: The instrument in the field
   text: >-
-    A second calibration campaign (about 1 K agreement), two interference
-    campaigns at AERPAW, talks at IGARSS and VTC2026-Fall, hexacopter flight
-    tests, and my proposal defense in November.
+    A second calibration campaign agreed with the first to about 1 K. I then
+    led two 5G interference campaigns at AERPAW, the second with 120
+    experiments at four receiver sites. I also gave talks at IGARSS and
+    VTC2026-Fall, flight tested the hexacopter that will carry the
+    radiometer, and defended my dissertation proposal in November.
   photo: aerpaw-first-campaign
   alt: The radiometer on a tripod near a base station tower
 
 - year: "Next"
   title: An open dataset, flights and onboard adaptation
   text: >-
-    Releasing the ground-truth dataset, flying the radiometer, and teaching it
-    to detect interference and retune while it measures. PhD expected
-    December 2027.
+    The next steps are to release the field recordings as an open dataset,
+    fly the radiometer, and have it detect interference and retune while it
+    measures. I expect to finish the PhD in December 2027.
   photo: hexacopter-portrait
   focus: low
   alt: Kaies Al Mahmud standing beside the hexacopter on its landing pad, next to a corn field

@@ -51,8 +51,8 @@ from the video.
 
 ## Add a project
 
-Add an entry to `_data/projects.yml` with a title, two or three neutral
-sentences, a short role and links to what is public, such as a paper, code or a video. The notes at the
+Add an entry to `_data/projects.yml` with a title, two or three sentences and
+links to what is public, such as a paper, code or a video. The notes at the
 top of that file explain each field. Cards for teaching tools open the first
 URL in their list.
 

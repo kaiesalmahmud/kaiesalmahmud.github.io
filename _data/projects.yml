@@ -4,7 +4,6 @@
 #           (omit for teaching tools, whose cards open their first link)
 #   title   short name (required)
 #   text    two or three neutral sentences on the project and its result (required)
-#   role    what Kaies did, in one short phrase
 #   photo   name of a photo in _images/, without .jpg. Groups with "cards"
 #           show photos ("two" makes larger cards, two in a row). The other
 #           groups are plain lists.
@@ -19,10 +18,8 @@
     - key: sband-radiometer
       title: S-band radiometer
       text: A microwave radiometer built on a software-defined radio. It tunes from 3.2 to 3.6 GHz, records raw signals at 30 million samples per second, and switches to two reference sources about once a second to stay calibrated. Two independent calibrations of its cold reference agreed to about 1 K.
-      role: Design, assembly, software and calibration
       home_title: S-band radiometer and 5G field tests
       home_text: A microwave radiometer built on a software-defined radio, tested beside 5G base stations at the AERPAW testbed. The second field campaign recorded about 1 TB of raw signals over 120 experiments with known 5G transmissions.
-      home_role: Instrument design and calibration, and lead of both field campaigns
       home_links:
         - { label: "Receiver design", url: "/research/#receiver" }
         - { label: "Field experiments", url: "/research/#field-experiments" }
@@ -36,7 +33,6 @@
     - key: aerpaw-campaigns
       title: 5G interference experiments
       text: Outdoor experiments at AERPAW, NC State’s wireless testbed, on how 5G transmissions affect a radiometer. The second of two campaigns covered 120 experiments at four receiver sites, with up to three base stations sending known waveforms. The recordings are being prepared as an open dataset for interference detection.
-      role: Lead of both campaigns, with transmission settings designed by a collaborator at NC State
       photo: radiometer-at-aerpaw
       alt: The radiometer on a tripod near a base station tower
       focus: mid
@@ -45,7 +41,6 @@
     - key: hexacopter
       title: Hexacopter for the radiometer
       text: A six-rotor aircraft built to carry the radiometer on a custom carbon-fiber mount. It has flown with dummy payloads of up to 10 lb and completed an automated flight at AERPAW. Flights with the radiometer are the next step.
-      role: Aircraft assembly, mount design and flight tests
       photo: hexacopter-preflight
       alt: Kaies kneeling behind the hexacopter on a white landing pad before a test flight
       focus: upper
@@ -54,7 +49,6 @@
     - key: forest-vital-signs
       title: Forest Vital Signs
       text: A project that maps how much a forest canopy weakens satellite navigation signals, which relates to the water held in the vegetation. It combines receivers on tripods and on a Husky rover with airborne LiDAR. The team won the 2025 IEEE GRSS Student Grand Challenge.
-      role: Rover operation and maintenance, and help with the antenna gimbal design
       home: true
       photo: husky-operator
       alt: Kaies Al Mahmud with a remote controller beside the rover among pine trees
@@ -65,7 +59,6 @@
     - key: data-mule-challenge
       title: Autonomous Data Mule Challenge
       text: A competition to collect as much data as possible from several base stations with a drone, in a fixed time. The drone decides where to fly and which station to download from. The team tied for third place, and its measurements became part of an open dataset.
-      role: Team lead, and experiments in AERPAW’s digital twin
       photo: aerpaw-workshop-group
       alt: Workshop participants in front of a radio tower
       links:
@@ -73,7 +66,6 @@
     - key: firefighting-rover
       title: Firefighting rover
       text: A tracked rover that carries an extinguisher toward a fire while its operator stays at a safe distance, controlled from a phone over Wi-Fi. A team of five built it and demonstrated it at Bangladesh’s ICT Ministry in 2019.
-      role: Raspberry Pi control, frame and packaging
       photo: firefighting-rover-demo
       alt: The red tracked rover on the floor with people standing around it
 
@@ -82,14 +74,12 @@
     - key: smart-parking
       title: Smart parking
       text: A camera system that shows which parking spaces are occupied and reads Bengali license plates at the gate, using fine-tuned YOLOv8 models. It began as a prototype in a company garage in Dhaka, and Bondstein Technologies later deployed a new version commercially.
-      role: The whole prototype, from cameras and network to data labeling and models
       links:
         - { label: "Occupancy video", url: "https://www.youtube.com/watch?v=XbYh6Wb8F_w" }
         - { label: "Plate reading video", url: "https://www.youtube.com/watch?v=5AM7WabtyKE" }
     - key: federated-learning
       title: Federated learning
       text: A training method that lets devices learn from one another without sharing their private data, even when some of them send poisoned updates. In a test with four of ten clients poisoned, it brought accuracy back from 66% to about 80%.
-      role: Most of the algorithm design, and the code, for an undergraduate thesis
       photo: skd-accuracy
       focus: chart
       alt: Test accuracy over 20 training rounds with and without client selection
@@ -102,19 +92,16 @@
       focus: chart
       alt: Satellite vegetation map of Bangladesh
       text: A study of how many crops are grown each year in 544 sub-districts of Bangladesh, from 2000 to 2021. It counts seasonal peaks in MODIS satellite data to separate single, double and triple cropping. The results show clear regional differences and a gradual rise over the two decades.
-      role: Satellite data processing and analysis in Google Earth Engine
       links:
         - { label: "Write-up (PDF)", url: /assets/pdf/Cropping_Intensity_Mapping.pdf }
     - key: banana-leaf-disease
       title: Banana leaf diseases
       text: A compact neural network that identifies three banana leaf diseases from a photo, meant to be small enough for a phone app. The published network reached 96.25% accuracy, ahead of ResNet-50 and InceptionV3 on the same task.
-      role: Image preparation, and building, training and testing the models
       links:
         - { label: "Paper", url: "https://doi.org/10.1016/j.atech.2023.100214" }
     - key: text-to-sql
       title: Questions to SQL
       text: A prototype for executives at City Group that answers questions about company data in plain language, built with LangChain and GPT-4. It writes and runs a PostgreSQL query, summarizes the result, and explains the query so that people can check the answer.
-      role: Design and development of the prototype
       links:
         - { label: "Code", url: "https://github.com/kaiesalmahmud/DB-Connect" }
 

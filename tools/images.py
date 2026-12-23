@@ -6,11 +6,13 @@ Put a photo in _images/ (for example _images/radiometer-field.jpg), then run
     python tools/images.py
 
 It writes WebP copies to assets/images/, removes location and camera data from
-the original, and records the sizes in _data/images.json. Pages then refer to
+the original, and records the sizes in _data/images.json. "v" there changes with
+the photo, so browsers load a replaced photo instead of a saved old copy. Pages then refer to
 the photo by its name: {% include img.html name="radiometer-field" alt="..." %}
 
 Needs Pillow:  pip install pillow      (iPhone .heic photos also: pip install pillow-heif)
 """
+import hashlib
 import json
 from pathlib import Path
 
@@ -54,7 +56,8 @@ def main():
             if not out.exists() or out.stat().st_mtime < path.stat().st_mtime:
                 img.resize((w, round(img.height * w / img.width)), Image.LANCZOS).save(
                     out, quality=90 if path.suffix.lower() == ".png" else (76 if w <= 960 else 62), method=6)
-        sizes[name] = {"w": img.width, "h": img.height, "widths": widths}
+        sizes[name] = {"w": img.width, "h": img.height, "widths": widths,
+                       "v": hashlib.sha256(path.read_bytes()).hexdigest()[:8]}
     for old in OUT.glob("*.webp"):
         if old.name not in keep:
             old.unlink()

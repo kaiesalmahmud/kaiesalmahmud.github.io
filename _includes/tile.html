@@ -1,7 +1,7 @@
 {%- assign m = include.m -%}
 {%- assign tile_sizes = include.sizes | default: "(max-width: 42rem) 46vw, (max-width: 56rem) 45vw, (min-width: 80rem) 24rem, 30vw" -%}
 {%- assign size = site.data.images[m.photo].widths | last -%}
-{%- capture full %}{{ '/assets/images/' | append: m.photo | append: '-' | append: size | append: '.webp' | relative_url }}{% endcapture -%}
+{%- capture full %}{{ '/assets/images/' | append: m.photo | append: '-' | append: size | append: '.webp?v=' | append: site.data.images[m.photo].v | relative_url }}{% endcapture -%}
 <figure class="tile" data-category="{{ m.category | slugify }}">
   <a class="tile-open"
      {% if m.youtube %}

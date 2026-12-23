@@ -27,7 +27,7 @@ redirect_from:
     {% for p in g.items %}
     <li>
       <h3>{{ p.title }}</h3>
-      <div><p>{{ p.text }}</p>{% if p.role %}<p class="project-role"><strong>Role:</strong> {{ p.role }}</p>{% endif %}{% include links.html p=p %}</div>
+      <div><p>{{ p.text }}</p>{% include links.html p=p %}</div>
     </li>
     {% endfor %}
   </ul>

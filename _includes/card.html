@@ -1,19 +1,14 @@
 {% assign card_title = include.p.title %}
 {% assign card_text = include.p.text %}
-{% assign card_role = include.p.role %}
 {% assign card_links = include.p.links %}
 {% if include.featured %}
   {% assign card_title = include.p.home_title | default: card_title %}
   {% assign card_text = include.p.home_text | default: card_text %}
-  {% assign card_role = include.p.home_role | default: card_role %}
   {% assign card_links = include.p.home_links | default: card_links %}
 {% endif %}
 <li>
   {% include img.html name=include.p.photo alt=include.p.alt class=include.p.focus sizes="(min-width: 60rem) 30vw, (min-width: 42rem) 45vw, 92vw" %}
   <h3>{% if include.p.key %}{{ card_title | escape }}{% else %}<a class="card-link" href="{{ include.p.links.first.url | escape }}" target="_blank" rel="noopener">{{ card_title | escape }}</a>{% endif %}</h3>
-  <div class="summary">
-    <p>{{ card_text }}</p>
-    {% if card_role %}<p class="project-role"><strong>Role:</strong> {{ card_role }}</p>{% endif %}
-  </div>
+  <p>{{ card_text }}</p>
   {% include links.html p=include.p links=card_links %}
 </li>

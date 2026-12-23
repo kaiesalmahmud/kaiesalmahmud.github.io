@@ -1,13 +1,14 @@
 # The Projects page. Each group is a kind of work.
 #
-#   key     filename in _projects/ without .md (omit for standalone teaching tools)
+#   key     short name used by the gallery and the hidden pages in _projects/
+#           (omit for teaching tools, whose cards open their first link)
 #   title   short name (required)
-#   text    one or two sentences (required)
+#   text    two or three sentences (required)
 #   photo   name of a photo in _images/, without .jpg. Groups with "cards"
 #           show photos ("two" makes larger cards, two in a row). The other
 #           groups are plain lists.
 #   alt     describes the photo for screen readers
-#   focus   optional: moves the crop (top, high, mid, lower or low)
+#   focus   optional: moves the crop (top, upper, high, mid, lower or low)
 #   links   what is published or public: papers, code, videos
 #   home    true: also shown on the home page (needs a photo)
 
@@ -16,12 +17,12 @@
   items:
     - key: sband-radiometer
       title: S-band radiometer
-      text: I built a tunable receiver that records 30 million samples per second. Two independent calibrations of its cold reference agreed to about 1 K.
+      text: I designed, built and calibrated a receiver on a software-defined radio. It tunes from 3.2 to 3.6 GHz, records raw signals at 30 million samples per second, and checks itself against two reference sources about once a second. Two independent calibrations of its cold reference agreed to about 1 K.
       home_title: S-band radiometer and 5G field tests
-      home_text: I built the receiver and wrote its acquisition software. Our second field campaign captured about 1 TB of raw signals alongside known 5G transmissions.
+      home_text: I designed, built and calibrated a radiometer on a software-defined radio, then led two field campaigns with it at the AERPAW testbed. The second recorded about 1 TB of raw signals over 120 experiments with known 5G transmissions.
       home_links:
-        - { label: "Receiver design", url: /projects/sband-radiometer/ }
-        - { label: "Field experiments", url: /projects/aerpaw-campaigns/ }
+        - { label: "Receiver design", url: "/research/#receiver" }
+        - { label: "Field experiments", url: "/research/#field-experiments" }
       photo: rf-layer
       alt: The RF layer from above, with labels on the switch, isolator, filter and amplifier
       home: true
@@ -31,7 +32,7 @@
         - { label: "NRSM 2025 paper", url: "https://ieeexplore.ieee.org/abstract/document/10907107" }
     - key: aerpaw-campaigns
       title: 5G interference experiments
-      text: I led two campaigns at NC State’s AERPAW testbed. We paired radiometer recordings with known 5G transmissions to test interference detectors.
+      text: I led two field campaigns at AERPAW, NC State’s outdoor wireless testbed, with a collaborator who designed the transmission settings. The second covered 120 experiments at four receiver sites, with up to three 5G base stations sending known waveforms. We are preparing the recordings as an open dataset for interference detection.
       photo: radiometer-at-aerpaw
       alt: The radiometer on a tripod near a base station tower
       focus: mid
@@ -39,32 +40,32 @@
         - { label: "Experimental setup", url: "/research/#field-experiments" }
     - key: hexacopter
       title: Hexacopter for the radiometer
-      text: I assembled the aircraft and designed its carbon-fiber mount. We tested it with a 10 lb dummy payload. Flights with the radiometer are next.
+      text: I assembled a six-rotor aircraft to carry the radiometer and designed its carbon-fiber payload mount. We tested it in flight with dummy payloads of up to 10 lb and completed an automated flight at AERPAW. Flights with the radiometer are the next step.
       photo: hexacopter-preflight
       alt: Kaies kneeling behind the hexacopter on a white landing pad before a test flight
-      focus: top
+      focus: upper
       links:
         - { label: "Flight video", url: "https://www.youtube.com/watch?v=bBtUC6-DLH0" }
     - key: forest-vital-signs
       title: Forest Vital Signs
-      text: I operated a rover and helped design its antenna mount to measure how trees weaken satellite signals. Our team won the 2025 IEEE GRSS Student Grand Challenge.
+      text: We map how much a forest canopy weakens satellite navigation signals, which relates to the water held in the vegetation, by combining ground receivers with airborne LiDAR. I operate and maintain the Husky rover and helped design the gimbal that carries its antenna. Our team won the 2025 IEEE GRSS Student Grand Challenge.
       home: true
       photo: husky-operator
       alt: Kaies Al Mahmud with a remote controller beside the rover among pine trees
-      focus: lower
+      focus: low
       links:
         - { label: "IGARSS 2026 paper", url: "https://doi.org/10.1109/IGARSS60577.2026.11730992" }
         - { label: "Field video", url: "https://www.youtube.com/watch?v=5p8IhXp8O3w" }
     - key: data-mule-challenge
       title: Autonomous Data Mule Challenge
-      text: A drone that decides where to fly and which base station to download from. I led our team, and we tied for third place.
+      text: A drone mission that decides where to fly and which base station to download from, to collect as much data as possible in a fixed time. I led our team and ran its experiments in AERPAW’s digital twin. We tied for third place, and our measurements became part of an open dataset.
       photo: aerpaw-workshop-group
       alt: Workshop participants in front of a radio tower
       links:
         - { label: "Dataset paper", url: "https://doi.org/10.1109/IEEEDATA.2026.3685296" }
     - key: firefighting-rover
       title: Firefighting rover
-      text: A phone-controlled rover that triggers an extinguisher remotely, built by a team of five in Dhaka. I built the Raspberry Pi control, the frame and the packaging.
+      text: A tracked rover that carries an extinguisher toward a fire while its operator stays at a safe distance, controlled from a phone over Wi-Fi. I built the Raspberry Pi control, the frame and the packaging in a team of five. We demonstrated it at Bangladesh’s ICT Ministry in 2019.
       photo: firefighting-rover-demo
       alt: The red tracked rover on the floor with people standing around it
 
@@ -72,13 +73,13 @@
   items:
     - key: smart-parking
       title: Smart parking
-      text: A camera system that tracks which parking slots are occupied and reads Bengali license plates. I built the prototype at Bondstein Technologies.
+      text: A camera system that shows which parking spaces are occupied and reads Bengali license plates at the gate. I built the prototype end to end at Bondstein Technologies, from the cameras and network to data labeling and fine-tuned YOLOv8 models. The company later deployed a new version commercially.
       links:
         - { label: "Occupancy video", url: "https://www.youtube.com/watch?v=XbYh6Wb8F_w" }
         - { label: "Plate reading video", url: "https://www.youtube.com/watch?v=5AM7WabtyKE" }
     - key: federated-learning
       title: Federated learning
-      text: For my undergraduate thesis, I developed a way to select which model updates to trust when some devices send misleading predictions.
+      text: A training method that lets devices learn from one another without sharing their private data, even when some of them send poisoned updates. For my undergraduate thesis, I designed most of the algorithms and wrote the code. In a test with four of ten clients poisoned, the method brought accuracy back from 66% to about 80%.
       photo: skd-accuracy
       focus: chart
       alt: Test accuracy over 20 training rounds with and without client selection
@@ -90,17 +91,17 @@
       photo: ndvi-map
       focus: chart
       alt: Satellite vegetation map of Bangladesh
-      text: A map of how many crops are grown per year in 544 sub-districts, from two decades of satellite data.
+      text: A study of how many crops are grown each year in 544 sub-districts of Bangladesh, from 2000 to 2021. I processed MODIS satellite data in Google Earth Engine and counted seasonal peaks in vegetation to separate single, double and triple cropping. The results show clear regional differences and a gradual rise over the two decades.
       links:
         - { label: "Write-up (PDF)", url: /assets/pdf/Cropping_Intensity_Mapping.pdf }
     - key: banana-leaf-disease
       title: Banana leaf diseases
-      text: A small neural network that recognizes three common diseases from a photo of a leaf.
+      text: A compact neural network that identifies three banana leaf diseases from a photo, meant to be small enough for a phone app. I prepared the images and built, trained and tested the models. The published network reached 96.25% accuracy, ahead of ResNet-50 and InceptionV3 on the same task.
       links:
         - { label: "Paper", url: "https://doi.org/10.1016/j.atech.2023.100214" }
     - key: text-to-sql
       title: Questions to SQL
-      text: A prototype that answers questions about a company database in plain language, built at City Group.
+      text: A prototype for executives at City Group that answers questions about company data in plain language. I built it with LangChain and GPT-4. It writes and runs a PostgreSQL query, summarizes the result, and explains the query so that people can check the answer.
       links:
         - { label: "Code", url: "https://github.com/kaiesalmahmud/DB-Connect" }
 
@@ -110,7 +111,7 @@
     - title: Drone Builder
       photo: drone-builder
       alt: Drone Builder with a 3D quadcopter and labels on its parts
-      text: Build a drone in 3D, practice the wiring and setup, and try a first simulated flight in the browser.
+      text: A free course and workbench that runs in the browser. Learners assemble a drone in 3D, practice the wiring and setup, and try a first simulated flight.
       links:
         - { label: "Open the app", url: "https://kaiesalmahmud.github.io/drone-builder/" }
         - { label: "Code", url: "https://github.com/kaiesalmahmud/drone-builder" }
@@ -119,7 +120,7 @@
       focus: studio
       photo: radiometry-studio
       alt: The virtual radiometer in Radiometry Studio, with readings of four targets on a chart
-      text: I built a virtual S-band lab where you can compare microwave measurements of different targets and learn how a radiometer works.
+      text: A free interactive course on microwave radiometry with a virtual S-band lab. Learners point the instrument at different targets, compare the readings and see how a radiometer is calibrated.
       links:
         - { label: "Try the virtual lab", url: "https://kaiesalmahmud.github.io/radiometry-studio/" }
         - { label: "Code", url: "https://github.com/kaiesalmahmud/radiometry-studio" }

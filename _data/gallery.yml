@@ -4,9 +4,9 @@
 #   caption   one sentence of context (optional)
 #   date      free text, for example "Oct 2026" (optional)
 #   category  Field campaigns, Lab, Training and conferences, or Earlier work
-#   project   optional project key from projects.yml, to show this item on its case study
+#   project   optional project key from projects.yml, used only by the hidden project pages
 #   photo     name of the photo in _images/, without .jpg (run tools/images.py first)
-#   focus     top, high, mid, lower, low or award, to move the crop of the thumbnail (optional)
+#   focus     top, upper, high, mid, lower, low or award, to move the crop of the thumbnail (optional)
 #   alt       description of the photo for screen readers
 #   youtube   video ID; "photo" is then the still that people click
 
@@ -77,7 +77,7 @@
   date: "Oct 2026"
   category: Field campaigns
   photo: hexacopter-preflight
-  focus: top
+  focus: upper
   alt: "A person with a remote controller kneeling behind the hexacopter on its landing pad"
 
 - title: "Second hexacopter test flight"
@@ -121,7 +121,7 @@
 - title: "Driving the rover"
   category: Field campaigns
   photo: husky-operator
-  focus: lower
+  focus: low
   alt: "An operator with a remote controller standing beside the rover among pine trees"
 
 - title: "Under the canopy"

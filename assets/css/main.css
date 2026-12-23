@@ -132,9 +132,10 @@ figcaption{font-size:.9375rem;line-height:1.45;margin-top:.65rem}
 .rows p{margin:0}
 .links{display:flex;flex-wrap:wrap;gap:.15rem 1.25rem;margin:0}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3rem clamp(1.5rem,3vw,2.5rem)}
-.cards img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 62%;background:var(--tint)}
+.cards img{width:100%;aspect-ratio:8/7;object-fit:cover;object-position:50% 62%;background:var(--tint)}
 .cards.two{grid-template-columns:repeat(2,minmax(0,1fr))}
-.cards.two img{border:1px solid var(--line);object-position:0 0}
+.cards.featured img{aspect-ratio:4/3}
+.cards.two img{aspect-ratio:3/2;border:1px solid var(--line);object-position:0 0}
 .cards li{
   position:relative;
   display:grid;
@@ -155,9 +156,11 @@ figcaption{font-size:.9375rem;line-height:1.45;margin-top:.65rem}
 .cards p:not(.links){grid-area:summary;margin:0 0 .4rem;text-wrap:pretty}
 img.low{object-position:50% 85%!important}
 img.top{object-position:50% 10%!important}
+img.upper{object-position:50% 34%!important}
 img.lower{object-position:50% 66%!important}
 img.mid{object-position:50% 52%!important}
 img.high{object-position:50% 38%!important}
+.tile img.upper{object-position:50% 27%!important}
 .tile img.award{object-position:50% 74%}
 
 /* Inner pages */

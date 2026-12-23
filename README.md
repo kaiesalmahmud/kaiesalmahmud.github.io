@@ -47,17 +47,18 @@ the site.
 
 Upload it to YouTube, then add an entry to `_data/gallery.yml` with
 `youtube: VIDEO_ID` (the part after `watch?v=`) and `photo:` set to a still
-from the video. Set `project:` on a photo or video to the matching project
-key, such as `sband-radiometer`, to include it on that project page as well.
+from the video.
 
 ## Add a project
 
-Add an entry to `_data/projects.yml` with a title, one or two sentences and
+Add an entry to `_data/projects.yml` with a title, two or three sentences and
 links to what is public, such as a paper, code or a video. The notes at the
-top of that file explain each field. For a case study, set `key:` to a short
-slug and add `_projects/<slug>.md` with a title, description and Markdown
-body. This publishes the page at `/projects/<slug>/`. Standalone teaching
-tools link directly to the first URL in their list.
+top of that file explain each field. Cards for teaching tools open the first
+URL in their list.
+
+The longer write-ups in `_projects/` are hidden (`output: false` in
+`_config.yml`), and `redirect_from` in `projects.html` sends their addresses
+to the Projects page.
 
 ## CV preview
 

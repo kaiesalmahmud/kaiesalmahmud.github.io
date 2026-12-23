@@ -246,12 +246,13 @@
   ]
  },
  "radiometer-parts-on-bench": {
-  "w": 1200,
-  "h": 1600,
+  "w": 1600,
+  "h": 1200,
   "widths": [
    480,
    960,
-   1200
+   1280,
+   1600
   ]
  },
  "radiometer-schematic": {

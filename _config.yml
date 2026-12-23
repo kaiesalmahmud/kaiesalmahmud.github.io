@@ -31,9 +31,10 @@ cv_pdf: "/assets/pdf/Kaies_Al_Mahmud_CV.pdf"
 # Browser tab and search result title of the home page.
 home_title: "Kaies Al Mahmud | Microwave radiometry and RF systems"
 
+# Longer project write-ups in _projects/. They are hidden (output: false).
 collections:
   projects:
-    output: true
+    output: false
     permalink: /projects/:name/
 
 defaults:
@@ -46,6 +47,7 @@ defaults:
 
 plugins:
   - jekyll-sitemap
+  - jekyll-redirect-from
 
 exclude:
   - README.md

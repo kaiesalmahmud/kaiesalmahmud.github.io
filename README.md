@@ -7,7 +7,7 @@ of Georgia. I build microwave radiometers and study how they can share
 spectrum with 5G.
 
 - [Research](https://kaiesalmahmud.github.io/research/): the S-band radiometer, its calibration and the 5G field experiments
-- [Projects](https://kaiesalmahmud.github.io/projects/): instruments, machine learning and teaching tools
+- [Projects](https://kaiesalmahmud.github.io/projects/): instruments, machine learning and web apps
 - [Publications](https://kaiesalmahmud.github.io/publications/)
 - [Gallery](https://kaiesalmahmud.github.io/gallery/): photos and videos from the field and the lab
 - [CV](https://kaiesalmahmud.github.io/cv/)

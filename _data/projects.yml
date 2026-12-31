@@ -1,11 +1,11 @@
 # The Projects page. Each group is a kind of work.
 #
 #   key     short name used by the gallery and the hidden pages in _projects/
-#           (omit for teaching tools, whose cards open their first link)
+#           (omit for web apps, whose cards open their first link)
 #   title   short name (required)
 #   text    two or three neutral sentences on the project and its result (required)
 #   photo   name of a photo in _images/, without .jpg. Groups with "cards"
-#           show photos ("two" makes larger cards, two in a row). The other
+#           show photos ("apps" frames them as screenshots, 3:2). The other
 #           groups are plain lists.
 #   alt     describes the photo for screen readers
 #   focus   optional: moves the crop (top, upper, high, mid, lower or low)
@@ -106,9 +106,16 @@
       links:
         - { label: "Code", url: "https://github.com/kaiesalmahmud/DB-Connect" }
 
-- group: Teaching tools
-  cards: two
+- group: Web apps
+  cards: apps
   items:
+    - title: Weathermile
+      photo: weathermile
+      alt: Weathermile showing a drive from Denver to Moab, with example weather at each time and mile along the road
+      text: A free app that shows the weather along a drive, timed to when the driver would reach each part of it. It reads a Google Maps directions link, combines the route with forecasts and official US weather alerts, and suggests better times to leave.
+      links:
+        - { label: "Open the app", url: "https://weathermile.com/" }
+        - { label: "Code", url: "https://github.com/kaiesalmahmud/weathermile" }
     - title: Drone Builder
       photo: drone-builder
       alt: Drone Builder with a 3D quadcopter and labels on its parts

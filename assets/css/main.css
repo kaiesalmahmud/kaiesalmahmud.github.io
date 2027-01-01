@@ -134,7 +134,7 @@ figcaption{font-size:.9375rem;line-height:1.45;margin-top:.65rem}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3rem clamp(1.5rem,3vw,2.5rem)}
 .cards img{width:100%;aspect-ratio:8/7;object-fit:cover;object-position:50% 62%;background:var(--tint)}
 .cards.featured img{aspect-ratio:4/3}
-.cards.apps img{aspect-ratio:3/2;border:1px solid var(--line);object-position:0 0}
+.cards.apps img{aspect-ratio:5/3;border:1px solid var(--line);object-position:0 0}
 .cards li{
   position:relative;
   display:grid;

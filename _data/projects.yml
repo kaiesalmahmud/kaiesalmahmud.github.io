@@ -5,7 +5,7 @@
 #   title   short name (required)
 #   text    two or three neutral sentences on the project and its result (required)
 #   photo   name of a photo in _images/, without .jpg. Groups with "cards"
-#           show photos ("apps" frames them as screenshots, 3:2). The other
+#           show photos ("apps" frames them as screenshots, 5:3). The other
 #           groups are plain lists.
 #   alt     describes the photo for screen readers
 #   focus   optional: moves the crop (top, upper, high, mid, lower or low)
@@ -111,8 +111,8 @@
   items:
     - title: Weathermile
       photo: weathermile
-      alt: Weathermile showing a drive from Denver to Moab, with example weather at each time and mile along the road
-      text: A free app that shows the weather along a drive, timed to when the driver would reach each part of it. It reads a Google Maps directions link, combines the route with forecasts and official US weather alerts, and suggests better times to leave.
+      alt: Weathermile showing a drive from Denver to Moab, with example weather along the road and on a map of the route
+      text: A free app that shows the weather along a drive, timed to when the driver would reach each part of it. It starts from a Google Maps directions link or two US towns, combines the route with forecasts and official US weather alerts, and suggests better times to leave.
       links:
         - { label: "Open the app", url: "https://weathermile.com/" }
         - { label: "Code", url: "https://github.com/kaiesalmahmud/weathermile" }
